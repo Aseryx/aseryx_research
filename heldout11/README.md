@@ -42,7 +42,27 @@ Good ranked above dirty, by dirty class (that class's dirty files only, no twins
 - All chains: T1 0.904 / 0.801 (difference -0.103 [-0.141, -0.059]); T2 0.197 / 0.207 (difference 0.010 [-0.099, 0.123]).
 - Without D11 to D13: T1 0.939 / 0.878 (difference -0.061 [-0.110, -0.009]); T2 0.341 / 0.447 (difference 0.105 [-0.057, 0.276]).
 
-Claim "0.13 tracks injected harm better than 0.12 on unseen files": not decided: fewer than 20 originals. The per-recipe figures and both readings are in [part-t.csv](part-t.csv).
+Claim "0.13 tracks injected harm better than 0.12 on unseen files": not decided: fewer than 20 originals. Both readings are in [part-t.csv](part-t.csv).
+
+By recipe (reported, not marked), v12.0 / tabular_v13: chains in which the score never rises as the rate rises, chains in which it rises at some step, the largest rise in points, and T2 over the recipe's variants (n/a where no drop varies):
+
+| Recipe | Chains | Never rises | Chains with a rise | Largest rise | T2 |
+|---|---|---|---|---|---|
+| D1 | 13 | 13 / 11 | 0 / 2 | 0.0 / 22.0 | 0.66 / 0.75 |
+| D2 | 8 | 8 / 8 | 0 / 0 | 0.0 / 0.0 | 0.63 / 0.95 |
+| D3 | 10 | 10 / 9 | 0 / 1 | 0.0 / 13.0 | 0.59 / 0.78 |
+| D4 | 13 | 13 / 13 | 0 / 0 | 0.0 / 0.0 | 0.22 / 0.58 |
+| D5 | 13 | 12 / 12 | 1 / 1 | 88.0 / 88.0 | 0.05 / 0.31 |
+| D6 | 13 | 9 / 9 | 4 / 4 | 9.0 / 30.0 | -0.05 / -0.05 |
+| D7 | 12 | 11 / 9 | 1 / 3 | 40.0 / 43.0 | 0.51 / 0.60 |
+| D8 | 10 | 10 / 10 | 0 / 0 | 0.0 / 0.0 | n/a / n/a |
+| D9 | 13 | 12 / 10 | 1 / 3 | 1.0 / 7.0 | 0.15 / 0.35 |
+| D10 | 10 | 10 / 10 | 0 / 0 | 0.0 / 0.0 | 0.36 / 0.72 |
+| D11 | 13 | 10 / 6 | 3 / 7 | 8.0 / 8.0 | -0.28 / -0.47 |
+| D12 | 9 | 5 / 3 | 4 / 6 | 8.0 / 8.0 | -0.28 / -0.54 |
+| D13 | 9 | 9 / 7 | 0 / 2 | 0.0 / 7.0 | 0.56 / 0.63 |
+
+Mean drop per unit of burden and the figures to four places are in [part-t-recipes.csv](part-t-recipes.csv).
 
 ## Part B: layer 2
 
