@@ -1,0 +1,49 @@
+{"id": "B-049", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; official files datatraining (8,143 rows) and datatest; rows in time order by date; binary class"}
+{"id": "B-052", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; the record says the data are already split into training and test sets; time series with exercise classes; the file format is read at download"}
+{"id": "B-046", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; train file 199,523 rows and test file 99,762"}
+{"id": "B-047", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; training set 5,822 rows and test set 4,000"}
+{"id": "B-048", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; train and test sets by volunteer; same family as har"}
+{"id": "B-050", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; training data and test data, six classes"}
+{"id": "B-051", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page; training set 10,430 and a test set, 12 classes"}
+{"id": "B-001", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (isolet); official split of the OpenML task, R about 7017 rows"}
+{"id": "B-003", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (har); official split of the OpenML task, R about 9269 rows"}
+{"id": "B-005", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (Devanagari); official split of the OpenML task, R about 82800 rows"}
+{"id": "B-009", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (default of credit card clients); official split of the OpenML task, R about 11945 rows"}
+{"id": "B-013", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (Magic Gamma Telescope); official split of the OpenML task, R about 12038 rows"}
+{"id": "B-014", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (MiniBooNE); official split of the OpenML task, R about 65698 rows"}
+{"id": "B-015", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (HIGGS); official split of the OpenML task, R about 846144 rows"}
+{"id": "B-017", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (Diabetes 130-US hospitals); official split of the OpenML task, R about 63981 rows"}
+{"id": "B-021", "r": "pass", "why": "CC BY 4.0 on the UCI dataset page (Covertype); official split of the OpenML task, R about 522911 rows"}
+{"id": "B-042", "r": "pass", "why": "PDDL on the portal record (data.sfgov.org view tmnf-yvry); official split of the OpenML task, R about 1.99 million rows"}
+{"id": "B-053", "r": "pass", "why": "CC BY 4.0 on the Figshare record (API), the original publisher; official train, validate and test splits of 1,025,602, 132,448 and 134,529 rows; the original files are CSV"}
+{"id": "B-028", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-037", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-023", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-024", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-034", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-027", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-026", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-035", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-031", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-036", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-030", "r": "fail", "why": "the AutoML challenge page (automl.chalearn.org/data) states no licence for the dataset"}
+{"id": "B-004", "r": "fail", "why": "MIT, not in the bar (the publisher's repository page)"}
+{"id": "B-002", "r": "fail", "why": "the publisher's page is a directory listing and states no licence"}
+{"id": "B-006", "r": "fail", "why": "the publisher's page states no licence"}
+{"id": "B-022", "r": "fail", "why": "the UCI page carries the GNU General Public License, not in the bar"}
+{"id": "B-025", "r": "fail", "why": "the publisher page named by OpenML answers 404; no licence can be read"}
+{"id": "B-016", "r": "fail", "why": "the publisher page named for it cannot be opened and no licence is stated"}
+{"id": "B-032", "r": "fail", "why": "the page named is a generic dataverse page that states no licence for the dataset"}
+{"id": "B-045", "r": "fail", "why": "the KDD Cup 2009 page states rules for entrants and no licence"}
+{"id": "B-054", "r": "fail", "why": "the Hugging Face files are Parquet; the Zenodo original states CC BY 4.0 but the table is recorded as the Hugging Face mirror"}
+{"id": "B-055", "r": "fail", "why": "the Hugging Face files are Parquet and only a preview split is listed"}
+{"id": "B-039", "r": "fail", "why": "the data come from a Kaggle competition whose rules page grants no open licence in the bar"}
+{"id": "B-043", "r": "fail", "why": "the data come from a Kaggle competition whose rules page grants no open licence in the bar"}
+{"id": "B-040", "r": "fail", "why": "the data come from a Kaggle competition whose rules page grants no open licence in the bar"}
+{"id": "B-033", "r": "fail", "why": "the data come from a Kaggle competition whose rules page grants no open licence in the bar"}
+{"id": "B-010", "r": "fail", "why": "the repository page states no licence"}
+{"id": "B-041", "r": "fail", "why": "the repository page states no licence"}
+{"id": "B-012", "r": "fail", "why": "the publisher page states no licence"}
+{"id": "B-018", "r": "fail", "why": "the AutoML challenge page states no licence for the dataset (the same original as jannis B-028)"}
+{"id": "B-020", "r": "fail", "why": "the KDD Cup 2009 page states rules for entrants and no licence (the same original as KDDCup09 B-045)"}
+{"id": "B-007", "r": "fail", "why": "the publisher page named for the original cannot be opened and no licence is stated (the same original as eye_movements B-016)"}

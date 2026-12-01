@@ -1,0 +1,452 @@
+{
+ "seed": 11,
+ "drawn": [
+  {
+   "id": "B-049",
+   "pass": 1,
+   "kind": 3,
+   "family": "occupancy detection",
+   "publisher_key": "luis candanedo",
+   "time_ordered": true,
+   "source": "uci"
+  },
+  {
+   "id": "B-052",
+   "pass": 1,
+   "kind": 3,
+   "family": "physical therapy exercises",
+   "publisher_key": "aras yurtman",
+   "time_ordered": true,
+   "source": "uci"
+  },
+  {
+   "id": "B-046",
+   "pass": 2,
+   "kind": 2,
+   "family": "census income kdd",
+   "publisher_key": "unknown",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-042",
+   "pass": 2,
+   "kind": 1,
+   "family": "sf police incidents",
+   "publisher_key": "data.sfgov.org",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-009",
+   "pass": 2,
+   "kind": 1,
+   "family": "default of credit card clients",
+   "publisher_key": "i cheng yeh",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-014",
+   "pass": 2,
+   "kind": 1,
+   "family": "miniboone",
+   "publisher_key": "byron roe",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-048",
+   "pass": 2,
+   "kind": 2,
+   "family": "smartphone based recognition of human activities and postural transitions",
+   "publisher_key": "jorge reyes ortiz",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-021",
+   "pass": 2,
+   "kind": 1,
+   "family": "covertype",
+   "publisher_key": "jock blackard",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-005",
+   "pass": 2,
+   "kind": 1,
+   "family": "devnagari script",
+   "publisher_key": "shailesh acharya",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-015",
+   "pass": 2,
+   "kind": 1,
+   "family": "higgs",
+   "publisher_key": "daniel whiteson",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-017",
+   "pass": 2,
+   "kind": 1,
+   "family": "diabetes 130 us hospitals",
+   "publisher_key": "john clore",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-001",
+   "pass": 2,
+   "kind": 1,
+   "family": "isolet",
+   "publisher_key": "ron cole",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-003",
+   "pass": 2,
+   "kind": 1,
+   "family": "human activity recognition using smartphones",
+   "publisher_key": "jorge reyes ortiz",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-051",
+   "pass": 2,
+   "kind": 2,
+   "family": "avila",
+   "publisher_key": "claudio stefano",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-047",
+   "pass": 2,
+   "kind": 2,
+   "family": "insurance company benchmark coil 2000",
+   "publisher_key": "peter putten",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-053",
+   "pass": 2,
+   "kind": 2,
+   "family": "ddxplus",
+   "publisher_key": "huggingface.co",
+   "time_ordered": false,
+   "source": "huggingface"
+  },
+  {
+   "id": "B-013",
+   "pass": 2,
+   "kind": 1,
+   "family": "magictelescope",
+   "publisher_key": "r bock",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-050",
+   "pass": 2,
+   "kind": 2,
+   "family": "crowdsourced mapping",
+   "publisher_key": "brian johnson",
+   "time_ordered": false,
+   "source": "uci"
+  }
+ ],
+ "time_ordered_minimum": 15,
+ "replacements": [],
+ "caps": {
+  "family": 1,
+  "publisher_or_suite": 8
+ },
+ "order": [
+  "B-028",
+  "B-037",
+  "B-049",
+  "B-046",
+  "B-042",
+  "B-009",
+  "B-004",
+  "B-014",
+  "B-048",
+  "B-025",
+  "B-018",
+  "B-021",
+  "B-016",
+  "B-005",
+  "B-019",
+  "B-023",
+  "B-024",
+  "B-022",
+  "B-032",
+  "B-015",
+  "B-052",
+  "B-045",
+  "B-008",
+  "B-044",
+  "B-034",
+  "B-002",
+  "B-054",
+  "B-017",
+  "B-027",
+  "B-001",
+  "B-039",
+  "B-011",
+  "B-043",
+  "B-026",
+  "B-003",
+  "B-035",
+  "B-006",
+  "B-010",
+  "B-020",
+  "B-051",
+  "B-007",
+  "B-047",
+  "B-040",
+  "B-041",
+  "B-031",
+  "B-053",
+  "B-012",
+  "B-013",
+  "B-038",
+  "B-033",
+  "B-055",
+  "B-030",
+  "B-050",
+  "B-036",
+  "B-029"
+ ],
+ "skips": [
+  {
+   "id": "B-028",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-037",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-004",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-025",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-018",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-016",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-019",
+   "pass": 2,
+   "reason": "family already taken: default of credit card clients"
+  },
+  {
+   "id": "B-023",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-024",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-022",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-032",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-045",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-008",
+   "pass": 2,
+   "reason": "family already taken: covertype"
+  },
+  {
+   "id": "B-044",
+   "pass": 2,
+   "reason": "family already taken: higgs"
+  },
+  {
+   "id": "B-034",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-002",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-054",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-027",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-039",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-011",
+   "pass": 2,
+   "reason": "family already taken: covertype"
+  },
+  {
+   "id": "B-043",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-026",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-035",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-006",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-010",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-020",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-007",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-040",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-041",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-031",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-012",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-038",
+   "pass": 2,
+   "reason": "family already taken: miniboone"
+  },
+  {
+   "id": "B-033",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-055",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-030",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-036",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-029",
+   "pass": 2,
+   "reason": "family already taken: diabetes 130 us hospitals"
+  }
+ ],
+ "counts": {
+  "kind": {
+   "1": 10,
+   "2": 6,
+   "3": 2
+  },
+  "source": {
+   "openml": 10,
+   "uci": 7,
+   "huggingface": 1
+  },
+  "publisher_key": {
+   "jorge reyes ortiz": 2,
+   "aras yurtman": 1,
+   "brian johnson": 1,
+   "byron roe": 1,
+   "claudio stefano": 1,
+   "daniel whiteson": 1,
+   "data.sfgov.org": 1,
+   "huggingface.co": 1,
+   "i cheng yeh": 1,
+   "jock blackard": 1,
+   "john clore": 1,
+   "luis candanedo": 1,
+   "peter putten": 1,
+   "r bock": 1,
+   "ron cole": 1,
+   "shailesh acharya": 1,
+   "unknown": 1
+  },
+  "time_ordered": {
+   "false": 16,
+   "true": 2
+  }
+ }
+}
