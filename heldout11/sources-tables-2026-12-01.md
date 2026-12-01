@@ -1,0 +1,31 @@
+# Held-out set 11, part B: the sources of the tables
+
+Written on 2026-12-01, after the registration was published and before any file of set 11 was downloaded.
+
+This file names the 18 tables the registration's final draw holds and changes no rule. The registration fixes each table's source, kind and official split; this names the files, the allowed hosts and how the official train file R and test file T are read, from the OpenML, UCI and Figshare catalogue metadata only (no data file and no split file was requested):
+
+- **OpenML tables (kind 1):** the dataset file and the task's split file at the addresses the OpenML API gives for them, from the openml.org hosts that serve them. The label is the task's target feature. R is the TRAIN rows of repeat 0, fold 0 of the split file, in the split file's order, and T its TEST rows. The ARFF file is read as a table and written as UTF-8 CSV with the same rows and columns (a `?` is an empty cell; no value is changed); a sparse ARFF file is excluded.
+- **UCI tables (kinds 2 and 3):** the dataset's zip at `https://archive.ics.uci.edu/static/public/<id>/<slug>.zip`, from archive.ics.uci.edu only. R and T are the train and test files the repository ships, in their order. Which member is which, the delimiter, the header where the file has none and the label column as the dataset's documentation names it are written into the table record after the zip is downloaded and before any score is made.
+- **The Hugging Face table (kind 2):** its original publisher's Figshare record titled exactly "DDXPlus Dataset" (the registered original publisher); R is its train file and T its test file; the validation file is not used. The label is PATHOLOGY.
+- A redirect to a host that is not allowed stops the download and the table is excluded and reported. A table whose files cannot be read in its official split, or whose R and T together exceed 500 MB as CSV, is excluded and reported with the reason, and is not replaced.
+
+| Id | Kind | Table | Label | Files | Allowed hosts |
+|---|---|---|---|---|---|
+| B-049 | 3 | Occupancy Detection | Occupancy | zip: https://archive.ics.uci.edu/static/public/357/occupancy+detection.zip | archive.ics.uci.edu |
+| B-052 | 3 | Physical Therapy Exercises | named by the publisher's record, written into the table record before the layer 2 run | zip: https://archive.ics.uci.edu/static/public/730/physical+therapy+exercises+dataset.zip | archive.ics.uci.edu |
+| B-046 | 2 | Census-Income (KDD) | income | zip: https://archive.ics.uci.edu/static/public/117/census+income+kdd.zip | archive.ics.uci.edu |
+| B-042 | 1 | sf-police-incidents | ViolentCrime | data: https://openml.org/data/v1/download/22044766/sf-police-incidents.arff; splits: https://openml.org/api_splits/get/359994/Task_359994_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-009 | 1 | default-of-credit-card-clients | y | data: https://openml.org/data/v1/download/22111926/default-of-credit-card-clients.arff; splits: https://openml.org/api_splits/get/361283/Task_361283_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-014 | 1 | MiniBooNE | signal | data: https://openml.org/data/v1/download/22103253/MiniBooNE.arff; splits: https://openml.org/api_splits/get/361068/Task_361068_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-048 | 2 | Smartphone-Based Recognition of Human Activities and Postural Transitions | named by the publisher's record, written into the table record before the layer 2 run | zip: https://archive.ics.uci.edu/static/public/341/smartphone+based+recognition+of+human+activities+and+postural+transitions.zip | archive.ics.uci.edu |
+| B-021 | 1 | covertype | class | data: https://openml.org/data/v1/download/1601911/covertype.arff; splits: https://openml.org/api_splits/get/7593/Task_7593_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-005 | 1 | Devnagari-Script | character | data: https://openml.org/data/v1/download/16789311/Devnagari-Script.arff; splits: https://openml.org/api_splits/get/167121/Task_167121_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-015 | 1 | Higgs | target | data: https://openml.org/data/v1/download/22103254/Higgs.arff; splits: https://openml.org/api_splits/get/361069/Task_361069_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-017 | 1 | Diabetes130US | readmitted | data: https://openml.org/data/v1/download/22111908/Diabetes130US.arff; splits: https://openml.org/api_splits/get/361273/Task_361273_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-001 | 1 | isolet | class | data: https://openml.org/data/v1/download/52405/isolet.arff; splits: https://openml.org/api_splits/get/3481/Task_3481_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-003 | 1 | har | Class | data: https://openml.org/data/v1/download/1589271/har.arff; splits: https://openml.org/api_splits/get/14970/Task_14970_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-051 | 2 | Avila | named by the publisher's record, written into the table record before the layer 2 run | zip: https://archive.ics.uci.edu/static/public/459/avila.zip | archive.ics.uci.edu |
+| B-047 | 2 | Insurance Company Benchmark (COIL 2000) | named by the publisher's record, written into the table record before the layer 2 run | zip: https://archive.ics.uci.edu/static/public/125/insurance+company+benchmark+coil+2000.zip | archive.ics.uci.edu |
+| B-053 | 2 | aai530-group6/ddxplus | PATHOLOGY | train: https://ndownloader.figshare.com/files/40495568; test: https://ndownloader.figshare.com/files/40495565 | ndownloader.figshare.com, figshare.com, api.figshare.com, s3-eu-west-1.amazonaws.com |
+| B-013 | 1 | MagicTelescope | class | data: https://openml.org/data/v1/download/22103250/MagicTelescope.arff; splits: https://openml.org/api_splits/get/361065/Task_361065_splits.arff | openml.org, www.openml.org, api.openml.org, data.openml.org |
+| B-050 | 2 | Crowdsourced Mapping | named by the publisher's record, written into the table record before the layer 2 run | zip: https://archive.ics.uci.edu/static/public/400/crowdsourced+mapping.zip | archive.ics.uci.edu |
