@@ -1,0 +1,13 @@
+reading,version,mark,point,low,high,chains,variants
+all chains,v12.0,T1,0.9041,0.8333,0.9655,146,438
+all chains,v12.0,T2,0.1973,0.0379,0.3114,146,438
+all chains,tabular_v13,T1,0.8014,0.7361,0.8658,146,438
+all chains,tabular_v13,T2,0.2071,0.0817,0.3023,146,438
+all chains,tabular_v13 minus v12.0,T1,-0.1027,-0.1410,-0.0593,,
+all chains,tabular_v13 minus v12.0,T2,0.0098,-0.0989,0.1227,,
+without D11 to D13,v12.0,T1,0.9391,0.8879,0.9829,115,345
+without D11 to D13,v12.0,T2,0.3413,0.1705,0.4716,115,345
+without D11 to D13,tabular_v13,T1,0.8783,0.8087,0.9365,115,345
+without D11 to D13,tabular_v13,T2,0.4466,0.2829,0.5626,115,345
+without D11 to D13,tabular_v13 minus v12.0,T1,-0.0609,-0.1102,-0.0094,,
+without D11 to D13,tabular_v13 minus v12.0,T2,0.1053,-0.0574,0.2764,,
