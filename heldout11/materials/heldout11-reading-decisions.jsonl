@@ -1,0 +1,280 @@
+{"key": "zenodo.org:7329866", "d": "none", "n": "about the framework, not the table"}
+{"key": "zenodo.org:20254891", "d": "none", "n": "a coding convention, not a defect"}
+{"key": "zenodo.org:19129489", "d": "none", "n": "a correction made"}
+{"key": "data.gov.uk:kpi-ces13", "d": "none", "n": "figures verified only by visits: ambiguous"}
+{"key": "zenodo.org:22043301", "d": "none", "n": "a cleaning step"}
+{"key": "zenodo.org:21516996", "d": "good", "s": 0, "db": "unknown", "n": "dates verified, links audited"}
+{"key": "zenodo.org:13817795", "d": "none", "n": "cc-by-sa, outside the bar"}
+{"key": "data.cityofnewyork.us:c6ph-pcpz", "d": "none", "n": "a generic possibility of entry error"}
+{"key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "d": "none", "n": "a raster or vector layer, not a table"}
+{"key": "open.canada.ca:fadfb984-da1e-464d-afae-c8b60da2f65f", "d": "S", "s": 0, "db": "unknown", "dt": "not independently verified"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-20-killybegs-port-tide-gauge-co-donegal-ireland-2007-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "data.gov.uk:mortcasehsct", "d": "B", "s": 0, "db": "no", "dt": "disclosure control, cells blank"}
+{"key": "data.gov.ie:extractive-industries-registered-sites", "d": "S", "s": 0, "db": "yes", "dt": "no validation or quality check beyond the authorities"}
+{"key": "zenodo.org:3250828", "d": "S", "s": 0, "db": "unknown", "dt": "not double-checked for entry errors"}
+{"key": "zenodo.org:23386613", "d": "none", "n": "mixed: validated rates and limitations"}
+{"key": "zenodo.org:20388990", "d": "none", "n": "a method result"}
+{"key": "zenodo.org:23651756", "d": "good", "s": 0, "db": "unknown", "n": "audited aggregate datasets with quality control information"}
+{"key": "zenodo.org:15487019", "d": "none", "n": "XES event log, not an allowed format"}
+{"key": "zenodo.org:2613651", "d": "none", "n": "a citation of validated reanalysis data"}
+{"key": "data.gov.uk:kpi-ces13ii", "d": "none", "n": "figures verified only by visits: ambiguous"}
+{"key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "d": "none", "n": "about maps"}
+{"key": "zenodo.org:24563183", "d": "none", "n": "preliminary bibliographic corpus"}
+{"key": "zenodo.org:4679520", "d": "S", "s": 0, "db": "no", "dt": "provisional values flagged"}
+{"key": "zenodo.org:22982507", "d": "none", "n": "71 rows, under 100"}
+{"key": "open.canada.ca:01867404-ba2a-470e-94b7-0604607cfa30", "d": "S", "s": 0, "db": "no", "dt": "unverified raw hourly data, not quality assured"}
+{"key": "zenodo.org:22942803", "d": "good", "s": 0, "db": "unknown", "n": "validated dataset per the article title"}
+{"key": "data.cityofnewyork.us:8gr8-ngjc", "d": "good", "s": 0, "db": "yes"}
+{"key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "d": "none", "n": "a spatial layer, not a table"}
+{"key": "zenodo.org:17626537", "d": "none", "n": "source reports audited, the table is not"}
+{"key": "open.canada.ca:58ec1dc1-f225-4290-b6d7-a26ad19b528b", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:4656021", "d": "E", "s": 0, "db": "no", "dt": "zeros replace missing values"}
+{"key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "d": "none", "n": "generic possibility of inaccuracies"}
+{"key": "data.cityofnewyork.us:gqq2-hgxd", "d": "none", "n": "not a defect"}
+{"key": "data.cityofnewyork.us:rfu7-paqe", "d": "none", "n": "generic disclaimer"}
+{"key": "zenodo.org:23857879", "d": "none", "n": "a method sentence"}
+{"key": "zenodo.org:18891399", "d": "good", "s": 0, "db": "unknown", "n": "extracted fields manually verified"}
+{"key": "data.gov.uk:mental-health-services-monthly-statistics", "d": "none", "n": "a past release note"}
+{"key": "zenodo.org:23867804", "d": "E", "s": 2, "db": "yes", "dt": "documented data quality issues: missing values, typos, factually wrong values"}
+{"key": "data.gov.uk:nihpi-verified-sales-by-propertytype", "d": "good", "s": 0, "db": "no"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-05-dunmore-east-tide-gauge-co-waterford-ireland-2012-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "data.gov.uk:kpi-ces13i", "d": "none", "n": "figures verified only by visits: ambiguous"}
+{"key": "zenodo.org:23128872", "d": "none", "n": "a file group name"}
+{"key": "data.ny.gov:6vh9-pjsr", "d": "none", "n": "verification only where possible: mixed"}
+{"key": "data.cityofnewyork.us:nk42-j6hc", "d": "good", "s": 0, "db": "yes"}
+{"key": "open.canada.ca:493966f9-f683-4e56-8fa6-8799999c00bd", "d": "S", "s": 1, "db": "no", "dt": "limited quality assurance, not quality-controlled values"}
+{"key": "zenodo.org:16926533", "d": "none", "n": "title word only"}
+{"key": "data.cityofnewyork.us:itfs-ms3e", "d": "S", "s": 0, "db": "yes", "dt": "self-reported enrolment"}
+{"key": "zenodo.org:23128884", "d": "none", "n": "a file group name"}
+{"key": "data.cityofnewyork.us:bhau-5xgs", "d": "G", "s": 0, "db": "no", "dt": "tests missing dates left out"}
+{"key": "zenodo.org:4656756", "d": "E", "s": 1, "db": "no", "dt": "zeros and carried-forward values replace missing values"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:22696052", "d": "none", "n": "a citation"}
+{"key": "open.canada.ca:a215afd0-cc2e-4414-adc9-c610a74b4d95", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "zenodo.org:22958539", "d": "none", "n": "a cleaning step"}
+{"key": "zenodo.org:11228628", "d": "none", "n": "field-level wording"}
+{"key": "zenodo.org:10635012", "d": "none", "n": "a simulation setting"}
+{"key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "d": "none", "n": "a quality indicator table"}
+{"key": "open.canada.ca:e718cfd5-206f-44c0-b8bb-ebe475a578f4", "d": "none", "n": "about a shed"}
+{"key": "zenodo.org:18715282", "d": "none", "n": "a small table"}
+{"key": "zenodo.org:14617243", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.ie:-national-tide-gauge-network-intgn-15-castletownbere-harbour-tide-gauge-co-cork-ireland-2006-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "d": "none", "n": "field-level wording"}
+{"key": "zenodo.org:23128863", "d": "none", "n": "a file group name"}
+{"key": "zenodo.org:23260540", "d": "none", "n": "corrections made"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-buncrana-pier-tide-gauge-co-donegal-ireland-2024-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:23943494", "d": "none", "n": "known issues listed in an appendix, not in words about the table"}
+{"key": "zenodo.org:17507332", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:19116572", "d": "none", "n": "a cleaning step"}
+{"key": "data.cityofnewyork.us:mc73-t4fs", "d": "none", "n": "a district aggregate, under 100 rows"}
+{"key": "zenodo.org:7542774", "d": "none", "n": "not about the table"}
+{"key": "zenodo.org:17187663", "d": "none", "n": "known issues in a separate document"}
+{"key": "zenodo.org:10054223", "d": "none", "n": "the source reports are audited, not the table"}
+{"key": "zenodo.org:7430106", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:24694610", "d": "none", "n": "about a model"}
+{"key": "zenodo.org:19627517", "d": "E", "s": 1, "db": "no", "dt": "missing values, outliers and inconsistent points documented"}
+{"key": "zenodo.org:22710827", "d": "none", "n": "a cleaning step"}
+{"key": "data.cityofnewyork.us:sn5i-xuny", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:8339691", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:21465629", "d": "good", "s": 0, "db": "unknown"}
+{"key": "open.canada.ca:2ae46860-f82a-4127-bb1f-b02e36ef6a70", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:24587492", "d": "none", "n": "about papers"}
+{"key": "open.canada.ca:2af751e7-79f9-4da8-9b45-14688818dca3", "d": "none", "n": "a raster product"}
+{"key": "data.gov.uk:logboatrecord-ni", "d": "none", "n": "location accuracy classes, not a validation of the table"}
+{"key": "data.cityofnewyork.us:jbtw-tj3x", "d": "none", "n": "a generic possibility of entry error"}
+{"key": "zenodo.org:21413746", "d": "none", "n": "about proofs"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-18-sligo-rosses-point-tide-gauge-co-sligo-ireland-2008-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:22105839", "d": "none", "n": "about a preregistration"}
+{"key": "data.cityofnewyork.us:rytv-g5ui", "d": "S", "s": 0, "db": "yes", "dt": "self-reported inspections"}
+{"key": "data.cityofnewyork.us:vquv-pjuh", "d": "none", "n": "a borough aggregate, under 100 rows"}
+{"key": "data.cityofnewyork.us:2a5f-5ryi", "d": "none", "n": "a borough aggregate, under 100 rows"}
+{"key": "zenodo.org:14204175", "d": "none", "n": "source code"}
+{"key": "zenodo.org:21638085", "d": "none", "n": "audio corpus"}
+{"key": "open.canada.ca:a3fc35bd-6ff9-44af-875a-ee2f957f5b93", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "open.canada.ca:fbd73cfe-e6f3-4ebd-8724-fdf373620702", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:20247946", "d": "none", "n": "about a database it was drawn from"}
+{"key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "data.cityofnewyork.us:mqk5-vp9c", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:24592260", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:17007637", "d": "none", "n": "spatial polygons"}
+{"key": "zenodo.org:15496450", "d": "none", "n": "an audit of websites, not of the data"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-12-roonagh-pier-tide-guage-co-mayo-ireland-2016-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:5122101", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "open.canada.ca:01725c2d-0bf5-4b9c-bbb4-8a8fb76ddb57", "d": "B", "s": 0, "db": "yes", "dt": "missing data in various columns, use with caution"}
+{"key": "zenodo.org:23044885", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:24526746", "d": "S", "s": 0, "db": "unknown", "dt": "injuries not clinically verified"}
+{"key": "data.gov.ie:cv16024-aran-grounds-celtic-sea-nephrops-uwtv-leg-1-survey", "d": "none", "n": "about survey estimates"}
+{"key": "zenodo.org:7838663", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.ie:e-head-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:24698275", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:6153441", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.cityofnewyork.us:zt9s-n5aj", "d": "S", "s": 0, "db": "yes", "dt": "self-reported graduation and enrolment"}
+{"key": "zenodo.org:5122537", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by carried-forward values"}
+{"key": "zenodo.org:24417375", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.ie:malin-head-sea-surface-temperature-data-collection-from-1958-to-near-present", "d": "good", "s": 1, "db": "no"}
+{"key": "zenodo.org:24536980", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.cityofnewyork.us:wvxf-dwi5", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:24525114", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:21802516", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.uk:mortcaseaa", "d": "B", "s": 0, "db": "no", "dt": "disclosure control, cells blank"}
+{"key": "zenodo.org:14616480", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:bwhw-9jek", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:24136396", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:18942744", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:22818527", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:23607746", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:59173", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:5248308", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:23128948", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:21580966", "d": "good", "s": 1, "db": "no"}
+{"key": "data.ny.gov:cif3-ww3e", "d": "none", "n": "verification only where possible: mixed"}
+{"key": "zenodo.org:23535041", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.uk:kpi-ces16", "d": "none", "n": "an indicator series, under 100 rows"}
+{"key": "open.canada.ca:5e7acd31-b242-4f09-8a64-000af872d68f", "d": "B", "s": 0, "db": "no", "dt": "codes for missing and estimated measurements"}
+{"key": "zenodo.org:12568603", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:22705289", "d": "good", "s": 1, "db": "yes"}
+{"key": "zenodo.org:23190133", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.ie:l-site-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "d": "good", "s": 0, "db": "no"}
+{"key": "open.canada.ca:bbb65698-f8c4-4d0e-b0e4-1fa57043bba1", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "zenodo.org:18813629", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:23642132", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "open.canada.ca:a74878c6-19a7-44f1-90e3-5884800870ee", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "zenodo.org:15522411", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:11541211", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:20411711", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-19-ballyglass-pier-tide-gauge-co-mayo-ireland-2008-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "zenodo.org:22850960", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:10817772", "d": "S", "s": 0, "db": "unknown", "dt": "not yet quality assured"}
+{"key": "zenodo.org:18313509", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:21843221", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:23299020", "d": "S", "s": 0, "db": "no", "dt": "pages unreviewed, readings unresolved"}
+{"key": "zenodo.org:7556162", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:20134864", "d": "good", "s": 0, "db": "no"}
+{"key": "data.gov.ie:onal-tide-gauge-network-intgn-13-malin-head-portmore-pier-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "n": "caveats documented, wording not clear"}
+{"key": "data.gov.uk:northern-ireland-planning-statistics-annual-dataset", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:10818023", "d": "S", "s": 0, "db": "unknown", "dt": "not yet quality assured"}
+{"key": "zenodo.org:24055896", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:21923879", "d": "good", "s": 1, "db": "no"}
+{"key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "d": "none", "n": "not about the table, a cleaning step, a method sentence, a licence outside the bar or not a table"}
+{"key": "zenodo.org:21778718", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:4663809", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by zeros"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-14-ballycotton-harbour-tide-gauge-co-cork-ireland-2010-present", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.uk:national-non-hodgkin-lymphoma-audit-state-of-the-nation-report-2025", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:24354208", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.ie:pay-and-display-fees_areas_2026_fcc", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:21805177", "d": "G", "s": 0, "db": "no", "dt": "an incomplete data set"}
+{"key": "data.cityofnewyork.us:peyw-qepe", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:5e976319-9769-4f77-aab9-d170e0131efe", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:2364749d-70a0-4874-956d-a636401ac5a6", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:21501632", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:6809070", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:vajk-p37e", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:bbtf-6p3c", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:4656117", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by a median"}
+{"key": "zenodo.org:23128990", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.uk:mortcaselgd", "d": "B", "s": 0, "db": "no", "dt": "disclosure control, cells blank"}
+{"key": "data.gov.uk:kpi-ces14", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:23378000", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:14617176", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:22051029", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:xaa3-fatk", "d": "good", "s": 0, "db": "yes"}
+{"key": "data.cityofnewyork.us:ycfm-qijh", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-02-howth-harbour-tide-gauge-co-dublin-ireland-2017-present", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:21862974", "d": "G", "s": 0, "db": "yes", "dt": "incomplete records documented"}
+{"key": "zenodo.org:1303036", "d": "E", "s": 0, "db": "yes", "dt": "duplicates with introduced errors"}
+{"key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:268432", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.uk:road-condition-survey-2023-2024", "d": "E", "s": 0, "db": "yes", "dt": "records that appear duplicated"}
+{"key": "zenodo.org:23128992", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:21271031", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:c7ru-d68s", "d": "S", "s": 2, "db": "yes", "dt": "enrolment not audited for some schools"}
+{"key": "zenodo.org:11278238", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:23622265", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:20aa6a7a-37c1-4b79-abe8-d977cb4c8563", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-07-galway-port-tide-gauge-co-galway-ireland-2006-present", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.ny.gov:8wa7-87p5", "d": "none", "n": "verification only where possible: mixed"}
+{"key": "open.canada.ca:85eaed08-de08-41f5-ac2b-16a046b7158e", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:23268776", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:17038401", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:24703162", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:10655312", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:19047974", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.ie:atlantic-marine-energy-test-site-amets-cable-route", "d": "G", "s": 0, "db": "no", "dt": "data gaps while the buoys were out"}
+{"key": "data.gov.ie:cv16022-aranporcupine-nephrops-under-water-tv-uwtv-survey-2016", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:187dbcbc-7cc5-4a41-8e70-f2fa838f88d6", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:a345-26ab", "d": "good", "s": 0, "db": "yes"}
+{"key": "data.cityofnewyork.us:kuw6-zcm2", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:23975143", "d": "E", "s": 0, "db": "no", "dt": "duplicates and missing codes kept"}
+{"key": "data.cityofnewyork.us:bgiq-btw8", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:22737074", "d": "E", "s": 0, "db": "yes", "dt": "introduced data quality issues"}
+{"key": "data.cityofnewyork.us:enfh-gkve", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "open.canada.ca:8a1c5bbe-05aa-4808-bcaf-179b2b09b8a0", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:21233963", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.gov.uk:bnkrdishsct", "d": "B", "s": 0, "db": "no", "dt": "disclosure control, cells blank"}
+{"key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "data.cityofnewyork.us:wz6d-d3jb", "d": "S", "s": 0, "db": "yes", "dt": "self-reported by owners"}
+{"key": "open.canada.ca:4b595b87-ad3f-438c-8310-c3d545be1aee", "d": "S", "s": 0, "db": "yes", "dt": "raw data, quality not verified"}
+{"key": "zenodo.org:24434093", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded format"}
+{"key": "zenodo.org:13693256", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:smka-gz6w", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:7413650", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:1146764", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:burrishoole-catchment-river-water-level", "d": "G", "s": 0, "db": "no", "dt": "data gaps from instrumentation quality issues or maintenance"}
+{"key": "open.canada.ca:8e33f524-988f-494d-8602-b60c6ee90d87", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "zenodo.org:23439876", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:accessible-parking-pay-display-_fcc", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-16-dingle-harbour-tide-gauge-co-kerry-ireland-2016-present", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:sgsi-66kk", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "open.canada.ca:9b4355d0-fcbe-481c-bddd-3c52ade88ec7", "d": "G", "s": 0, "db": "no", "dt": "null cells where no data is reported"}
+{"key": "zenodo.org:6606950", "d": "good", "s": 1, "db": "yes"}
+{"key": "data.gov.uk:bnkrdisaa", "d": "B", "s": 0, "db": "no", "dt": "disclosure control, cells blank"}
+{"key": "zenodo.org:18967567", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:24084572", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:24408854", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:17877749", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:3951670", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:24689728", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:4654858", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by zeros"}
+{"key": "data.gov.uk:national-pancreatic-cancer-audit-state-of-the-nation-report-2025", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:23619311", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:22724676", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:7635138", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "open.canada.ca:86e4ae14-c9fb-409a-b758-20b2390e894f", "d": "S", "s": 0, "db": "unknown", "dt": "clients self-reported income source"}
+{"key": "data.cityofnewyork.us:6ucq-tfej", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:ballycotton-cocork-ireland-sea-surface-temperature-data-2010-", "d": "G", "s": 0, "db": "no", "dt": "a documented gap in the series"}
+{"key": "open.canada.ca:9d7ff914-bf17-4314-8a0e-63e9be022220", "d": "good", "s": 0, "db": "no"}
+{"key": "open.canada.ca:779ea77a-0ad1-42f2-853e-833e1cbb9a13", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:xni9-ncns", "d": "good", "s": 0, "db": "yes"}
+{"key": "data.cityofnewyork.us:hags-jh3e", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:dfv3-jzjw", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:4009497", "d": "good", "s": 0, "db": "no"}
+{"key": "zenodo.org:24096530", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "open.canada.ca:7dac1fec-93fc-11ea-a132-f48c505b2a29", "d": "good", "s": 0, "db": "yes"}
+{"key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:6wcu-cfa3", "d": "good", "s": 0, "db": "yes"}
+{"key": "open.canada.ca:1b36a356-defd-4813-acea-47bc3abd859b", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:19295636", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:24046984", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-06-kilrush-lough-tide-gauge-co-clare-ireland-2016-present", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:5129091", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by zeros"}
+{"key": "zenodo.org:24347665", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:15852130", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:7425539", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:3373693", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.cityofnewyork.us:a6kg-wufg", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:7317517", "d": "good", "s": 0, "db": "yes"}
+{"key": "zenodo.org:23649280", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:24055554", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.uk:kpi-hm01", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:18297683", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:5122232", "d": "E", "s": 0, "db": "no", "dt": "missing values replaced by zeros"}
+{"key": "data.gov.ie:accessible_parking_spaces_fcc", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:14723300", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:24705000", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "data.gov.ie:cv17017-nephrops-galway-bay-porcupine-underwater-tv-uwtv-survey", "d": "none", "n": "generic wording, a cleaning step, not about the table, mixed, small, not a table or an excluded licence or format"}
+{"key": "zenodo.org:3999420", "d": "good", "s": 0, "db": "yes"}

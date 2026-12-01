@@ -1,0 +1,1302 @@
+{
+ "seed": 11,
+ "kaggle_token_in_place": true,
+ "drawn_per_label": 60,
+ "replacements_per_label": 30,
+ "caps": {
+  "family": 3,
+  "cap_group": 10,
+  "defect_type_dirty": 20
+ },
+ "good": {
+  "order": [
+   "A-G029",
+   "A-G039",
+   "A-G028",
+   "A-G054",
+   "A-G015",
+   "A-G055",
+   "A-G049",
+   "A-G060",
+   "A-G034",
+   "A-G058",
+   "A-G021",
+   "A-G025",
+   "A-G066",
+   "A-G030",
+   "A-G061",
+   "A-G023",
+   "A-G050",
+   "A-G035",
+   "A-G024",
+   "A-G065",
+   "A-G026",
+   "A-G031",
+   "A-G068",
+   "A-G022",
+   "A-G032",
+   "A-G056",
+   "A-G051",
+   "A-G014",
+   "A-G044",
+   "A-G053",
+   "A-G002",
+   "A-G004",
+   "A-G011",
+   "A-G041",
+   "A-G001",
+   "A-G018",
+   "A-G052",
+   "A-G033",
+   "A-G046",
+   "A-G003",
+   "A-G042",
+   "A-G012",
+   "A-G016",
+   "A-G027",
+   "A-G064",
+   "A-G013",
+   "A-G059",
+   "A-G047",
+   "A-G048",
+   "A-G038",
+   "A-G069",
+   "A-G019",
+   "A-G020",
+   "A-G045",
+   "A-G067",
+   "A-G040",
+   "A-X001",
+   "A-G037",
+   "A-G057",
+   "A-G062",
+   "A-G043",
+   "A-G063",
+   "A-G036"
+  ],
+  "drawn": [
+   {
+    "id": "A-G039",
+    "database_style": "no",
+    "family": "data.gov.ie:malin head sea surface temperature",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G015",
+    "database_style": "yes",
+    "family": "open.canada.ca:psc validated post-secondary institutions",
+    "cap_group": "open.canada.ca:public service commission of canada",
+    "publisher_key": "public service commission of canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G049",
+    "database_style": "no",
+    "family": "zenodo.org:orfnd a source verified odia",
+    "cap_group": "zenodo.org:bani bhusan praharaj, behera, dayal kumar",
+    "publisher_key": "bani bhusan praharaj, behera, dayal kumar",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G025",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:demographic data 2015-2016",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G066",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:verified locations city-funded social service contracts",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G030",
+    "database_style": "no",
+    "family": "zenodo.org:phishing email curated datasets",
+    "cap_group": "zenodo.org:arifa islam, champa",
+    "publisher_key": "arifa islam, champa",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G023",
+    "database_style": "no",
+    "family": "zenodo.org:data supporting a one health",
+    "cap_group": "zenodo.org:redacted for review",
+    "publisher_key": "redacted for review",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G035",
+    "database_style": "yes",
+    "family": "zenodo.org:harmonized drug dataset hdd",
+    "cap_group": "zenodo.org:haibe-kains, benjamin, bannon, james",
+    "publisher_key": "haibe-kains, benjamin, bannon, james",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G065",
+    "database_style": "yes",
+    "family": "zenodo.org:a curated database of fungal",
+    "cap_group": "zenodo.org:jakub m. bartoszewicz, ferdous nasri",
+    "publisher_key": "jakub m. bartoszewicz, ferdous nasri",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G068",
+    "database_style": "no",
+    "family": "zenodo.org:mtd a high quality dataset",
+    "cap_group": "zenodo.org:gou, qiaolin",
+    "publisher_key": "gou, qiaolin",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G022",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:verified locations city-funded social service contracts",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G032",
+    "database_style": "no",
+    "family": "open.canada.ca:newfoundland marine refuge fish classification",
+    "cap_group": "open.canada.ca:fisheries and oceans canada | pêches et océans canada",
+    "publisher_key": "fisheries and oceans canada | pêches et océans canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G056",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:stream locations and characteristics in",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of parks and recreation (dpr)",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G014",
+    "database_style": "yes",
+    "family": "open.canada.ca:s-211 supply chains act reports",
+    "cap_group": "open.canada.ca:public safety canada",
+    "publisher_key": "public safety canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G053",
+    "database_style": "yes",
+    "family": "open.canada.ca:major canadian oil and natural",
+    "cap_group": "open.canada.ca:canada energy regulator | la régie de l’énergie du canada",
+    "publisher_key": "canada energy regulator | la régie de l’énergie du canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G002",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:housing database project level files",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of city planning (dcp)",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G004",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:dohmh health map hepatitis",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of health and mental hygiene",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G041",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:verified locations city-funded social service contracts",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G033",
+    "database_style": "no",
+    "family": "open.canada.ca:air quality index poor and",
+    "cap_group": "open.canada.ca:government of alberta | gouvernement de l'alberta",
+    "publisher_key": "government of alberta | gouvernement de l'alberta",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G003",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:audited register data",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G012",
+    "database_style": "yes",
+    "family": "open.canada.ca:s-211 supply chains act reports",
+    "cap_group": "open.canada.ca:public safety canada",
+    "publisher_key": "public safety canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G016",
+    "database_style": "yes",
+    "family": "data.gov.uk:nio organogram staff roles salaries",
+    "cap_group": "data.gov.uk:northern ireland office",
+    "publisher_key": "northern ireland office",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G064",
+    "database_style": "no",
+    "family": "zenodo.org:progluedb",
+    "cap_group": "zenodo.org:qi, zhongqi, shen, nanqi",
+    "publisher_key": "qi, zhongqi, shen, nanqi",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G013",
+    "database_style": "yes",
+    "family": "open.canada.ca:s-211 supply chains act reports",
+    "cap_group": "open.canada.ca:public safety canada",
+    "publisher_key": "public safety canada",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G059",
+    "database_style": "no",
+    "family": "open.canada.ca:air quality index percentage of",
+    "cap_group": "open.canada.ca:government of alberta | gouvernement de l'alberta",
+    "publisher_key": "government of alberta | gouvernement de l'alberta",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G048",
+    "database_style": "no",
+    "family": "data.gov.uk:northern ireland planning statistics annual",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G069",
+    "database_style": "yes",
+    "family": "zenodo.org:nuclear receptor activity nura dataset",
+    "cap_group": "zenodo.org:cecile valsecchi, francesca grisoni",
+    "publisher_key": "cecile valsecchi, francesca grisoni",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G045",
+    "database_style": "yes",
+    "family": "zenodo.org:yemeni proverbs",
+    "cap_group": "zenodo.org:thmer, nasser, al-laith, ali",
+    "publisher_key": "thmer, nasser, al-laith, ali",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G067",
+    "database_style": "yes",
+    "family": "zenodo.org:curated ataxia gene list",
+    "cap_group": "zenodo.org:rafehi, haloom",
+    "publisher_key": "rafehi, haloom",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G043",
+    "database_style": "yes",
+    "family": "zenodo.org:mediterranean forest tree species locations",
+    "cap_group": "zenodo.org:garcía millán, virginia elena",
+    "publisher_key": "garcía millán, virginia elena",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G063",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:class size school level detail",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": null,
+    "class": null,
+    "status": "checked"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-G029",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G028",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G054",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G055",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G060",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G034",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G058",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G021",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G061",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G050",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G024",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G026",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G031",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G051",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G044",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G011",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G001",
+    "reason": "family cap (3): data.cityofnewyork.us:verified locations city-funded social service contracts"
+   },
+   {
+    "id": "A-G018",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G052",
+    "reason": "family cap (3): data.cityofnewyork.us:verified locations city-funded social service contracts"
+   },
+   {
+    "id": "A-G046",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G042",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G027",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G047",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G038",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G019",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G020",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G040",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-X001",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G037",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G057",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G062",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G036",
+    "reason": "not eligible"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.cityofnewyork.us:verified locations city-funded social service contracts": 3,
+    "open.canada.ca:s-211 supply chains act reports": 3,
+    "data.cityofnewyork.us:audited register data": 1,
+    "data.cityofnewyork.us:class size school level detail": 1,
+    "data.cityofnewyork.us:demographic data 2015-2016": 1,
+    "data.cityofnewyork.us:dohmh health map hepatitis": 1,
+    "data.cityofnewyork.us:housing database project level files": 1,
+    "data.cityofnewyork.us:stream locations and characteristics in": 1,
+    "data.gov.ie:malin head sea surface temperature": 1,
+    "data.gov.uk:nio organogram staff roles salaries": 1,
+    "data.gov.uk:northern ireland planning statistics annual": 1,
+    "open.canada.ca:air quality index percentage of": 1,
+    "open.canada.ca:air quality index poor and": 1,
+    "open.canada.ca:major canadian oil and natural": 1,
+    "open.canada.ca:newfoundland marine refuge fish classification": 1,
+    "open.canada.ca:psc validated post-secondary institutions": 1,
+    "zenodo.org:a curated database of fungal": 1,
+    "zenodo.org:curated ataxia gene list": 1,
+    "zenodo.org:data supporting a one health": 1,
+    "zenodo.org:harmonized drug dataset hdd": 1,
+    "zenodo.org:mediterranean forest tree species locations": 1,
+    "zenodo.org:mtd a high quality dataset": 1,
+    "zenodo.org:nuclear receptor activity nura dataset": 1,
+    "zenodo.org:orfnd a source verified odia": 1,
+    "zenodo.org:phishing email curated datasets": 1,
+    "zenodo.org:progluedb": 1,
+    "zenodo.org:yemeni proverbs": 1
+   },
+   "cap_group": {
+    "data.cityofnewyork.us": 9,
+    "open.canada.ca:public safety canada": 3,
+    "open.canada.ca:government of alberta | gouvernement de l'alberta": 2,
+    "data.gov.ie:marine institute": 1,
+    "data.gov.uk:northern ireland office": 1,
+    "data.gov.uk:opendatani": 1,
+    "open.canada.ca:canada energy regulator | la régie de l’énergie du canada": 1,
+    "open.canada.ca:fisheries and oceans canada | pêches et océans canada": 1,
+    "open.canada.ca:public service commission of canada": 1,
+    "zenodo.org:arifa islam, champa": 1,
+    "zenodo.org:bani bhusan praharaj, behera, dayal kumar": 1,
+    "zenodo.org:cecile valsecchi, francesca grisoni": 1,
+    "zenodo.org:garcía millán, virginia elena": 1,
+    "zenodo.org:gou, qiaolin": 1,
+    "zenodo.org:haibe-kains, benjamin, bannon, james": 1,
+    "zenodo.org:jakub m. bartoszewicz, ferdous nasri": 1,
+    "zenodo.org:qi, zhongqi, shen, nanqi": 1,
+    "zenodo.org:rafehi, haloom": 1,
+    "zenodo.org:redacted for review": 1,
+    "zenodo.org:thmer, nasser, al-laith, ali": 1
+   },
+   "database_style": {
+    "yes": 21,
+    "no": 10
+   },
+   "defect_type": {
+    "null": 31
+   },
+   "class": {
+    "null": 31
+   },
+   "status": {
+    "checked": 31
+   }
+  },
+  "twin_originals": [
+   {
+    "id": "A-G015",
+    "publisher": "public service commission of canada",
+    "drawn": true
+   },
+   {
+    "id": "A-G025",
+    "publisher": "department of education (doe)",
+    "drawn": true
+   },
+   {
+    "id": "A-G066",
+    "publisher": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "drawn": true
+   },
+   {
+    "id": "A-G035",
+    "publisher": "haibe-kains, benjamin, bannon, james",
+    "drawn": true
+   },
+   {
+    "id": "A-G065",
+    "publisher": "jakub m. bartoszewicz, ferdous nasri",
+    "drawn": true
+   },
+   {
+    "id": "A-G056",
+    "publisher": "department of parks and recreation (dpr)",
+    "drawn": true
+   },
+   {
+    "id": "A-G014",
+    "publisher": "public safety canada",
+    "drawn": true
+   },
+   {
+    "id": "A-G053",
+    "publisher": "canada energy regulator | la régie de l’énergie du canada",
+    "drawn": true
+   },
+   {
+    "id": "A-G002",
+    "publisher": "department of city planning (dcp)",
+    "drawn": true
+   },
+   {
+    "id": "A-G004",
+    "publisher": "department of health and mental hygiene",
+    "drawn": true
+   },
+   {
+    "id": "A-G016",
+    "publisher": "northern ireland office",
+    "drawn": true
+   },
+   {
+    "id": "A-G069",
+    "publisher": "cecile valsecchi, francesca grisoni",
+    "drawn": true
+   },
+   {
+    "id": "A-G045",
+    "publisher": "thmer, nasser, al-laith, ali",
+    "drawn": true
+   },
+   {
+    "id": "A-G067",
+    "publisher": "rafehi, haloom",
+    "drawn": true
+   },
+   {
+    "id": "A-G043",
+    "publisher": "garcía millán, virginia elena",
+    "drawn": true
+   }
+  ]
+ },
+ "dirty": {
+  "order": [
+   "A-D054",
+   "A-D022",
+   "A-D064",
+   "A-D057",
+   "A-D018",
+   "A-D023",
+   "A-D056",
+   "A-D046",
+   "A-D047",
+   "A-D014",
+   "A-D002",
+   "A-D009",
+   "A-D024",
+   "A-D036",
+   "A-D027",
+   "A-D044",
+   "A-D037",
+   "A-D030",
+   "A-D032",
+   "A-D048",
+   "A-D021",
+   "A-D008",
+   "A-D017",
+   "A-D053",
+   "A-D019",
+   "A-D028",
+   "A-D042",
+   "A-D015",
+   "A-D025",
+   "A-D061",
+   "A-D049",
+   "A-D016",
+   "A-D065",
+   "A-D043",
+   "A-D004",
+   "A-D005",
+   "A-D034",
+   "A-D001",
+   "A-D011",
+   "A-D050",
+   "A-D026",
+   "A-D039",
+   "A-D003",
+   "A-D062",
+   "A-D045",
+   "A-D035",
+   "A-D006",
+   "A-D010",
+   "A-D020",
+   "A-D029",
+   "A-D007",
+   "A-D059",
+   "A-D051",
+   "A-D040",
+   "A-D041",
+   "A-D031",
+   "A-D063",
+   "A-D052",
+   "A-D012",
+   "A-D013",
+   "A-D038",
+   "A-D055",
+   "A-D033",
+   "A-D066",
+   "A-D060",
+   "A-D058"
+  ],
+  "drawn": [
+   {
+    "id": "A-D022",
+    "database_style": "no",
+    "family": "open.canada.ca:interpolated census of agriculture",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "defect_type": "suppression sentinel -1",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D064",
+    "database_style": "no",
+    "family": "data.gov.ie:ballycotton co cork ireland sea",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "defect_type": "a documented gap in the series",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D057",
+    "database_style": "yes",
+    "family": "open.canada.ca:scientific trawl surveys of american",
+    "cap_group": "open.canada.ca:fisheries and oceans canada | pêches et océans canada",
+    "publisher_key": "fisheries and oceans canada | pêches et océans canada",
+    "defect_type": "raw data, quality not verified",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D056",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:bedbug reporting",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of housing preservation and development (hpd)",
+    "defect_type": "self-reported by owners",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D047",
+    "database_style": "no",
+    "family": "data.gov.uk:mortgages cases received and disposed",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": "disclosure control, cells blank",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D014",
+    "database_style": "no",
+    "family": "open.canada.ca:saskatchewan historical ambient air quality validated",
+    "cap_group": "open.canada.ca:government of saskatchewan",
+    "publisher_key": "government of saskatchewan",
+    "defect_type": "invalid sentinel values",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D002",
+    "database_style": "yes",
+    "family": "open.canada.ca:dfo eastern canada commercial fishing",
+    "cap_group": "open.canada.ca:fisheries and oceans canada",
+    "publisher_key": "fisheries and oceans canada",
+    "defect_type": "entry errors",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D009",
+    "database_style": "no",
+    "family": "open.canada.ca:saskatchewan historical ambient air quality validated",
+    "cap_group": "open.canada.ca:government of saskatchewan",
+    "publisher_key": "government of saskatchewan",
+    "defect_type": "invalid sentinel values",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D037",
+    "database_style": "no",
+    "family": "data.gov.uk:mortgages cases received and disposed",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": "disclosure control, cells blank",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D030",
+    "database_style": "no",
+    "family": "zenodo.org:soweki water demand dataset",
+    "cap_group": "zenodo.org:sehmer, felix, hoffmann, maximilian",
+    "publisher_key": "sehmer, felix, hoffmann, maximilian",
+    "defect_type": "missing values, outliers and inconsistent points documented",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D032",
+    "database_style": "no",
+    "family": "open.canada.ca:interpolated census of agriculture",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "defect_type": "suppression sentinel -1",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D021",
+    "database_style": "no",
+    "family": "open.canada.ca:air quality and climate monitoring",
+    "cap_group": "open.canada.ca:government of british columbia | gouvernment de la colombie-brita",
+    "publisher_key": "government of british columbia | gouvernment de la colombie-britannique",
+    "defect_type": "unverified raw hourly data, not quality assured",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D017",
+    "database_style": "no",
+    "family": "data.gov.uk:mortgages cases received and disposed",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": "disclosure control, cells blank",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D042",
+    "database_style": "no",
+    "family": "zenodo.org:yichuan yizhuan yichuan commentary on",
+    "cap_group": "zenodo.org:chu, chen-yu",
+    "publisher_key": "chu, chen-yu",
+    "defect_type": "pages unreviewed, readings unresolved",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D015",
+    "database_style": "no",
+    "family": "open.canada.ca:cndss notifiable disease counts",
+    "cap_group": "open.canada.ca:public health agency of canada",
+    "publisher_key": "public health agency of canada",
+    "defect_type": "years not reported",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D025",
+    "database_style": "no",
+    "family": "open.canada.ca:meteorological observations",
+    "cap_group": "open.canada.ca:environment and climate change canada | environnement et changeme",
+    "publisher_key": "environment and climate change canada | environnement et changement climatique canada",
+    "defect_type": "limited quality assurance, not quality-controlled values",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D061",
+    "database_style": "no",
+    "family": "data.gov.uk:bankruptcies participants disposed",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": "disclosure control, cells blank",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D043",
+    "database_style": "yes",
+    "family": "zenodo.org:orphacode as a non standard",
+    "cap_group": "zenodo.org:zoch, michele, reinecke, ines",
+    "publisher_key": "zoch, michele, reinecke, ines",
+    "defect_type": "not yet quality assured",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D004",
+    "database_style": "no",
+    "family": "data.gov.uk:leeds bins app lookups",
+    "cap_group": "data.gov.uk:data mill north",
+    "publisher_key": "data mill north",
+    "defect_type": "duplicates",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D005",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:restaurant inspection results",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of health and mental hygiene",
+    "defect_type": "entry errors",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D001",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:nypd officer profile training",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "police department (nypd)",
+    "defect_type": "entry errors",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D011",
+    "database_style": "no",
+    "family": "open.canada.ca:saskatchewan historical ambient air quality validated",
+    "cap_group": "open.canada.ca:government of saskatchewan",
+    "publisher_key": "government of saskatchewan",
+    "defect_type": "invalid sentinel values",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D050",
+    "database_style": "no",
+    "family": "data.gov.uk:road condition survey",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "defect_type": "records that appear duplicated",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D026",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:college board results 2010",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": "self-reported enrolment",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D039",
+    "database_style": "no",
+    "family": "open.canada.ca:interpolated census of agriculture",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "defect_type": "suppression sentinel -1",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D035",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:college board results 2010",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": "self-reported graduation and enrolment",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D007",
+    "database_style": "yes",
+    "family": "zenodo.org:employment survey dataset (raw and analyzed results)",
+    "cap_group": "zenodo.org:22310769",
+    "publisher_key": "zenodo depositor (the dataset's authors)",
+    "defect_type": "mixed defects (labels, text-coded numbers, disguised missing markers, duplicates)",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D051",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:demographic snapshot",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "defect_type": "enrolment not audited for some schools",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D041",
+    "database_style": "yes",
+    "family": "zenodo.org:mapping of orphacodes to snomed",
+    "cap_group": "zenodo.org:zoch, michele, reinecke, ines",
+    "publisher_key": "zoch, michele, reinecke, ines",
+    "defect_type": "not yet quality assured",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D031",
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:nyc drinking water tank inspections",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of health and mental hygiene (dohmh)",
+    "defect_type": "self-reported inspections",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D063",
+    "database_style": "no",
+    "family": "open.canada.ca:employment service es client outcomes",
+    "cap_group": "open.canada.ca:government of ontario | gouvernement de l'ontario",
+    "publisher_key": "government of ontario | gouvernement de l'ontario",
+    "defect_type": "clients self-reported income source",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D052",
+    "database_style": "no",
+    "family": "data.gov.ie:atlantic marine energy test site",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "defect_type": "data gaps while the buoys were out",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D038",
+    "database_style": "no",
+    "family": "open.canada.ca:archive automated snow weather station",
+    "cap_group": "open.canada.ca:government of british columbia | gouvernment de la colombie-brita",
+    "publisher_key": "government of british columbia | gouvernment de la colombie-britannique",
+    "defect_type": "codes for missing and estimated measurements",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D055",
+    "database_style": "no",
+    "family": "data.gov.uk:bankruptcies participants disposed",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "defect_type": "disclosure control, cells blank",
+    "class": "B",
+    "status": "checked"
+   },
+   {
+    "id": "A-D033",
+    "database_style": "yes",
+    "family": "open.canada.ca:scientific longline survey of atlantic",
+    "cap_group": "open.canada.ca:fisheries and oceans canada | pêches et océans canada",
+    "publisher_key": "fisheries and oceans canada | pêches et océans canada",
+    "defect_type": "missing data in various columns, use with caution",
+    "class": "B",
+    "status": "checked"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-D054",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D018",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D023",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D046",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D024",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D036",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D027",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D044",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D048",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D008",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D053",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D019",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D028",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D049",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D016",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D065",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D034",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D003",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D062",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D045",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D006",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D010",
+    "reason": "family cap (3): open.canada.ca:saskatchewan historical ambient air quality validated"
+   },
+   {
+    "id": "A-D020",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D029",
+    "reason": "family cap (3): open.canada.ca:interpolated census of agriculture"
+   },
+   {
+    "id": "A-D059",
+    "reason": "family cap (3): open.canada.ca:interpolated census of agriculture"
+   },
+   {
+    "id": "A-D040",
+    "reason": "family cap (3): open.canada.ca:interpolated census of agriculture"
+   },
+   {
+    "id": "A-D012",
+    "reason": "family cap (3): open.canada.ca:saskatchewan historical ambient air quality validated"
+   },
+   {
+    "id": "A-D013",
+    "reason": "family cap (3): open.canada.ca:saskatchewan historical ambient air quality validated"
+   },
+   {
+    "id": "A-D066",
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D060",
+    "reason": "family cap (3): open.canada.ca:interpolated census of agriculture"
+   },
+   {
+    "id": "A-D058",
+    "reason": "not eligible"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.gov.uk:mortgages cases received and disposed": 3,
+    "open.canada.ca:interpolated census of agriculture": 3,
+    "open.canada.ca:saskatchewan historical ambient air quality validated": 3,
+    "data.cityofnewyork.us:college board results 2010": 2,
+    "data.gov.uk:bankruptcies participants disposed": 2,
+    "data.cityofnewyork.us:bedbug reporting": 1,
+    "data.cityofnewyork.us:demographic snapshot": 1,
+    "data.cityofnewyork.us:nyc drinking water tank inspections": 1,
+    "data.cityofnewyork.us:nypd officer profile training": 1,
+    "data.cityofnewyork.us:restaurant inspection results": 1,
+    "data.gov.ie:atlantic marine energy test site": 1,
+    "data.gov.ie:ballycotton co cork ireland sea": 1,
+    "data.gov.uk:leeds bins app lookups": 1,
+    "data.gov.uk:road condition survey": 1,
+    "open.canada.ca:air quality and climate monitoring": 1,
+    "open.canada.ca:archive automated snow weather station": 1,
+    "open.canada.ca:cndss notifiable disease counts": 1,
+    "open.canada.ca:dfo eastern canada commercial fishing": 1,
+    "open.canada.ca:employment service es client outcomes": 1,
+    "open.canada.ca:meteorological observations": 1,
+    "open.canada.ca:scientific longline survey of atlantic": 1,
+    "open.canada.ca:scientific trawl surveys of american": 1,
+    "zenodo.org:employment survey dataset (raw and analyzed results)": 1,
+    "zenodo.org:mapping of orphacodes to snomed": 1,
+    "zenodo.org:orphacode as a non standard": 1,
+    "zenodo.org:soweki water demand dataset": 1,
+    "zenodo.org:yichuan yizhuan yichuan commentary on": 1
+   },
+   "cap_group": {
+    "data.cityofnewyork.us": 7,
+    "data.gov.uk:opendatani": 5,
+    "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire": 3,
+    "open.canada.ca:government of saskatchewan": 3,
+    "data.gov.ie:marine institute": 2,
+    "open.canada.ca:fisheries and oceans canada | pêches et océans canada": 2,
+    "open.canada.ca:government of british columbia | gouvernment de la colombie-brita": 2,
+    "zenodo.org:zoch, michele, reinecke, ines": 2,
+    "data.gov.uk:city of york council": 1,
+    "data.gov.uk:data mill north": 1,
+    "open.canada.ca:environment and climate change canada | environnement et changeme": 1,
+    "open.canada.ca:fisheries and oceans canada": 1,
+    "open.canada.ca:government of ontario | gouvernement de l'ontario": 1,
+    "open.canada.ca:public health agency of canada": 1,
+    "zenodo.org:22310769": 1,
+    "zenodo.org:chu, chen-yu": 1,
+    "zenodo.org:sehmer, felix, hoffmann, maximilian": 1
+   },
+   "database_style": {
+    "no": 22,
+    "yes": 13
+   },
+   "defect_type": {
+    "disclosure control, cells blank": 5,
+    "entry errors": 3,
+    "invalid sentinel values": 3,
+    "suppression sentinel -1": 3,
+    "not yet quality assured": 2,
+    "a documented gap in the series": 1,
+    "clients self-reported income source": 1,
+    "codes for missing and estimated measurements": 1,
+    "data gaps while the buoys were out": 1,
+    "duplicates": 1,
+    "enrolment not audited for some schools": 1,
+    "limited quality assurance, not quality-controlled values": 1,
+    "missing data in various columns, use with caution": 1,
+    "missing values, outliers and inconsistent points documented": 1,
+    "mixed defects (labels, text-coded numbers, disguised missing markers, duplicates)": 1,
+    "pages unreviewed, readings unresolved": 1,
+    "raw data, quality not verified": 1,
+    "records that appear duplicated": 1,
+    "self-reported by owners": 1,
+    "self-reported enrolment": 1,
+    "self-reported graduation and enrolment": 1,
+    "self-reported inspections": 1,
+    "unverified raw hourly data, not quality assured": 1,
+    "years not reported": 1
+   },
+   "class": {
+    "E": 13,
+    "S": 12,
+    "B": 7,
+    "G": 3
+   },
+   "status": {
+    "checked": 35
+   }
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{"id": "A-G029", "r": "fail", "why": "8 rows on the view, under 100", "db": "yes", "rows": 8}
+{"id": "A-G039", "r": "pass", "why": "CC BY 4.0 on the record, CSV resource, quality control with flags stated; the duplicate-sensor sentence is not a defect", "db": "no", "rows": null}
+{"id": "A-G028", "r": "fail", "why": "the file is a ZIP of sequences; the material table format is not stated, so no plain table is shown", "db": "unknown", "rows": null}
+{"id": "A-G054", "r": "fail", "why": "the only file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-G015", "r": "pass", "why": "OGL Canada, CSV resources, the dataset is the list the sentence describes", "db": "yes", "rows": null}
+{"id": "A-G055", "r": "fail", "why": "the page says demographic information is missing in rare cases, so nothing-says-otherwise fails", "db": "yes", "rows": 192}
+{"id": "A-G049", "r": "pass", "why": "cc-by-4.0, ORFND.csv, verification and quality control stated; limitations are generic", "db": "no", "rows": null}
+{"id": "A-G060", "r": "fail", "why": "the page says demographic information is missing in rare cases", "db": "yes", "rows": 192}
+{"id": "A-G034", "r": "fail", "why": "the page says demographic information is missing in rare cases", "db": "yes", "rows": 192}
+{"id": "A-G058", "r": "fail", "why": "resources are PDF, XLSX and a website, no CSV, TSV or JSON", "db": "no", "rows": null}
+{"id": "A-G021", "r": "fail", "why": "the file is a ZIP holding XLSX workbooks and scripts, not a plain table", "db": "no", "rows": null}
+{"id": "A-G025", "r": "pass", "why": "NYC portal terms, 192 rows, a note that counts rest on the audited register and no defect words on the page", "db": "yes", "rows": 192}
+{"id": "A-G066", "r": "pass", "why": "NYC portal terms, 262 rows, agency-verified", "db": "yes", "rows": 262}
+{"id": "A-G030", "r": "pass", "why": "cc-by-4.0, CSV files (the largest 123 MB), curation stated", "db": "no", "rows": null}
+{"id": "A-G061", "r": "fail", "why": "a 285 MB ZIP whose contents and formats the record does not state", "db": "unknown", "rows": null}
+{"id": "A-G023", "r": "pass", "why": "cc-by-4.0, OneHealthSustainability_Data.csv, extracted fields verified by reviewers; no defect sentence", "db": "no", "rows": null}
+{"id": "A-G050", "r": "fail", "why": "resources are PDF and XLSX only", "db": "no", "rows": null}
+{"id": "A-G035", "r": "pass", "why": "cc-by-4.0, TSV files (the largest 466 MB), curated; compound tables with identifiers", "db": "yes", "rows": null}
+{"id": "A-G024", "r": "fail", "why": "the CSV files are 2 to 5 KB, too small to hold 100 rows", "db": "no", "rows": null}
+{"id": "A-G065", "r": "pass", "why": "cc-by-4.0, all_data_2022-12-11.csv (7 MB), manually curated labels", "db": "yes", "rows": null}
+{"id": "A-G026", "r": "fail", "why": "the data file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-G051", "r": "fail", "why": "the data file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-G031", "r": "fail", "why": "a 168 KB ZIP whose contents the record does not state", "db": "unknown", "rows": null}
+{"id": "A-G068", "r": "pass", "why": "cc-by-4.0, Dual_targets.csv (60 MB), curated and filtered; no key is named, so not database-style", "db": "no", "rows": null}
+{"id": "A-G022", "r": "pass", "why": "NYC portal terms, 5,065 rows, agency-verified, ids in the columns", "db": "yes", "rows": 5065}
+{"id": "A-G032", "r": "pass", "why": "OGL Canada, annotations in nmarine_csv.zip (1 MB), curated subset; the images are not downloaded; annotations without a key", "db": "no", "rows": null}
+{"id": "A-G056", "r": "pass", "why": "NYC portal terms, 3,984 rows, field verified, one row per stream reach", "db": "yes", "rows": 3984}
+{"id": "A-G014", "r": "pass", "why": "OGL Canada, CSV, quality assurance review stated; the disclaimer is generic; one row per report", "db": "yes", "rows": null}
+{"id": "A-G044", "r": "fail", "why": "the description says there may be short term data gaps from maintenance and re-deployments", "db": "no", "rows": null}
+{"id": "A-G053", "r": "pass", "why": "OGL Canada, CSV, curated financial data; the disclaimer is generic; rows keyed by pipeline and period", "db": "yes", "rows": null}
+{"id": "A-G002", "r": "pass", "why": "NYC portal terms, 111,909 rows, quality assurance and control checks stated", "db": "yes", "rows": 111909}
+{"id": "A-G004", "r": "pass", "why": "NYC portal terms, 510 rows, programs verified by DOHMH", "db": "yes", "rows": 510}
+{"id": "A-G033", "r": "pass", "why": "OGL Alberta, CSV, built from quality-assured and quality-controlled data; an annual summary without a key", "db": "no", "rows": null}
+{"id": "A-G046", "r": "fail", "why": "the file is a ZIP whose contents the record does not state", "db": "unknown", "rows": null}
+{"id": "A-G042", "r": "fail", "why": "the file is a ZIP whose contents (28 tables) and formats the record does not state", "db": "unknown", "rows": null}
+{"id": "A-G012", "r": "pass", "why": "OGL Canada, CSV 3.7 MB, quality assurance review stated; generic disclaimer", "db": "yes", "rows": null}
+{"id": "A-G016", "r": "pass", "why": "CC BY on the record and OGL in the text (both in the bar), CSV, validated; row count not stated", "db": "yes", "rows": null}
+{"id": "A-G027", "r": "fail", "why": "the only file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-G064", "r": "pass", "why": "cc-by-4.0, ProglueDB.csv (68 MB), curated; processing steps are not defects", "db": "no", "rows": null}
+{"id": "A-G013", "r": "pass", "why": "OGL Canada, CSV 3.5 MB, quality assurance review stated; generic disclaimer", "db": "yes", "rows": null}
+{"id": "A-G059", "r": "pass", "why": "OGL Alberta, CSV, built from quality-assured data; an annual summary without a key", "db": "no", "rows": null}
+{"id": "A-G047", "r": "fail", "why": "the file is a 147 KB ZIP whose contents the record does not state", "db": "unknown", "rows": null}
+{"id": "A-G048", "r": "pass", "why": "OGL, CSV 7.1 MB, finalised and validated information; no key named", "db": "no", "rows": null}
+{"id": "A-G038", "r": "fail", "why": "the file is a ZIP whose contents the record does not fully state as plain tables", "db": "unknown", "rows": null}
+{"id": "A-G069", "r": "pass", "why": "cc-by-4.0, NURA_v1.0.0.csv (3.8 MB), curated and integrated; one row per molecule", "db": "yes", "rows": 15247}
+{"id": "A-G019", "r": "fail", "why": "the only file is an xlsx workbook, 127 posts", "db": "no", "rows": 127}
+{"id": "A-G020", "r": "fail", "why": "the file is a 7.9 MB ZIP package of datasets and scripts, contents not stated as plain tables", "db": "unknown", "rows": null}
+{"id": "A-G045", "r": "pass", "why": "cc-by-4.0, Yemeni_proverbs.json (2.3 MB) with a unique id field, entries manually verified", "db": "yes", "rows": null}
+{"id": "A-G067", "r": "pass", "why": "cc-by-4.0, a 223 KB plain text list, curated with priority labels", "db": "yes", "rows": null}
+{"id": "A-G040", "r": "fail", "why": "the data file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-G037", "r": "fail", "why": "the description says there may be short term data gaps", "db": "no", "rows": null}
+{"id": "A-G057", "r": "fail", "why": "the data file is xlsx, and the page documents missing value codes -9 and -1 and that errors cannot be ruled out", "db": "no", "rows": null}
+{"id": "A-G062", "r": "fail", "why": "the page says weights are not reported for some sites because of inconsistencies", "db": "yes", "rows": null}
+{"id": "A-G043", "r": "pass", "why": "cc-by-4.0, CSV 6.8 MB, visually inspected records and a quality-control workflow; tabular schema", "db": "yes", "rows": null}
+{"id": "A-G036", "r": "fail", "why": "the data file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-D054", "r": "fail", "why": "a 9 GB ZIP, over the 2 GB limit", "db": "yes", "rows": null}
+{"id": "A-D022", "r": "pass", "why": "OGL Canada, CSV listed; the page documents suppressed cells as -1 and null cells, so class E (sentinel) with the -1 sentence as the quote", "db": "no", "rows": null}
+{"id": "A-D064", "r": "pass", "why": "CC BY 4.0, CSV; the page documents a gap in 2023/2024 from sensor failure (class G)", "db": "no", "rows": null}
+{"id": "A-D057", "r": "pass", "why": "OGL Canada, CSV; the page says raw data and quality not verified (class S); rows keyed by date, station and tow", "db": "yes", "rows": null}
+{"id": "A-D018", "r": "fail", "why": "the data resources are GeoJSON and WMS, a spatial layer and not a table", "db": "no", "rows": null}
+{"id": "A-D023", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D056", "r": "pass", "why": "NYC portal terms, 727,059 rows, self-reported by owners (class S), one row per building filing", "db": "yes", "rows": 727059}
+{"id": "A-D046", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D047", "r": "pass", "why": "OGL, CSV, the page documents disclosure control and cells left blank (class B); a table of counts without a key", "db": "no", "rows": null}
+{"id": "A-D014", "r": "pass", "why": "Government of Saskatchewan open licence (provincial, in the bar), CSV, the page documents invalid values -9999, -999 and 9980 (class E); an hourly series", "db": "no", "rows": null}
+{"id": "A-D002", "r": "pass", "why": "OGL Canada, CSV listed, the page documents errors in coordinates, weights and species (class E); one row per fishing event", "db": "yes", "rows": null}
+{"id": "A-D009", "r": "pass", "why": "as A-D014 (Buffalo Narrows)", "db": "no", "rows": null}
+{"id": "A-D024", "r": "fail", "why": "a 7 GB ZIP, over the 2 GB limit", "db": "yes", "rows": null}
+{"id": "A-D036", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D027", "r": "fail", "why": "2 rows on the view, under 100", "db": "no", "rows": 2}
+{"id": "A-D044", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D037", "r": "pass", "why": "as A-D047 (a second table of the series)", "db": "no", "rows": null}
+{"id": "A-D030", "r": "pass", "why": "cc-by-4.0, CSV files, the page says quality issues are left in on purpose (class E); a measurement series", "db": "no", "rows": null}
+{"id": "A-D032", "r": "pass", "why": "as A-D022 (Ecoregions): the page documents the -1 suppression flag, class E", "db": "no", "rows": null}
+{"id": "A-D048", "r": "fail", "why": "the only file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-D021", "r": "pass", "why": "OGL British Columbia, CSV, the page says unverified raw data not quality-assured (class S); an hourly series", "db": "no", "rows": null}
+{"id": "A-D017", "r": "pass", "why": "as A-D047 (a third table of the series)", "db": "no", "rows": null}
+{"id": "A-D053", "r": "fail", "why": "a 17 MB ZIP of mixed tables, figures and code, no plain table named", "db": "no", "rows": null}
+{"id": "A-D019", "r": "fail", "why": "each yearly CSV is 8 to 15 KB, about 52 weekly rows, under 100 rows (the page documents known errors, class E)", "db": "no", "rows": null}
+{"id": "A-D028", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D042", "r": "pass", "why": "cc-by-4.0, JSON 1.15 MB with source locators, the page says pages are unreviewed and readings unresolved (class S); one record per transcribed unit, no key named", "db": "no", "rows": null}
+{"id": "A-D015", "r": "pass", "why": "OGL Canada, CSV extract; the guide in the record documents years the provinces did not report (class G); counts by disease, year and province", "db": "no", "rows": null}
+{"id": "A-D025", "r": "pass", "why": "OGL Canada, CSV resources, limited quality assurance and not quality-controlled (class S); observations without a key", "db": "no", "rows": null}
+{"id": "A-D061", "r": "pass", "why": "as A-D047 (bankruptcies, disclosure control, class B)", "db": "no", "rows": null}
+{"id": "A-D049", "r": "fail", "why": "a 207 KB ZIP of generated person records whose contents the record does not state", "db": "unknown", "rows": null}
+{"id": "A-D016", "r": "fail", "why": "the resources are HTML and XLSX only", "db": "no", "rows": null}
+{"id": "A-D065", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D043", "r": "pass", "why": "cc-by-4.0, three CSV tables (5 MB, 1 MB, 0.7 MB), the page says the file is not yet quality assured (class S); concept tables with ids", "db": "yes", "rows": null}
+{"id": "A-D004", "r": "pass", "why": "CC BY on the publisher page, CSV 58 MB, the page documents duplicate lookups (class E); a lookup log without a key", "db": "no", "rows": null}
+{"id": "A-D005", "r": "pass", "why": "NYC portal terms, 295,706 rows, the page documents illogical values from entry or transfer errors and 1/1/1900 placeholder dates (class E)", "db": "yes", "rows": 295706}
+{"id": "A-D034", "r": "fail", "why": "the only file is an xlsx workbook", "db": "no", "rows": null}
+{"id": "A-D001", "r": "pass", "why": "NYC portal terms, about 13.4 million rows (an estimated 0.8 GB export, under the 2 GB limit), data entry errors documented (class E)", "db": "yes", "rows": 13434144}
+{"id": "A-D011", "r": "pass", "why": "as A-D014 (Regina)", "db": "no", "rows": null}
+{"id": "A-D050", "r": "pass", "why": "OGL, CSV, the page says the data contains records that appear duplicated (class E); street by ward scores", "db": "no", "rows": null}
+{"id": "A-D026", "r": "pass", "why": "NYC portal terms, 258 rows, self-reported enrolment and suppressed small counts (class S); keyed by DBN", "db": "yes", "rows": 258}
+{"id": "A-D039", "r": "pass", "why": "as A-D022 (Ecoprovince): the -1 suppression flag, class E", "db": "no", "rows": null}
+{"id": "A-D062", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D045", "r": "fail", "why": "a ZIP of text files holding lists of pairs, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D035", "r": "pass", "why": "NYC portal terms, 460 rows, self-reported graduation year and suppressed small counts (class S); keyed by DBN", "db": "yes", "rows": 460}
+{"id": "A-D020", "r": "fail", "why": "the CSV files are 2 to 3 KB, under 100 rows", "db": "no", "rows": null}
+{"id": "A-D007", "r": "pass", "why": "cc-by-4.0, 02_employment_messy.csv (115 KB, 1,540 rows), the page says the raw file was built to contain defects (class E); one row per respondent", "db": "yes", "rows": 1540}
+{"id": "A-D051", "r": "pass", "why": "NYC portal terms, 9,251 rows, enrolment not audited for charter and Pre-K schools (class S); keyed by DBN and year", "db": "yes", "rows": 9251}
+{"id": "A-D041", "r": "pass", "why": "cc-by-4.0, orpha_without-snomed_usagi.csv (467 KB), not yet quality assured (class S); a code mapping with ids", "db": "yes", "rows": null}
+{"id": "A-D031", "r": "pass", "why": "NYC portal terms, 26,847 rows, self-reported inspections stated (class S); one row per building activity", "db": "yes", "rows": 26847}
+{"id": "A-D063", "r": "pass", "why": "OGL Ontario, CSV, clients self-reported income source (class S); counts per site", "db": "no", "rows": null}
+{"id": "A-D052", "r": "pass", "why": "CC BY 4.0, CSV resource, the page documents data gaps while buoys were out (class G); a measurement series", "db": "no", "rows": null}
+{"id": "A-D038", "r": "pass", "why": "OGL British Columbia, CSV, the page documents codes for missing and estimated measurements (class B); a daily station series", "db": "no", "rows": null}
+{"id": "A-D055", "r": "pass", "why": "as A-D047 (bankruptcies, class B)", "db": "no", "rows": null}
+{"id": "A-D033", "r": "pass", "why": "OGL Canada, CSV, the page documents missing data in various columns and NA values (class B); one row per station and species", "db": "yes", "rows": null}
+{"id": "A-D066", "r": "fail", "why": "a ZIP holding a Monash time series file, not CSV, TSV, JSON or JSONL", "db": "no", "rows": null}
+{"id": "A-D058", "r": "fail", "why": "the only resource is a data request form, no direct file", "db": "no", "rows": null}
+{"id": "A-G041", "r": "pass", "why": "NYC portal terms, 11,305 rows, agency-verified; a keyed link table", "db": "yes", "rows": 11305}
+{"id": "A-G001", "r": "pass", "why": "NYC portal terms, 5,082 rows, agency-verified; keyed by physical_address_id", "db": "yes", "rows": 5082}
+{"id": "A-G003", "r": "pass", "why": "NYC portal terms, 9,200 rows, official audited register; keyed by DBN and year", "db": "yes", "rows": 9200}
+{"id": "A-G063", "r": "pass", "why": "NYC portal terms, 18,944 rows, class sizes from audited registers; the duplicated-sections note describes the counting method", "db": "yes", "rows": 18944}
