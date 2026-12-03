@@ -1,0 +1,1609 @@
+{
+ "seed": 13,
+ "kaggle_token_in_place": true,
+ "g_pool": 72,
+ "d_pool": 52,
+ "drawn_per_label": 43,
+ "decide_floor_met": false,
+ "caps": {
+  "family": 3,
+  "cap_group": 10
+ },
+ "dirty_classes": [
+  "E",
+  "M",
+  "S",
+  "G",
+  "B"
+ ],
+ "good": {
+  "order": [
+   "A-G061",
+   "A-G052",
+   "A-G013",
+   "A-G058",
+   "A-G045",
+   "A-G004",
+   "A-G011",
+   "A-G003",
+   "A-G059",
+   "A-G016",
+   "A-G040",
+   "A-G031",
+   "A-G072",
+   "A-G027",
+   "A-G026",
+   "A-G012",
+   "A-G041",
+   "A-G063",
+   "A-G007",
+   "A-G050",
+   "A-G049",
+   "A-G047",
+   "A-G025",
+   "A-G022",
+   "A-G069",
+   "A-G005",
+   "A-G053",
+   "A-G020",
+   "A-G051",
+   "A-G042",
+   "A-G033",
+   "A-G062",
+   "A-G043",
+   "A-G008",
+   "A-G021",
+   "A-G071",
+   "A-G066",
+   "A-G046",
+   "A-G037",
+   "A-G036",
+   "A-G032",
+   "A-G015",
+   "A-G023",
+   "A-G060",
+   "A-G056",
+   "A-G057",
+   "A-G067",
+   "A-G065",
+   "A-G006",
+   "A-G064",
+   "A-G018",
+   "A-G001",
+   "A-G039",
+   "A-G044",
+   "A-G054",
+   "A-G009",
+   "A-G028",
+   "A-G002",
+   "A-G068",
+   "A-G048",
+   "A-G014",
+   "A-G055",
+   "A-G035",
+   "A-G010",
+   "A-G017",
+   "A-G070",
+   "A-G029",
+   "A-G019",
+   "A-G030",
+   "A-G024",
+   "A-G038",
+   "A-G034"
+  ],
+  "drawn": [
+   {
+    "id": "A-G052",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factor surveillance system",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "centers for disease control and prevention national center for chronic disease prevention and health promotion division of population health population health surveillance branch",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G058",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:adopt a highway aah all",
+    "cap_group": "data.ca.gov:caltrans",
+    "publisher_key": "caltrans",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G004",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:public procurement control surface v",
+    "cap_group": "zenodo.org:ashuraliyev, abduxoliq",
+    "publisher_key": "ashuraliyev, abduxoliq",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G011",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:northern ireland annual descriptive house",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G059",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factor surveillance system",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "centers for disease control and prevention national center for chronic disease prevention and health promotion division of population health population health surveillance branch",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G016",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:aafc land use",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G040",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:photovoltaic time series for european",
+    "cap_group": "zenodo.org:victoria, marta, andresen, gorm b.",
+    "publisher_key": "victoria, marta, andresen, gorm b.",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G031",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:aafc land use",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G072",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation great valley ecoregion ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G027",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:phased study archive ap validated",
+    "cap_group": "zenodo.org:gazar, amir m., jackson, chloe",
+    "publisher_key": "gazar, amir m., jackson, chloe",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G026",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:audited sickle cell blood film",
+    "cap_group": "zenodo.org:jenifer, a.philomina, rishi, priti",
+    "publisher_key": "jenifer, a.philomina, rishi, priti",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G012",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:phased study archive ap validated",
+    "cap_group": "zenodo.org:gazar, amir m., jackson, chloe",
+    "publisher_key": "gazar, amir m., jackson, chloe",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G041",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:medicare advantage market share enrollment",
+    "cap_group": "zenodo.org:alvear, michael",
+    "publisher_key": "alvear, michael",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G063",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:riparian habitats sierra nevada foothills",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G007",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.ie:ce querci quantifying environmental controls",
+    "cap_group": "data.gov.ie:university college cork",
+    "publisher_key": "university college cork",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G050",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.texas.gov:aps services activity by region",
+    "cap_group": "data.texas.gov:dfps data and decision support",
+    "publisher_key": "dfps data and decision support",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G049",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factors selected metropolitan",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "centers for disease control and prevention national center for chronic disease prevention and health promotion division of population health population health surveillance branch",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G047",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:acoustic bat survey terrestrial species",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G025",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:monitoring dispersal and predictive surveillance",
+    "cap_group": "zenodo.org:lopes teixeira, david, wilcken, carlos",
+    "publisher_key": "lopes teixeira, david, wilcken, carlos",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G022",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:integrated community health services centres",
+    "cap_group": "open.canada.ca:government of ontario | gouvernement de l'ontario",
+    "publisher_key": "government of ontario | gouvernement de l'ontario",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G069",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factors selected metropolitan",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "centers for disease control and prevention",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G005",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:patterns and determinants of diversity",
+    "cap_group": "zenodo.org:p\u00e9rez toledo, gibran renoy",
+    "publisher_key": "p\u00e9rez toledo, gibran renoy",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G053",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factor surveillance system",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "dph public inquiries",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G020",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:aafc land use",
+    "cap_group": "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire",
+    "publisher_key": "agriculture and agri-food canada | agriculture et agroalimentaire canada",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G033",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:phased study archive ap validated",
+    "cap_group": "zenodo.org:gazar, amir m., jackson, chloe",
+    "publisher_key": "gazar, amir m., jackson, chloe",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G062",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.texas.gov:cps children in substitute care",
+    "cap_group": "data.texas.gov:dfps data & decision support",
+    "publisher_key": "dfps data & decision support",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G008",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived covid hospitalizations over time",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "department of public health - population health division",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G071",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation fallbrook naval weapons station",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G046",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:riparian area raptors sierra nevada",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G037",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:new homes built on previously",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G036",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:audited dataset",
+    "cap_group": "zenodo.org:ait tamerd, mohamed",
+    "publisher_key": "ait tamerd, mohamed",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G032",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:aggregate dataset weight and diagnosticity",
+    "cap_group": "zenodo.org:ghorab, moza, mohd faris, khamidi",
+    "publisher_key": "ghorab, moza, mohd faris, khamidi",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G015",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:blockchain verified audit trail automated",
+    "cap_group": "zenodo.org:radeva, irina, popchev, ivan",
+    "publisher_key": "radeva, irina, popchev, ivan",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G023",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived covid cases by population",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G060",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation great valley compilation ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G057",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:provider suspended and ineligible list",
+    "cap_group": "data.ca.gov:california department of health care services",
+    "publisher_key": "california department of health care services",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G065",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:adopt a highway aah all",
+    "cap_group": "data.ca.gov:caltrans",
+    "publisher_key": "caltrans",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G006",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:net housing consents",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G064",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:behavioral risk factors selected metropolitan",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "publicinquiriesdph@cdc.gov",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G001",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:gross additional homes provided",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G028",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:homes provided on greenfield land",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G002",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:northern ireland annual descriptive house",
+    "cap_group": "data.gov.uk:opendatani",
+    "publisher_key": "opendatani",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G068",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation oak grove san diego",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   }
+  ],
+  "replacements": [
+   {
+    "id": "A-G014",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:replication materials for when punishment",
+    "cap_group": "zenodo.org:alexeev, sergey, weatherburn, donald",
+    "publisher_key": "alexeev, sergey, weatherburn, donald",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G035",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:verified locations for nyc city",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G010",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:demographic data in nyc public",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G017",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:parking regulations except non metered",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfmta",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G070",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:rates of covid cases or",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc covid-19 response, epidemiology task force",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G029",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:san francisco communitywide greenhouse gas",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G019",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:local law of supportive housing",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G030",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.uk:homes provided on brownfield land",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G024",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:audited qoblib original qubos for",
+    "cap_group": "zenodo.org:maciel xavier, pedro, bernal neira, david e.",
+    "publisher_key": "maciel xavier, pedro, bernal neira, david e.",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G038",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:verified locations for nyc city",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "administration for children's services, department for the aging, department of health and mental hygiene, the department of youth and community development, the department of social services, the department of probation",
+    "class": null,
+    "status": "eligible"
+   }
+  ],
+  "skips": [
+   {
+    "id": "A-G043",
+    "pass": 1,
+    "reason": "family cap (3): zenodo.org:phased study archive ap validated"
+   },
+   {
+    "id": "A-G021",
+    "pass": 1,
+    "reason": "family cap (3): open.canada.ca:aafc land use"
+   },
+   {
+    "id": "A-G056",
+    "pass": 1,
+    "reason": "family cap (3): data.cdc.gov:behavioral risk factor surveillance system"
+   },
+   {
+    "id": "A-G018",
+    "pass": 1,
+    "reason": "family cap (3): zenodo.org:phased study archive ap validated"
+   },
+   {
+    "id": "A-G044",
+    "pass": 1,
+    "reason": "family cap (3): zenodo.org:phased study archive ap validated"
+   },
+   {
+    "id": "A-G009",
+    "pass": 1,
+    "reason": "family cap (3): open.canada.ca:aafc land use"
+   },
+   {
+    "id": "A-G048",
+    "pass": 1,
+    "reason": "family cap (3): data.cdc.gov:behavioral risk factors selected metropolitan"
+   },
+   {
+    "id": "A-G055",
+    "pass": 1,
+    "reason": "family cap (3): data.cdc.gov:behavioral risk factors selected metropolitan"
+   },
+   {
+    "id": "A-G034",
+    "pass": 1,
+    "reason": "family cap (3): open.canada.ca:aafc land use"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.cdc.gov:behavioral risk factor surveillance system": 3,
+    "open.canada.ca:aafc land use": 3,
+    "zenodo.org:phased study archive ap validated": 3,
+    "data.cdc.gov:behavioral risk factors selected metropolitan": 2,
+    "data.ca.gov:acoustic bat survey terrestrial species": 1,
+    "data.ca.gov:adopt a highway aah all": 1,
+    "data.ca.gov:geothermal resource potential by field": 1,
+    "data.ca.gov:joshua tree range california ds": 1,
+    "data.ca.gov:provider suspended and ineligible list": 1,
+    "data.ca.gov:riparian area raptors sierra nevada": 1,
+    "data.ca.gov:riparian habitats sierra nevada foothills": 1,
+    "data.ca.gov:vegetation fallbrook naval weapons station": 1,
+    "data.ca.gov:vegetation great valley compilation ds": 1,
+    "data.ca.gov:vegetation great valley ecoregion ds": 1,
+    "data.cdc.gov:weekly covid cases among persons": 1,
+    "data.gov.ie:ce querci quantifying environmental controls": 1,
+    "data.gov.uk:new homes built on previously": 1,
+    "data.gov.uk:northern ireland annual descriptive house": 1,
+    "data.sfgov.org:archived covid cases by population": 1,
+    "data.sfgov.org:archived covid hospitalizations over time": 1,
+    "data.texas.gov:aps services activity by region": 1,
+    "data.texas.gov:cps children in substitute care": 1,
+    "open.canada.ca:integrated community health services centres": 1,
+    "zenodo.org:aggregate dataset weight and diagnosticity": 1,
+    "zenodo.org:audited dataset": 1,
+    "zenodo.org:audited sickle cell blood film": 1,
+    "zenodo.org:blockchain verified audit trail automated": 1,
+    "zenodo.org:dataset for dry methane reforming": 1,
+    "zenodo.org:gwt verified and gwt light": 1,
+    "zenodo.org:medicare advantage market share enrollment": 1,
+    "zenodo.org:monitoring dispersal and predictive surveillance": 1,
+    "zenodo.org:myctobase": 1,
+    "zenodo.org:patterns and determinants of diversity": 1,
+    "zenodo.org:photovoltaic time series for european": 1,
+    "zenodo.org:public procurement control surface v": 1,
+    "zenodo.org:storm repair permits from municipal": 1
+   },
+   "cap_group": {
+    "data.ca.gov:california department of fish and wildlife": 7,
+    "data.cdc.gov": 6,
+    "open.canada.ca:agriculture and agri-food canada | agriculture et agroalimentaire": 3,
+    "zenodo.org:gazar, amir m., jackson, chloe": 3,
+    "data.sfgov.org": 2,
+    "data.ca.gov:california department of health care services": 1,
+    "data.ca.gov:california energy commission": 1,
+    "data.ca.gov:caltrans": 1,
+    "data.gov.ie:university college cork": 1,
+    "data.gov.uk:city of york council": 1,
+    "data.gov.uk:opendatani": 1,
+    "data.texas.gov:dfps data & decision support": 1,
+    "data.texas.gov:dfps data and decision support": 1,
+    "open.canada.ca:government of ontario | gouvernement de l'ontario": 1,
+    "zenodo.org:ait tamerd, mohamed": 1,
+    "zenodo.org:alvear, michael": 1,
+    "zenodo.org:ashuraliyev, abduxoliq": 1,
+    "zenodo.org:ghorab, moza, mohd faris, khamidi": 1,
+    "zenodo.org:jenifer, a.philomina, rishi, priti": 1,
+    "zenodo.org:lopes teixeira, david, wilcken, carlos": 1,
+    "zenodo.org:lyons-galante, isaiah, dhakhada, virendra": 1,
+    "zenodo.org:montandon, jo\u00e3o eduardo, j\u00fanior, luciano": 1,
+    "zenodo.org:p\u00e9rez toledo, gibran renoy": 1,
+    "zenodo.org:radeva, irina, popchev, ivan": 1,
+    "zenodo.org:salim, ismail, berrouk, abdallah": 1,
+    "zenodo.org:victoria, marta, andresen, gorm b.": 1,
+    "zenodo.org:woods, briannyn, trebilco, rowan": 1
+   },
+   "database_style": {
+    "no": 43
+   },
+   "class": {
+    "null": 43
+   },
+   "status": {
+    "eligible": 43
+   }
+  },
+  "twin_originals": [],
+  "failed_check_round1": [
+   "A-G061",
+   "A-G013",
+   "A-G045",
+   "A-G003",
+   "A-G051",
+   "A-G042",
+   "A-G066"
+  ]
+ },
+ "dirty": {
+  "order": [
+   "A-D032",
+   "A-D034",
+   "A-D052",
+   "A-D049",
+   "A-D036",
+   "A-D004",
+   "A-D021",
+   "A-D022",
+   "A-D018",
+   "A-D038",
+   "A-D013",
+   "A-D006",
+   "A-D011",
+   "A-D007",
+   "A-D024",
+   "A-D020",
+   "A-D023",
+   "A-D016",
+   "A-D008",
+   "A-D041",
+   "A-D025",
+   "A-D029",
+   "A-D037",
+   "A-D045",
+   "A-D031",
+   "A-D030",
+   "A-D026",
+   "A-D003",
+   "A-D039",
+   "A-D027",
+   "A-D033",
+   "A-D001",
+   "A-D040",
+   "A-D028",
+   "A-D002",
+   "A-D051",
+   "A-D014",
+   "A-D035",
+   "A-D005",
+   "A-D009",
+   "A-D048",
+   "A-D047",
+   "A-D046",
+   "A-D010",
+   "A-D043",
+   "A-D015",
+   "A-D042",
+   "A-D012",
+   "A-D050",
+   "A-D044",
+   "A-D019",
+   "A-D017"
+  ],
+  "drawn": [
+   {
+    "id": "A-D036",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:manitoba department of natural resources",
+    "cap_group": "open.canada.ca:environment and climate change canada | environnement et changeme",
+    "publisher_key": "environment and climate change canada | environnement et changement climatique canada",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D013",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:fixed gear sentinel fisheries program",
+    "cap_group": "open.canada.ca:fisheries and oceans canada | p\u00eaches et oc\u00e9ans canada",
+    "publisher_key": "fisheries and oceans canada | p\u00eaches et oc\u00e9ans canada",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D029",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:pupil transportation count of employees",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D030",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:mobile gear sentinel fisheries program",
+    "cap_group": "open.canada.ca:fisheries and oceans canada | p\u00eaches et oc\u00e9ans canada",
+    "publisher_key": "fisheries and oceans canada | p\u00eaches et oc\u00e9ans canada",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D026",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:school bus delays report october",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D003",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:errata of the original prints",
+    "cap_group": "zenodo.org:hara, daichi",
+    "publisher_key": "hara, daichi",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D033",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:eviction notices",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D001",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:school bus report october",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D035",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:bus delays april july december",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D049",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:active bacterial core surveillance abcs",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc",
+    "class": "M",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D045",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:active bacterial core surveillance abcs",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc",
+    "class": "M",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D039",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:active bacterial core surveillance abcs",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc",
+    "class": "M",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D052",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:provisional covid deaths by week",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "nchs/dvs",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D018",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.sfgov.org:law enforcement dispatched calls for",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D038",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:fish and game division districts",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D020",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:t li yuzuan zhouyi zhezhong",
+    "cap_group": "zenodo.org:chu, chen-yu",
+    "publisher_key": "chu, chen-yu",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D040",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:rates of covid cases or",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc covid-19 response, epidemiology task force",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D043",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:use of dogs for pursuit",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D042",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:weekly united states covid cases",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc covid-19 response",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D050",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.cdc.gov:provisional covid death counts by",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "nchs/dvs",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D044",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:covid time series metrics by",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D032",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring grouped by",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D034",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring grouped by",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D004",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring grouped by",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D021",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D023",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D016",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.gov.au:air quality monitoring",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D041",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:recent large fire perimeters gt",
+    "cap_group": "data.ca.gov:cal fire",
+    "publisher_key": "cal fire",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D014",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:historical distribution and current drivers",
+    "cap_group": "zenodo.org:murilo s. dias, ian fernandes de faria",
+    "publisher_key": "murilo s. dias, ian fernandes de faria",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D048",
+    "pass": 1,
+    "database_style": "no",
+    "family": "data.ca.gov:california fire perimeters all",
+    "cap_group": "data.ca.gov:cal fire",
+    "publisher_key": "cal fire",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D015",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.uk:road condition survey",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D046",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:california fire perimeters",
+    "cap_group": "data.ca.gov:cal fire",
+    "publisher_key": "cal fire",
+    "class": "G",
+    "status": "eligible"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-D051",
+    "pass": 1,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D047",
+    "pass": 1,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D022",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D006",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D011",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D007",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D024",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D008",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D025",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D037",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D031",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D027",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D028",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D002",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D005",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D009",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D010",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D012",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D019",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D017",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D051",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D047",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D022",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D006",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D011",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D007",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D024",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D008",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D025",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D037",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D031",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D027",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D028",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D002",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D005",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D009",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D010",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D012",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D019",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D017",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D022",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D006",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D011",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D007",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D024",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D008",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D025",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D037",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D031",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D027",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D028",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D002",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D051",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D005",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D009",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D047",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D010",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D012",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D019",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D017",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D022",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D006",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D011",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D007",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D024",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D008",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D025",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D037",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D031",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D027",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D028",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D002",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D051",
+    "pass": 3,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D005",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   },
+   {
+    "id": "A-D009",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D047",
+    "pass": 3,
+    "reason": "family cap (3): data.cdc.gov:active bacterial core surveillance abcs"
+   },
+   {
+    "id": "A-D010",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D012",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D019",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring grouped by"
+   },
+   {
+    "id": "A-D017",
+    "pass": 3,
+    "reason": "family cap (3): data.gov.au:air quality monitoring"
+   }
+  ],
+  "class_cap": 9,
+  "class_taken": {
+   "E": 10,
+   "M": 3,
+   "S": 9,
+   "G": 10
+  },
+  "counts": {
+   "family": {
+    "data.cdc.gov:active bacterial core surveillance abcs": 3,
+    "data.gov.au:air quality monitoring": 3,
+    "data.gov.au:air quality monitoring grouped by": 3,
+    "data.ca.gov:california fire perimeters": 1,
+    "data.ca.gov:california fire perimeters all": 1,
+    "data.ca.gov:covid time series metrics by": 1,
+    "data.ca.gov:fish and game division districts": 1,
+    "data.ca.gov:recent large fire perimeters gt": 1,
+    "data.ca.gov:use of dogs for pursuit": 1,
+    "data.cdc.gov:provisional covid death counts by": 1,
+    "data.cdc.gov:provisional covid deaths by week": 1,
+    "data.cdc.gov:rates of covid cases or": 1,
+    "data.cdc.gov:weekly united states covid cases": 1,
+    "data.cityofnewyork.us:bus delays april july december": 1,
+    "data.cityofnewyork.us:pupil transportation count of employees": 1,
+    "data.cityofnewyork.us:school bus delays report october": 1,
+    "data.cityofnewyork.us:school bus report october": 1,
+    "data.gov.uk:road condition survey": 1,
+    "data.sfgov.org:eviction notices": 1,
+    "data.sfgov.org:law enforcement dispatched calls for": 1,
+    "open.canada.ca:fixed gear sentinel fisheries program": 1,
+    "open.canada.ca:manitoba department of natural resources": 1,
+    "open.canada.ca:mobile gear sentinel fisheries program": 1,
+    "zenodo.org:errata of the original prints": 1,
+    "zenodo.org:historical distribution and current drivers": 1,
+    "zenodo.org:t li yuzuan zhouyi zhezhong": 1
+   },
+   "cap_group": {
+    "data.cdc.gov": 7,
+    "data.gov.au:environment, tourism, science and innovation": 6,
+    "data.cityofnewyork.us": 4,
+    "data.ca.gov:cal fire": 3,
+    "data.ca.gov:california department of fish and wildlife": 2,
+    "data.sfgov.org": 2,
+    "open.canada.ca:fisheries and oceans canada | p\u00eaches et oc\u00e9ans canada": 2,
+    "data.ca.gov:california department of public health": 1,
+    "data.gov.uk:city of york council": 1,
+    "open.canada.ca:environment and climate change canada | environnement et changeme": 1,
+    "zenodo.org:chu, chen-yu": 1,
+    "zenodo.org:hara, daichi": 1,
+    "zenodo.org:murilo s. dias, ian fernandes de faria": 1
+   },
+   "database_style": {
+    "no": 32
+   },
+   "class": {
+    "E": 10,
+    "G": 10,
+    "S": 9,
+    "M": 3
+   },
+   "status": {
+    "eligible": 32
+   }
+  }
+ }
+}
