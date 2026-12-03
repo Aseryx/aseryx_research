@@ -1,0 +1,942 @@
+{"type": "not_recorded", "key": "zenodo.org:24055896", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2025-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-12-roonagh-pier-tide-guage-co-mayo-ireland-2016-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:046e01e0-8f38-44c3-a541-e868b7761915", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, XML, ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:sgsi-66kk", "reason": "read against the labelling rules: a category definition for missing ethnicity, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:16926533", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23343762", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:29km-avyc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24330229", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:7413650", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MAT, PDF, TXT, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23298982", "reason": "rows not shown (size 67773 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:21805177", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24408854", "reason": "rows not shown (size 1554 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:accessible_parking_spaces_fcc", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:14204175", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:smka-gz6w", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "open.canada.ca:7dac1fec-93fc-11ea-a132-f48c505b2a29", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20254891", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:2pmj-y4p4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdisaa", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24536980", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24147362", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:7329866", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:18313509", "reason": "rows not shown (size 69915 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:bbb65698-f8c4-4d0e-b0e4-1fa57043bba1", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22641742", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CFF, GZ, MD, PDF)"}
+{"type": "not_recorded", "key": "zenodo.org:20247946", "reason": "read against the labelling rules: validation wording is about the source database, not this table"}
+{"type": "not_recorded", "key": "zenodo.org:7556162", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wz6d-d3jb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17187663", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:1b36a356-defd-4813-acea-47bc3abd859b", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv16024-aran-grounds-celtic-sea-nephrops-uwtv-leg-1-survey", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:koala-hospital-data", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:road-condition-survey-2023-2024", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17626537", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:23439876", "reason": "read against the labelling rules: a correction already made, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:8339691", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:nxjg-bhem", "reason": "read against the labelling rules: verification wording beside a statement that the data may change: ambiguous"}
+{"type": "not_recorded", "key": "zenodo.org:8375655", "reason": "read against the labelling rules: duplicates consolidated, a correction already made"}
+{"type": "not_recorded", "key": "open.canada.ca:fadfb984-da1e-464d-afae-c8b60da2f65f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vquv-pjuh", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:7542774", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:24680994", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13ii", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:mental-health-services-monthly-statistics", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV, XLS)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:cqhz-kkvd", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:18967567", "reason": "read against the labelling rules: cleaning already applied, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:24592260", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21865211", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ghu2-eden", "reason": "read against the labelling rules: advice to field-verify, no validation of this table"}
+{"type": "not_recorded", "key": "zenodo.org:7317517", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:502da2ef-bffa-4d9b-9e9c-a7425ff3c594", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:logboatrecord-ni", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOJSON, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdislgd", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wvxf-dwi5", "reason": "read against the labelling rules: verified violations are a legal status, not a quality check of the table"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ydkf-mpxb", "reason": "read against the labelling rules: the name of a program, no validation of this table"}
+{"type": "not_recorded", "key": "data.sfgov.org:qizs-bwft", "reason": "read against the labelling rules: a transient state while the update runs"}
+{"type": "not_recorded", "key": "open.canada.ca:9c285bb1-7919-426a-b6c0-29a4d2edde48", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:15522411", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "data.ny.gov:8wa7-87p5", "reason": "read against the labelling rules: inspections that verify survey answers, not a statement that this table holds self-reported values"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bwhw-9jek", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:5122537", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4656117", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces14", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:peyw-qepe", "reason": "read against the labelling rules: a category definition for missing ethnicity, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:15487019", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.sfgov.org:c5ge-t6pj", "reason": "read against the labelling rules: advice about joins"}
+{"type": "not_recorded", "key": "data.gov.ie:e-head-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:18813629", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15345571", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2011-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:accessible-parking-pay-display-_fcc", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-21-aranmore-island-tide-gauge-co-donegal-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:22818527", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24096530", "reason": "read against the labelling rules: \"verified\" in the name of executable snapshots, no data validation"}
+{"type": "not_recorded", "key": "zenodo.org:21501632", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PARQUET, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23857879", "reason": "rows not shown (size 1686 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23943494", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: IPYNB, MD, PDF, TAR, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:22043301", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:7838663", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17007637", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, TXT, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-16-dingle-harbour-tide-gauge-co-kerry-ireland-2016-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:15496450", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:24754619", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XML, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:22694220", "reason": "rows not shown (size 3870 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:15871723", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:4009497", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:2613651", "reason": "read against the labelling rules: validation wording is about the input reanalysis data"}
+{"type": "not_recorded", "key": "zenodo.org:15346340", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "zenodo.org:24000301", "reason": "rows not shown (size 16942 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:1824b622-081d-45f8-9f08-6f43ecf0dfb2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23044885", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23607746", "reason": "rows not shown (size 177 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:50d3a14e-9311-4e91-bd6e-a7ff2ad70532", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV)"}
+{"type": "not_recorded", "key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:6606950", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22105839", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:n3mp-t5uj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24225551", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:melbourne-pedestrian-counting-system-past-hour-counts-per-minute", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:1303036", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:2ae46860-f82a-4127-bb1f-b02e36ef6a70", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:6ec87320-55c8-4561-b9c9-e42a729cc264", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23128863", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2013-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8gr8-ngjc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23299932", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:22696052", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: M, MD, PNG, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24694610", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:10817772", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv17017-nephrops-galway-bay-porcupine-underwater-tv-uwtv-survey", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:6809070", "reason": "read against the labelling rules: validation wording beside flagged incomplete entries: ambiguous"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-03-wexford-town-tide-gauge-co-wexford-ireland-2007-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24084572", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PSV, PY, TXT, XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:queensland-subterranean-aquatic-fauna-database", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:10054223", "reason": "rows not shown (size 5730 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:15257565", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CKPT, TAR, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-buncrana-pier-tide-gauge-co-donegal-ireland-2024-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:20134864", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vajk-p37e", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:21413746", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PART-00, PART-01, PART-02, PART-03, SHA256, TAR, TXT, ZST)"}
+{"type": "not_recorded", "key": "zenodo.org:21354205", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:6wcu-cfa3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:b1f61b7e-4ba6-4244-bc79-c1174f2f92cd", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:c97954e2-0146-4cdd-afc5-f91250e126fd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:u9k7-x2z3", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:19047974", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:85eaed08-de08-41f5-ac2b-16a046b7158e", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:rfu7-paqe", "reason": "read against the labelling rules: a general disclaimer"}
+{"type": "not_recorded", "key": "zenodo.org:3373693", "reason": "read against the labelling rules: the incomplete and discarded records were removed from the dataset"}
+{"type": "not_recorded", "key": "open.canada.ca:c43fd28d-3288-4ad2-87f1-a95abac706b8", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:922w-z7da", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ny.gov:c8sd-bzeb", "reason": "read against the labelling rules: inspections that verify survey answers, not a statement that this table holds self-reported values"}
+{"type": "not_recorded", "key": "zenodo.org:17049285", "reason": "rows not shown (size 11078 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wh8n-imgd", "reason": "read against the labelling rules: a program description, no validation statement"}
+{"type": "not_recorded", "key": "zenodo.org:18942744", "reason": "read against the labelling rules: duplicates already removed, a correction made"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:nk42-j6hc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23619311", "reason": "rows not shown (size 10954 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:18891399", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:jbtw-tj3x", "reason": "read against the labelling rules: a general statement that data entry errors are possible"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23128992", "reason": "rows not shown (size 13970 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:40fd1840-7a7c-4c98-a6ae-1088ffb0d32a", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:9759b79f-5636-4f0a-b8b2-d47f37e32633", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24422514", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.au:nsw-bellinger-river-health-program-2017-2020-dpie-science-water-quality-and-macroinvertebrate-d", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLS, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23299020", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2023-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:5129091", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24135267", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:24563183", "reason": "read against the labelling rules: audited corpus beside a statement that the dataset is preliminary: ambiguous"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-primary-verified-disability", "reason": "rows not shown (size 1322 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:8d4c1f24-c6b3-4a5a-8e20-00f487e27af8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:j7i3-u9ke", "reason": "read against the labelling rules: a definition of how homelessness is identified, not a defect or a validation of the table"}
+{"type": "not_recorded", "key": "zenodo.org:17038401", "reason": "read against the labelling rules: cleaning already applied, not a documented defect"}
+{"type": "not_recorded", "key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcaseaa", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:mqk5-vp9c", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:9d7ff914-bf17-4314-8a0e-63e9be022220", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13i", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:22870279", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:pedestrian-counting-system-past-hour-counts-per-minute1", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:higher-education-student-statistics-uk-2024-25", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm01", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:4654722", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2015-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:21802516", "reason": "read against the labelling rules: duplicates already removed, a correction made"}
+{"type": "not_recorded", "key": "zenodo.org:4656091", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:15852130", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24417375", "reason": "read against the labelling rules: audited objectives beside unverified source feasibility: ambiguous, and a manifest file"}
+{"type": "not_recorded", "key": "data.gov.au:198900d5-0d06-4bd0-832b-e30a7c4e8873", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:l-site-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24703162", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:rytv-g5ui", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2018-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm07", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:2364749d-70a0-4874-956d-a636401ac5a6", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GPKG, OTHER, PDF, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:18174058", "reason": "rows not shown (size 7319 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23932849", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23268776", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:ab36a4ab-9b69-49b1-8be6-6faa3f0d0c67", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20769836", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23622265", "reason": "rows not shown (size 87721 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:4663809", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7556172", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:8004460", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:22942803", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:itfs-ms3e", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:01725c2d-0bf5-4b9c-bbb4-8a8fb76ddb57", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14617243", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-woodland-bat-survey-verified-bat-activity", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-electoral-ward-level", "reason": "rows not shown (size 67419 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24392556", "reason": "read against the labelling rules: duplicates removed beside search histories not reverified: ambiguous"}
+{"type": "not_recorded", "key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:gqq2-hgxd", "reason": "read against the labelling rules: a category definition for missing ethnicity, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:3999420", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-07-galway-port-tide-gauge-co-galway-ireland-2006-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23386613", "reason": "rows not shown (size 13091 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:hi6h-neyh", "reason": "read against the labelling rules: only part of the blockfaces were verified: no table-level statement"}
+{"type": "not_recorded", "key": "zenodo.org:21862974", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17983516", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "open.canada.ca:493966f9-f683-4e56-8fa6-8799999c00bd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20411711", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:21465629", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdishsct", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22958539", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-age-and-gender", "reason": "rows not shown (size 491 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:19295636", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23867804", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20167930", "reason": "rows not shown (size 2468 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:21415886", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.ie:ballycotton-cocork-ireland-sea-surface-temperature-data-2010-", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:3371780", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:21923879", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22310769", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21257993", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:21233963", "reason": "rows not shown (size 60629 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:16809569", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-school-year-and-region", "reason": "rows not shown (size 6109 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:22724676", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:consolidated-exposures-immediate-risk-basis-international-claims-by-country", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "data.gov.au:e1d9eb0f-5481-4c4b-99a9-7fadfc6dc11b", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:5e976319-9769-4f77-aab9-d170e0131efe", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, XLSX)"}
+{"type": "not_recorded", "key": "open.canada.ca:8d49698f-40f9-40da-b097-a3f4c90adf5a", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:sn5i-xuny", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2014-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:nihpi-verified-sales-by-propertytype", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24434093", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:23190133", "reason": "rows not shown (size 873 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24354208", "reason": "read against the labelling rules: duplicates already removed, a correction made"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:nk7g-qeep", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-05-dunmore-east-tide-gauge-co-waterford-ireland-2012-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:d8616c52-a812-44ad-8754-7bcc0d8de305", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, HTML, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:5e7acd31-b242-4f09-8a64-000af872d68f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:9b4355d0-fcbe-481c-bddd-3c52ade88ec7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-enrolments-by-school-type", "reason": "rows not shown (size 985 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:05e851cf-57a5-4127-948a-1b41732d538c", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:7a098ea9-cc31-4d79-b326-89f6cd1fbb7d", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24529880", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:3951670", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PDF, XLSX)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces17", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:21778718", "reason": "rows not shown (size 442 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.ny.gov:cif3-ww3e", "reason": "read against the labelling rules: inspections that verify survey answers, not a statement that this table holds self-reported values"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:uxsm-hzx3", "reason": "read against the labelling rules: \"provisional\" is a job class of employees, not a data status"}
+{"type": "not_recorded", "key": "data.sfgov.org:ejrc-vnwu", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:13693256", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:4656756", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24526746", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8ujr-b4gc", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:01867404-ba2a-470e-94b7-0604607cfa30", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24138959", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:22737074", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22701098", "reason": "read against the labelling rules: audited in the title only, no validation statement among the matched sentences: ambiguous"}
+{"type": "not_recorded", "key": "data.ny.gov:6vh9-pjsr", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:14616480", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:2af751e7-79f9-4da8-9b45-14688818dca3", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"type": "not_recorded", "key": "data.gov.au:reported-annual-fishing-effort-from-commonwealth-fisheries-logbooks", "reason": "rows not shown (size 29233 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:pitq-e56w", "reason": "read against the labelling rules: a transient state while the update runs"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:u4ef-3s9d", "reason": "read against the labelling rules: excluded: same title and family as 29km-avyc, used in set 11"}
+{"type": "not_recorded", "key": "open.canada.ca:4b595b87-ad3f-438c-8310-c3d545be1aee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23535041", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:20388990", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-17-inishmore-tide-gauge-co-galway-ireland-2007-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:8e33f524-988f-494d-8602-b60c6ee90d87", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:187dbcbc-7cc5-4a41-8e70-f2fa838f88d6", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:kuw6-zcm2", "reason": "read against the labelling rules: a general statement that data entry errors are possible"}
+{"type": "not_recorded", "key": "zenodo.org:20781567", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2012-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:6153441", "reason": "rows not shown (size 2488 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-14-ballycotton-harbour-tide-gauge-co-cork-ireland-2010-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23378000", "reason": "rows not shown (size 673 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:14472861", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7425539", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:11541211", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23649280", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:-national-tide-gauge-network-intgn-15-castletownbere-harbour-tide-gauge-co-cork-ireland-2006-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:14723300", "reason": "rows not shown (size 54629 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:18297683", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22051029", "reason": "read against the labelling rules: a variant offered before missing-value treatment, not a documented defect of the table"}
+{"type": "not_recorded", "key": "zenodo.org:22710827", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-pancreatic-cancer-audit-state-of-the-nation-report-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:nephrops-nephrops-norvegicus-underwater-tv-surveys-ireland-2002-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:enfh-gkve", "reason": "read against the labelling rules: advice to field-verify, no validation of this table"}
+{"type": "not_recorded", "key": "open.canada.ca:86e4ae14-c9fb-409a-b758-20b2390e894f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-17-inishmore-kilronan-pier-tide-gauge-co-galway-ireland-2007-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:17877749", "reason": "rows not shown (size 17560 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:12568603", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-20-killybegs-port-tide-gauge-co-donegal-ireland-2007-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:4c8t-ngau", "reason": "read against the labelling rules: a transient state while the update runs"}
+{"type": "not_recorded", "key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24587492", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:19861333", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv16022-aranporcupine-nephrops-under-water-tv-uwtv-survey-2016", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:5248308", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "open.canada.ca:a3fc35bd-6ff9-44af-875a-ee2f957f5b93", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:onal-tide-gauge-network-intgn-13-malin-head-portmore-pier-tide-gauge-co-donegal-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:24690522", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcasehsct", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:a6kg-wufg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:8gtc-pjc6", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:xni9-ncns", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:8a1c5bbe-05aa-4808-bcaf-179b2b09b8a0", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, WMS, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-06-kilrush-lough-tide-gauge-co-clare-ireland-2016-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c7ru-d68s", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23735695", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-02-howth-harbour-tide-gauge-co-dublin-ireland-2017-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:23128872", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-planning-statistics-annual-dataset", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21271031", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:19627517", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:4n6u-rqyh", "reason": "read against the labelling rules: audited register basis beside a title that says the data are suppressed: ambiguous"}
+{"type": "not_recorded", "key": "zenodo.org:23166891", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23128884", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "zenodo.org:8120048", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:19182242", "reason": "read against the labelling rules: the audit log is the content, not a validation of the table"}
+{"type": "not_recorded", "key": "data.gov.au:non-state-school-audit-information", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:4656021", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23975143", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128948", "reason": "rows not shown (size 31076 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2022-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:extractive-industries-registered-sites", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23106441", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:7430106", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:pay-and-display-fees_areas_2026_fcc", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "reason": "rows not shown (size 1843 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-school-year", "reason": "rows not shown (size 1599 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:btm4-e4ak", "reason": "read against the labelling rules: only the 2012 methodology was third-party verified: partial"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:hags-jh3e", "reason": "read against the labelling rules: a category definition for missing ethnicity, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:24439972", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "open.canada.ca:a215afd0-cc2e-4414-adc9-c610a74b4d95", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:624a12cf-2de1-4d9c-94e1-3697d93fa4cb", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.uk:road-condition-survey-2024-2025", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c5up-ki6j", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:malin-head-sea-surface-temperature-data-collection-from-1958-to-near-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14578383", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:qb86-fg8z", "reason": "read against the labelling rules: excluded: same title and family as 29km-avyc, used in set 11"}
+{"type": "not_recorded", "key": "zenodo.org:23651756", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:atlantic-marine-energy-test-site-amets-area", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:18871290", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "zenodo.org:3250828", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:779ea77a-0ad1-42f2-853e-833e1cbb9a13", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "zenodo.org:19725212", "reason": "read against the labelling rules: validated after cleaning, but the chosen file may hold the excluded records: ambiguous"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-educational-setting", "reason": "rows not shown (size 562 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:gqw3-444p", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:dfv3-jzjw", "reason": "read against the labelling rules: a general statement that data entry errors are possible"}
+{"type": "not_recorded", "key": "zenodo.org:5122232", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:atlantic-marine-energy-test-site-amets-cable-route", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bbtf-6p3c", "reason": "read against the labelling rules: advice to field-verify, no validation of this table"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:br6q-ssj3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22850960", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:21843221", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bgiq-btw8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:discipline-audits", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "zenodo.org:19129489", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:4679520", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:20aa6a7a-37c1-4b79-abe8-d977cb4c8563", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JSON, PDF)"}
+{"type": "not_recorded", "key": "data.gov.uk:nio-organogram-of-staff-roles-salaries-june", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv17018-celtic-sea-nephrops-underwater-tv-uwtv-survey", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:xaa3-fatk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces16", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:10635012", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.sfgov.org:gnap-fj3t", "reason": "read against the labelling rules: a definition of open calls, not a statement about the table"}
+{"type": "not_recorded", "key": "zenodo.org:14177823", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "zenodo.org:22982507", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.sfgov.org:9ggq-m8hp", "reason": "read against the labelling rules: a transient state while the update runs"}
+{"type": "not_recorded", "key": "zenodo.org:24136396", "reason": "rows not shown (size 4504 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.sfgov.org:5cei-gny5", "reason": "read against the labelling rules: the duplicate-rows issue was fixed"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-19-ballyglass-pier-tide-gauge-co-mayo-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "open.canada.ca:e718cfd5-206f-44c0-b8bb-ebe475a578f4", "reason": "rows not shown (size 4945 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:20381044", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:nsw-estuary-water-quality-data-compilation-soc-201034494", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24705000", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:17007603", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "open.canada.ca:a74878c6-19a7-44f1-90e3-5884800870ee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bhau-5xgs", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24698275", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:58ec1dc1-f225-4290-b6d7-a26ad19b528b", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:fbd73cfe-e6f3-4ebd-8724-fdf373620702", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:77eeadf4-0c19-48bf-a47a-fa9eef01f409", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:rsgh-akpg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21516996", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2024-grouped-by-pollutant", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vmmu-wj3w", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-non-hodgkin-lymphoma-audit-state-of-the-nation-report-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-18-sligo-rosses-point-tide-gauge-co-sligo-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:4654858", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:burrishoole-catchment-river-water-level", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23260540", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:22705289", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:forest-area-under-an-independently-verified-forest-management-certification-scheme", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:zt9s-n5aj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c6ph-pcpz", "reason": "read against the labelling rules: a general statement that data entry errors are possible"}
+{"type": "not_recorded", "key": "data.gov.au:consolidated-exposures-immediate-risk-basis-foreign-claims-by-country", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "zenodo.org:21459686", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:10655312", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "zenodo.org:5122101", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ycfm-qijh", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:10818023", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcaselgd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17507332", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128990", "reason": "rows not shown (size 14426 bytes, no row count in the record)"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-05-dunmore-east-harbour-tide-gauge-co-waterford-ireland-2012-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:2a5f-5ryi", "reason": "rows not shown (portal figure missing or under 100)"}
+{"type": "not_recorded", "key": "zenodo.org:23862174", "reason": "read against the labelling rules: the title alone says audited, no statement of what was audited"}
+{"type": "not_recorded", "key": "zenodo.org:24525114", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:18715282", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JPG, MD, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:a345-26ab", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19116572", "reason": "read against the labelling rules: cleaning and exclusion already applied, not a documented defect"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-19-ballyglass-harbour-tide-gauge-co-mayo-ireland-2008-present", "reason": "rows not shown (size not given, no row count in the record)"}
+{"type": "not_recorded", "key": "zenodo.org:14617176", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7635138", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24297110", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "huggingface.co:PritRai75/youtube-spam-collection-audited", "reason": "read against the labelling rules: the audit is the uploader's, not the original publisher's (UCI documents no validation): not labelled by the publisher"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/kaggle-grandmaster-winning-solutions-2015-2026", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:jerzydziewierz/bee-vs-wasp", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:financekim/curated-cxr-report-generation-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:alitaqishah/urdu-depression-severity-dataset-2024-2025", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:ahsanneural/rare-neurological-diseases-mri-curated-edition", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:ahsanneural/mexico-cartel-crisis-20232026", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "huggingface.co:BinAlsadiq/validated_common_voice_delta_22_0_en", "reason": "read against the labelling rules: the page lists no CSV, TSV, JSON or JSONL file"}
+{"type": "not_recorded", "key": "huggingface.co:AnonymNeurIPS2026submission/TruthfulQA-Audited", "reason": "read against the labelling rules: derived by an anonymous uploader from TruthfulQA; no original publisher with a licence in the bar confirmed"}
+{"type": "not_recorded", "key": "kaggle.com:rosswade/santa-2026-elf-calculator-proved", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:haidang2405/senseshift-rl-real-world-active-sensing", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:saketk511/1500-north-american-resturants", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:howsmyflattening/covid19-challenges", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:jjdaguirre/forbes-billionaires-2022", "reason": "read against the labelling rules: curated by Forbes, whose page grants no licence in the bar"}
+{"type": "not_recorded", "key": "kaggle.com:seyamalam/beijing-hourly-air-quality-audited-measurements", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:couponswift/student-software-discount-and-pricing-data", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/arc-agi-5000-synthetic-reasoning-tasks", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:mhmashuk/fifa-world-cup-0226-match-player-and-team-stat", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:ryleymcconkey/ml-turbulence-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:unaissait/curated-chest-xray-image-dataset-for-covid19", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:willianoliveiragibin/soybean-agricultural", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:junicus/gemma4-31b-rollout-corpus", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:art3mis/chembl22", "reason": "read against the labelling rules: the page names ChEMBL; the licence field (CC BY 3.0) is not confirmed on the publisher's page and ChEMBL's own licence is share-alike"}
+{"type": "not_recorded", "key": "kaggle.com:dariushafshar/squares-in-squares-certified-packings", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:osamahosamabdellatif/high-quality-invoice-images-for-ocr", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:amiteshpatra07/cattle-dataset-pig-sheep-cow-horse", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:waalbannyantudre/hate-speech-detection-curated-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:thinkdatasci/project-cchain", "reason": "read against the labelling rules: the uploader is the project itself and the page's total is 1.87 GB in many files: no single direct file shown"}
+{"type": "not_recorded", "key": "kaggle.com:saadatkhalid/cyber-security-attacks-cleaned", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:nudratabbas/hospital-records-for-data-cleaning-medium", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:roysouravcu/forbes-billionaires-of-2021", "reason": "read against the labelling rules: curated by Forbes, whose page grants no licence in the bar"}
+{"type": "not_recorded", "key": "kaggle.com:parsewave/automationbench-verified-v0-0", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:hrideshkedia/labor-force-and-earnings-by-educational-attainment", "reason": "read against the labelling rules: collated from bls.gov and census.gov, but the whole dataset is 7.6 KB and no row count is shown; \"missing values\" carries no share"}
+{"type": "not_recorded", "key": "kaggle.com:imsparsh/musicnet-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "huggingface.co:imageomics/Curated_GoldStandard_Hoyal_Cuthill", "reason": "read against the labelling rules: the page lists no CSV, TSV, JSON or JSONL file (images)"}
+{"type": "not_recorded", "key": "kaggle.com:jayangupta00/biomedical-oncology-literature", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:selfishgene/synthetic-faces-high-quality-sfhq-part-2", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:zeeshier/student-admission-records", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:dhruvildave/spotify-charts", "reason": "read against the labelling rules: curated by Spotify, whose page grants no licence in the bar"}
+{"type": "not_recorded", "key": "huggingface.co:databounty-io/regex-pattern-generation-with-verified-match-sets-cmskdvm7", "reason": "read against the labelling rules: synthetic examples by the uploader, not generated relational data"}
+{"type": "not_recorded", "key": "kaggle.com:youneseloiarm/nymex-crude-oil-futures-dataset-cl-contract", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:robsonger/github-curated-topics", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:alfrandom/protein-secondary-structure", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:akhilnathreddy/qm9-curated", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:irakozekelly/crop-pest-and-disease-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:ruchi798/data-science-tweets", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:lashagoch/life-expectancy-who-updated", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:usharengaraju/coursera-ipo-tweets", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:chimwemwesinyinza/kalulushi-municipal-council-zambia-open-data", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:himelsarder/retail-product-dataset-with-missing-values", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:gabrieldejesus/labadain-30k-plus-tetun", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/kaggle-grandmaster-tabular-hyperparameters-zoo", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:paperxd/cleaned-life-expectancy-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:kieukieu174/rivf2026-ambiguity-instance-aware-audited-results", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "huggingface.co:bhavya2910/indian-scam-sms-synthetic-audited", "reason": "read against the labelling rules: synthetic text written by a language model by the uploader, not generated relational data, and not the original publisher's audit"}
+{"type": "not_recorded", "key": "kaggle.com:vivekrathi055/sentiment-analysis-on-financial-tweets", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "huggingface.co:LiteFold/RetroEnv-Curated", "reason": "read against the labelling rules: curated splits cut from the uploader's own RetroEnv; no original publisher named with a licence confirmed"}
+{"type": "not_recorded", "key": "kaggle.com:pcosgenaudit/pcosgen-deduplicated", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "huggingface.co:Ridham115/indian-scam-sms-synthetic-audited", "reason": "read against the labelling rules: a second upload of the same synthetic text dataset (bhavya2910); not generated relational data"}
+{"type": "not_recorded", "key": "kaggle.com:kunalgp/top-1000-most-played-spotify-songs-of-all-time", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:nudratabbas/real-world-retail-data-for-data-cleaning-easy", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:turkikhalidalshuaibi/haris-weapon-detection-dataset-curated", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:gauravkumar2525/zomato-restaurant-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:davidwallach/financial-tweets", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:mucahiddemircan/real-and-fake-news-dataset", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:youneseloiarm/comex-gold-futures-dataset-gc-contract", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:alexchilton/santa-2026-rudolph-programs", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:ashrafkhetran/the-movies-database-tmdb-1950-2025", "reason": "read against the labelling rules: built from TMDB, whose terms grant no licence in the bar"}
+{"type": "not_recorded", "key": "kaggle.com:vedauv/global-retail-and-e-commerce-product-price", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "not_recorded", "key": "kaggle.com:shafi09/iphoneblur", "reason": "read against the labelling rules: source rule not met on the record: the uploader is the author or curator and names no original publisher with a licence confirmed on that publisher's page, and the walk's metadata lists no files"}
+{"type": "batch", "start": "2026-12-02T22:58:38Z", "end": "2026-12-02T23:05:51Z", "records_decided": 549, "note": "The reading of the whole order: 549 of 549 records. Stop: the pool ended; 18 good and 23 dirty qualified (E 4, S 15, B 3, G 1), so neither 150 and 150 with 40 E nor 4 agent-hours was reached (7 minutes of reading). Records whose file test failed or that were already used were decided at once by the tool, with the reason logged; 71 Hugging Face and Kaggle records were first decided by the tool for want of a file list in the pool, which was a defect of the tool, and were then read from their metadata and decided with their reasons before anything was committed."}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2025-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-12-roonagh-pier-tide-guage-co-mayo-ireland-2016-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2016", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23298982", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:24408854", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2021-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:accessible_parking_spaces_fcc", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:smka-gz6w", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:18313509", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:1b36a356-defd-4813-acea-47bc3abd859b", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:cv16024-aran-grounds-celtic-sea-nephrops-uwtv-leg-1-survey", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:koala-hospital-data", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:vquv-pjuh", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces13ii", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:cqhz-kkvd", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2020", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces13", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:9c285bb1-7919-426a-b6c0-29a4d2edde48", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces14", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2017-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2011-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-21-aranmore-island-tide-gauge-co-donegal-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2019-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23857879", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-16-dingle-harbour-tide-gauge-co-kerry-ireland-2016-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:22694220", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:24000301", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23607746", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:melbourne-pedestrian-counting-system-past-hour-counts-per-minute", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:6ec87320-55c8-4561-b9c9-e42a729cc264", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2013-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:cv17017-nephrops-galway-bay-porcupine-underwater-tv-uwtv-survey", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-03-wexford-town-tide-gauge-co-wexford-ireland-2007-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:queensland-subterranean-aquatic-fauna-database", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:10054223", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-buncrana-pier-tide-gauge-co-donegal-ireland-2024-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:vajk-p37e", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:b1f61b7e-4ba6-4244-bc79-c1174f2f92cd", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:u9k7-x2z3", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:c43fd28d-3288-4ad2-87f1-a95abac706b8", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:17049285", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23619311", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2010-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2009", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23128992", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:40fd1840-7a7c-4c98-a6ae-1088ffb0d32a", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:9759b79f-5636-4f0a-b8b2-d47f37e32633", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2023-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-by-primary-verified-disability", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2009-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces13i", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:pedestrian-counting-system-past-hour-counts-per-minute1", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:higher-education-student-statistics-uk-2024-25", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-hm01", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2015-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2018-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-hm07", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:18174058", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23622265", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-electoral-ward-level", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-07-galway-port-tide-gauge-co-galway-ireland-2006-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23386613", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2016-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-by-age-and-gender", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:20167930", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:21233963", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-by-school-year-and-region", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2014-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23190133", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-05-dunmore-east-tide-gauge-co-waterford-ireland-2012-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-enrolments-by-school-type", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:7a098ea9-cc31-4d79-b326-89f6cd1fbb7d", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces17", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:21778718", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.sfgov.org:ejrc-vnwu", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:8ujr-b4gc", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2020-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.ny.gov:6vh9-pjsr", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:reported-annual-fishing-effort-from-commonwealth-fisheries-logbooks", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-17-inishmore-tide-gauge-co-galway-ireland-2007-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:187dbcbc-7cc5-4a41-8e70-f2fa838f88d6", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2012-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:6153441", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-14-ballycotton-harbour-tide-gauge-co-cork-ireland-2010-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2010", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23378000", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:-national-tide-gauge-network-intgn-15-castletownbere-harbour-tide-gauge-co-cork-ireland-2006-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:14723300", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:nephrops-nephrops-norvegicus-underwater-tv-surveys-ireland-2002-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:tional-tide-gauge-network-intgn-17-inishmore-kilronan-pier-tide-gauge-co-galway-ireland-2007-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2021", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:17877749", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-20-killybegs-port-tide-gauge-co-donegal-ireland-2007-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:cv16022-aranporcupine-nephrops-under-water-tv-uwtv-survey-2016", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:onal-tide-gauge-network-intgn-13-malin-head-portmore-pier-tide-gauge-co-donegal-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2019", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.sfgov.org:8gtc-pjc6", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-06-kilrush-lough-tide-gauge-co-clare-ireland-2016-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-02-howth-harbour-tide-gauge-co-dublin-ireland-2017-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23128948", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2022-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:pay-and-display-fees_areas_2026_fcc", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-by-school-year", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:624a12cf-2de1-4d9c-94e1-3697d93fa4cb", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:road-condition-survey-2024-2025", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:atlantic-marine-energy-test-site-amets-area", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:students-with-a-disability-by-educational-setting", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.sfgov.org:gqw3-444p", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:cv17018-celtic-sea-nephrops-underwater-tv-uwtv-survey", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.uk:kpi-ces16", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:24136396", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-19-ballyglass-pier-tide-gauge-co-mayo-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:e718cfd5-206f-44c0-b8bb-ebe475a578f4", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2024-grouped-by-pollutant", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-18-sligo-rosses-point-tide-gauge-co-sligo-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:forest-area-under-an-independently-verified-forest-management-certification-scheme", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.au:air-quality-monitoring-2017", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:ycfm-qijh", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "zenodo.org:23128990", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:tional-tide-gauge-network-intgn-05-dunmore-east-harbour-tide-gauge-co-waterford-ireland-2012-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.cityofnewyork.us:2a5f-5ryi", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "reopened", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-19-ballyglass-harbour-tide-gauge-co-mayo-ireland-2008-present", "by": "amendment 1 of 2026-12-02: a listed direct file passes the reading"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2025-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:23298982", "reason": "read against the labelling rules: an unverified page locator, a limit of the labels, not a statement about validation of the table"}
+{"type": "not_recorded", "key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "reason": "read against the labelling rules: the listed CSV is the classification support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "reason": "read against the labelling rules: the listed CSV is the classification support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "zenodo.org:24408854", "reason": "read against the labelling rules: the word verified is in the title of a paper the data supports"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:smka-gz6w", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "zenodo.org:18313509", "reason": "read against the labelling rules: modelling units stated not to be duplicates"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vquv-pjuh", "reason": "under 100 rows (the portal page figure is 25)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13ii", "reason": "read against the labelling rules: \"only verified\" through bi-annual site visits: partial verification, ambiguous"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:cqhz-kkvd", "reason": "under 100 rows (the portal page figure is 85)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13", "reason": "read against the labelling rules: \"only verified\" through bi-annual site visits: partial verification, ambiguous"}
+{"type": "not_recorded", "key": "open.canada.ca:9c285bb1-7919-426a-b6c0-29a4d2edde48", "reason": "read against the labelling rules: a convention for null cells, no statement that data are missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "reason": "read against the labelling rules: the listed CSV is the classification support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2011-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:23857879", "reason": "read against the labelling rules: the incomplete records are part of a detection method, not a documented defect"}
+{"type": "not_recorded", "key": "zenodo.org:23607746", "reason": "read against the labelling rules: a statement about an analysis pipeline, not the table"}
+{"type": "not_recorded", "key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "reason": "read against the labelling rules: a general statement that historical data may contain inaccuracies"}
+{"type": "not_recorded", "key": "open.canada.ca:6ec87320-55c8-4561-b9c9-e42a729cc264", "reason": "read against the labelling rules: a convention for null cells, no statement that data are missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2013-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vajk-p37e", "reason": "under 100 rows (the portal page figure is 4)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:u9k7-x2z3", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "data.sfgov.org:ejrc-vnwu", "reason": "under 100 rows (the portal page figure is 40)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8ujr-b4gc", "reason": "under 100 rows (the portal page figure is 67)"}
+{"type": "not_recorded", "key": "data.ny.gov:6vh9-pjsr", "reason": "under 100 rows (the portal page figure is 67)"}
+{"type": "not_recorded", "key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "reason": "read against the labelling rules: the listed CSV is a support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "zenodo.org:17049285", "reason": "read against the labelling rules: a sourcing note, no validation statement"}
+{"type": "not_recorded", "key": "zenodo.org:23619311", "reason": "read against the labelling rules: an errata list of another publication, not a defect of this table"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:23128992", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "open.canada.ca:40fd1840-7a7c-4c98-a6ae-1088ffb0d32a", "reason": "read against the labelling rules: a statement of what is collected by design, not a documented defect"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2023-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-primary-verified-disability", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "reason": "read against the labelling rules: a description of the listing, no validation statement"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13i", "reason": "read against the labelling rules: \"only verified\" through bi-annual site visits: partial verification, ambiguous"}
+{"type": "not_recorded", "key": "data.gov.au:pedestrian-counting-system-past-hour-counts-per-minute1", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "reason": "read against the labelling rules: a general statement that missing or erroneous data may occur"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm01", "reason": "read against the labelling rules: \"only verified\" through bi-annual site visits: partial verification, ambiguous"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2015-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2018-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm07", "reason": "read against the labelling rules: \"only verified\" through bi-annual site visits: partial verification, ambiguous"}
+{"type": "not_recorded", "key": "zenodo.org:18174058", "reason": "read against the labelling rules: curated sample beside missing values not reported in the source: ambiguous"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-electoral-ward-level", "reason": "read against the labelling rules: \"verified sales\" is a statistic definition"}
+{"type": "not_recorded", "key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "reason": "read against the labelling rules: the listed CSV is a support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "reason": "read against the labelling rules: ROV verification of maps, not a validation of this table: ambiguous"}
+{"type": "not_recorded", "key": "zenodo.org:23386613", "reason": "read against the labelling rules: validated rates and modest annotator agreement beside removed duplicates: ambiguous"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-age-and-gender", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "zenodo.org:21233963", "reason": "read against the labelling rules: a screening step already applied, not a documented defect"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-school-year-and-region", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2014-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-enrolments-by-school-type", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "open.canada.ca:7a098ea9-cc31-4d79-b326-89f6cd1fbb7d", "reason": "read against the labelling rules: the listed CSV is a support document of a raster product, not the curated dataset"}
+{"type": "not_recorded", "key": "zenodo.org:21778718", "reason": "read against the labelling rules: audited hospitals are the study subjects, not a validation of the table"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "open.canada.ca:187dbcbc-7cc5-4a41-8e70-f2fa838f88d6", "reason": "read against the labelling rules: missing values are defined as no open season, not a defect"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2012-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:6153441", "reason": "read against the labelling rules: an analysis of gaps in other data, not a statement about this table"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:23378000", "reason": "read against the labelling rules: a caveat about what a complaint is, not about the data"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "reason": "read against the labelling rules: a second record of the same tide gauge station (same title and description): a mirror, not a separate table"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14723300", "reason": "read against the labelling rules: duplicates already removed, a correction made"}
+{"type": "not_recorded", "key": "data.gov.ie:nephrops-nephrops-norvegicus-underwater-tv-surveys-ireland-2002-present", "reason": "read against the labelling rules: excluded: id named in set 11 materials"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-17-inishmore-kilronan-pier-tide-gauge-co-galway-ireland-2007-present", "reason": "read against the labelling rules: a second record of the same tide gauge station (same title and description): a mirror, not a separate table"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "zenodo.org:17877749", "reason": "read against the labelling rules: the validation summary concerns the manuscript's claims: ambiguous"}
+{"type": "not_recorded", "key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "reason": "read against the labelling rules: excluded: id named in set 11 materials"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "reason": "read against the labelling rules: a second record of the same tide gauge station (same title and description): a mirror, not a separate table"}
+{"type": "not_recorded", "key": "zenodo.org:23128948", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2022-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "reason": "read against the labelling rules: \"verified sales\" is a statistic definition"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-school-year", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "open.canada.ca:624a12cf-2de1-4d9c-94e1-3697d93fa4cb", "reason": "read against the labelling rules: a convention for null cells, no statement that data are missing"}
+{"type": "not_recorded", "key": "data.gov.uk:road-condition-survey-2024-2025", "reason": "read against the labelling rules: explains why rows look like duplicates, not a defect"}
+{"type": "not_recorded", "key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:students-with-a-disability-by-educational-setting", "reason": "read against the labelling rules: \"verified\" describes eligibility of students, not a check of the data"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "reason": "read against the labelling rules: a second record of the same tide gauge station (same title and description): a mirror, not a separate table"}
+{"type": "not_recorded", "key": "zenodo.org:24136396", "reason": "read against the labelling rules: an analysis of records of species named after places, not a statement about this table"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2024-grouped-by-pollutant", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "reason": "read against the labelling rules: a general statement that historical data may contain inaccuracies"}
+{"type": "not_recorded", "key": "data.gov.au:forest-area-under-an-independently-verified-forest-management-certification-scheme", "reason": "read against the labelling rules: the certification scheme is the subject, not a check of the data"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017", "reason": "read against the labelling rules: a documented encoding convention for blank cells, no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ycfm-qijh", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "zenodo.org:23128990", "reason": "read against the labelling rules: a folder name, no validation statement"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-05-dunmore-east-harbour-tide-gauge-co-waterford-ireland-2012-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:2a5f-5ryi", "reason": "under 100 rows (the portal page figure is 25)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-19-ballyglass-harbour-tide-gauge-co-mayo-ireland-2008-present", "reason": "read against the labelling rules: a second record of the same tide gauge station (same title and description): a mirror, not a separate table"}
+{"type": "batch", "start": "2026-12-02T23:09:16Z", "end": "2026-12-02T23:11:18Z", "records_decided": 549, "note": "Amendment 1 (a listed direct file passes the reading): the 139 records logged as rows not shown were reopened and read in their place in the order. After them the first pool stands at 549 of 549 read: 49 good and 36 dirty candidates (E 7, S 22, B 5, G 2), short of 50 and 50, so amendment 2 applies."}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/1639daa6-6aba-47f2-bf13-74342b9ff295/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/095f84bf-4d74-461b-830b-5fcc5cae4144/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:9y49-tura", "reason": "read against the labelling rules: a change in how missing data are handled, with no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/f08341c9-ee08-497d-8799-4b8f09c3c4c7/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/6300ac24-4179-4a28-a3f3-ed7b0a06b3c2/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:adopt-a-highway-aah-all-other-locations", "reason": "read against the labelling rules: \"curated subset\" describes the published schema, not a validation"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d9f12e5e-cabe-4d60-9ae8-fbf6a18aff47/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d70c976f-4230-4aec-9b78-3d0ff9198beb/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.texas.gov:kgpb-mxxd", "reason": "read against the labelling rules: a definition of placement types, no validation statement"}
+{"type": "not_recorded", "key": "data.cdc.gov:d6p8-wqjm", "reason": "read against the labelling rules: a definition of unvaccinated, not a defect"}
+{"type": "not_recorded", "key": "data.ca.gov:california-fire-perimeters-1950", "reason": "read against the labelling rules: a general statement that the record is incomplete"}
+{"type": "not_recorded", "key": "data.cdc.gov:8bda-nhxv", "reason": "read against the labelling rules: a change in how missing data are handled, with no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/6058c157-5c7b-4900-b88c-fc24a5680b11/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:y4ft-s73h", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.ca.gov:fish-and-game-division-8-districts-fish-and-game-code-11000-ds3417", "reason": "read against the labelling rules: unapproved changes to a legal boundary, not a statement about the data"}
+{"type": "not_recorded", "key": "data.ca.gov:acoustic-bat-survey-terrestrial-species-stressor-monitoring-ds28251", "reason": "read against the labelling rules: post-validated data are an input of a model, not a validation of this table"}
+{"type": "not_recorded", "key": "data.cdc.gov:pwn4-m3yp", "reason": "read against the labelling rules: a pointer to other data, no defect stated"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/b9e26fc2-6e71-4f80-8884-c25dabb74065/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4f64860a-4368-451f-a9d9-ab4e4457f068/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5d281d1e-b906-4f5c-8c2f-4ab1bd97ea43/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:use-of-dogs-for-pursuit-take-of-mammals-title-14-section-265-ds438", "reason": "read against the labelling rules: unapproved changes to a legal rule, not a statement about the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cbf0011d-1dcc-408c-a529-8392391ec3af/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/46bc04b7-cbe9-4157-a9b8-8fb1a0af5c30/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4235e93e-331a-4345-95cb-b2af561a2b8c/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.wa.gov:6gjz-cjxr", "reason": "under 100 rows (the portal page figure is 20)"}
+{"type": "not_recorded", "key": "data.cdc.gov:en3s-hzsr", "reason": "read against the labelling rules: a change in how missing data are handled, with no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.ca.gov:provider-suspended-and-ineligible-list-si-list", "reason": "read against the labelling rules: advice to verify against another list, no validation statement"}
+{"type": "not_recorded", "key": "data.cdc.gov:dttw-5yxu", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cff94111-e355-42e3-a8d2-7e62e6e2106d/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:nr4s-juj3", "reason": "under 100 rows (the portal page figure is 29)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hc4f-j6nb", "reason": "under 100 rows (the portal page figure is 93)"}
+{"type": "not_recorded", "key": "data.ca.gov:recent-large-fire-perimeters-gt-5000-acres", "reason": "read against the labelling rules: a general statement that the record is incomplete"}
+{"type": "not_recorded", "key": "data.cdc.gov:45b4-9j7u", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:95m5-agj4", "reason": "read against the labelling rules: a change in how missing data are handled, with no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/1fc70571-1bff-4836-b10e-54a99269b5ea/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d77776bb-62af-4922-858a-a82ba52e4246/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:water-quality-effluent-electronic-self-monitoring-report-esmr-data", "reason": "read against the labelling rules: records already excluded from the data, a correction made"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5b46146c-4c66-42e5-ad82-1ca04fb8c1b7/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/27f9604f-1834-4a0c-8afe-75209d093134/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:kpbd-vsd5", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:infant-mortality-deaths-per-1000-live-births-lghc-indicator", "reason": "read against the labelling rules: a limitation of the method in general, not a documented defect of this table"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4e8a09af-97a2-4739-9588-cd47fd703872/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:q8j9-sue7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hyak-nxqs", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3apk-4u4f", "reason": "read against the labelling rules: the matched sentence is a pointer to another system; \"provisional\" is in the title only"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/2001b9c2-40e3-48b8-b607-4442ba0a5ee5/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:kxvg-q6s7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/46d2b756-d8db-40db-8813-e2ac9699414d/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:water-rights-demand-analysis-methodology-datasets", "reason": "read against the labelling rules: a description of a processing method, no defect stated"}
+{"type": "not_recorded", "key": "data.cdc.gov:acme-vg9e", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cdc.gov:d2rk-yvas", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cdc.gov:wrrd-u9wx", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:cpem-dkkm", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3c818122-9568-4d6a-baaa-a43daf2dc241/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:dwqk-w36f", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/447ac2de-68bb-4364-a1e6-2d1449c69e42/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:riparian-area-raptors-sierra-nevada-foothills-ds294", "reason": "read against the labelling rules: habitats verified with aerial photographs: a mapping step, ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:xkkf-xrst", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/deea52b2-15c9-4b1a-9fd6-c4341ebabffd/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:xssa-9qw5", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:aspp-bzzu", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-great-valley-ecoregion-ds2632", "reason": "read against the labelling rules: field verified in part but not otherwise assessed for accuracy: ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:9axm-gjt8", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:wff4-m3q3", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:5fyu-rtk3", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:i6ej-9eac", "reason": "under 100 rows (the portal page figure is 72)"}
+{"type": "not_recorded", "key": "data.ca.gov:unemployment", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/158adc21-0ef1-48da-abc0-269e5935c0fd/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:82nv-dn3y", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-great-valley-compilation-ds3231", "reason": "read against the labelling rules: field verified in part but not otherwise assessed for accuracy: ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:vmgc-uspy", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:covid-19-time-series-metrics-by-county-and-state-archived", "reason": "read against the labelling rules: a statement about the source of death data, not a defect"}
+{"type": "not_recorded", "key": "data.cdc.gov:c8as-e7h6", "reason": "under 100 rows (the portal page figure is 94)"}
+{"type": "not_recorded", "key": "data.cdc.gov:fztq-uwup", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/da243d59-b3a9-476e-a5ee-dd5dbe4dc17e/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5e5934d3-450e-4879-8f25-a3c43f95f3ef/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:54ys-qyzm", "reason": "read against the labelling rules: a definition of unvaccinated, not a defect"}
+{"type": "not_recorded", "key": "data.cdc.gov:ukww-au2k", "reason": "read against the labelling rules: a definition of unvaccinated, not a defect"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/9e8afcac-8727-4615-892c-f9c2133c62dd/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:vsak-wrfu", "reason": "read against the labelling rules: the matched sentence is a pointer to another system; \"provisional\" is in the title only"}
+{"type": "not_recorded", "key": "data.ca.gov:cdfw-approved-mitigation-service-areas-ds2659", "reason": "read against the labelling rules: advice to verify with the bank sponsor, no validation of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:w79a-dgrh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:2qxe-cmv4", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:riparian-habitats-sierra-nevada-foothills-ds304", "reason": "read against the labelling rules: field verification of a mapping step, ambiguous"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/ff182662-558a-473c-922e-a8511643e774/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:iuq5-y9ct", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/f10f0d1b-ef01-4f1c-be1a-9701e08f5b0a/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:7esm-uptm", "reason": "read against the labelling rules: a description of the reporting system, no defect stated"}
+{"type": "not_recorded", "key": "data.cdc.gov:b6sy-qq3u", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/fade2ff9-e520-4884-8bb2-3b3c7be9c493/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3a59aa8b-46fb-4a5e-a255-c28494d53194/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:i07_presgma_groundwatermanagementplans", "reason": "read against the labelling rules: a liability disclaimer"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/285e83bb-f153-4f8a-b386-5e6ad0a8aff2/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:at7e-uhkc", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/e935d254-2d9a-4c4c-a28d-a3b34a40e607/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cffa589a-598f-4317-92b6-2f1f112fd7db/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:preliminary-year-to-date-valley-fever-case-counts-in-california", "reason": "read against the labelling rules: the matched sentence is a pointer to a dashboard; \"preliminary\" is in the title only"}
+{"type": "not_recorded", "key": "data.ca.gov:southern-sea-otter-stranding-database", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/01307335-54cb-4ee2-aa3e-944a61c80128/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:rtjs-ain8", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/24057976-4d92-46a7-9915-b12608a3768a/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:d4v7-r7ct", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/463f6d4a-fd18-481c-afc6-91d36324c94a/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:v2zw-2d2v", "reason": "read against the labelling rules: a definition of unvaccinated, not a defect"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/c05911e3-563a-4c9d-bee0-09cea59de406/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:california-fire-perimeters-all", "reason": "read against the labelling rules: a general statement that the record is incomplete"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/ba7475b5-6d9b-46e2-89f9-6af3a6ecd744/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/b3492fcf-a0d6-4959-a0f5-6acbb2278e95/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3396dbb6-b1d7-45b1-a3c3-3630dbcceb10/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-oak-grove-san-diego-county-2011-ds712", "reason": "read against the labelling rules: field verified in part (45% and 83% of polygons): ambiguous"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/77ce886b-fcaf-4eef-8030-769e0ef55742/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:6uy5-4d9d", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:akn2-qxic", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:tfu6-pjxh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-ballona-wetlands-ds2966", "reason": "read against the labelling rules: a mapping step: polygons to be verified by field crews, ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:rdmq-nq56", "reason": "read against the labelling rules: a definition of how a trend is characterized"}
+{"type": "not_recorded", "key": "data.cdc.gov:kkix-nh4v", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:8cyw-fici", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:geothermal-resource-potential-by-field", "reason": "read against the labelling rules: no validation statement among the matched sentences"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/8934f94a-adaf-4192-b5ad-9d000e0e0a76/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cf9cc428-fc56-48bc-a9f8-2654f3e01328/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/11f057e9-b45c-4d70-8eef-5ccfe149542b/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:7rci-qmm9", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/7353bd93-8af0-42a5-afbd-c76bae3a54fc/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/07b5c392-bc7c-4b66-a137-cfe426bff5b1/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:3rge-nu2a", "reason": "read against the labelling rules: a definition of unvaccinated, not a defect"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-fallbrook-naval-weapons-station-ds2958", "reason": "read against the labelling rules: field verified in part (37% of polygons): ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:y4ut-ybj7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:adopt-a-highway-aah-all-highways", "reason": "read against the labelling rules: \"curated subset\" describes the published schema, not a validation"}
+{"type": "not_recorded", "key": "data.cdc.gov:n322-ce6f", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:joshua-tree-range-california-ds3020", "reason": "read against the labelling rules: accuracy of a map and incomplete presence data: ambiguous"}
+{"type": "not_recorded", "key": "data.cdc.gov:3svv-v5nh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:av7e-ktvq", "reason": "read against the labelling rules: \"validated cases\" is a definition of the clients counted"}
+{"type": "not_recorded", "key": "data.cdc.gov:pb4z-432k", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:waxm-p5qv", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "not_recorded", "key": "data.cdc.gov:mrip-2k2a", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:5wdd-3g8t", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/e23c7d89-6145-4b28-a3a6-216168539210/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/8cb4c77e-c393-4841-a400-38e085a76f04/data-viewer", "reason": "read against the labelling rules: a note about spreadsheet limits, not a defect of the data"}
+{"type": "not_recorded", "key": "data.cdc.gov:6kf3-4udg", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:uxwq-vny5", "reason": "read against the labelling rules: a change in how missing data are handled, with no statement of how much is missing"}
+{"type": "not_recorded", "key": "data.wa.gov:ebcs-4xag", "reason": "read against the labelling rules: a helper table of generated months, no defect stated"}
+{"type": "not_recorded", "key": "data.cdc.gov:hwyy-s2tt", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:j32a-sa6u", "reason": "read against the labelling rules: quality assurance is described on another website, not stated for this table"}
+{"type": "batch", "start": "2026-12-02T23:18:36Z", "end": "2026-12-02T23:25:37Z", "records_decided": 856, "note": "second pool of amendment 2 read to its end: 307 of 307. Pool 2 added 17 good and 146 dirty. Combined with pool 1: 66 good, 182 dirty (E 10, B 6, G 19, S 147). Stop: both pools exhausted before 150 good and 150 dirty and before 40 E; E is short at 10. CMS provider-data search answered 403 and was not used; data.cms.gov was walked through its DCAT listing."}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am2b", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am6e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_ho1e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_silc_08_r", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am6u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc10", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa6e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc6", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa5u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa8e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc5", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa2e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_md1u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc3", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc7", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am2d", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_md1b", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc9", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa1e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa7e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "data.gov.uk-ons:organogram-office-for-national-statistics", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa6i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc2", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_silc_21", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am2c", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am6d", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa2u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am2e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_ho1u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa6u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa1i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am1e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa7i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc1", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc4", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am7u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa1u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "open.canada.ca-statcan:ab80a061-c7d3-40ab-bc4c-5bd3b76029cb", "reason": "would be dirty (class S): the third and fourth pools take good files only"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa8u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_silc_22", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa5i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_md2e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_silc_08b_r", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa5e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am1u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa8i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_hc8", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_am2u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_md1e", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa2i", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_pa7u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "not_recorded", "key": "eurostat:hlth_ehis_md2u", "reason": "read against the labelling rules: Eurostat's catalogue holds a title and no description; \"self-reported\" names the survey variable in the title and is no statement about the file's quality, so no sentence qualifies"}
+{"type": "batch", "start": "2026-12-03T01:05:44Z", "end": "2026-12-03T01:06:06Z", "records_decided": 908, "note": "fourth pool of amendment 5 read to its end: 52 of 52 (Eurostat 50, Statistics Canada 1, ONS 1). Good files taken: 0. 1 record auto-excluded as already used (ONS organogram, title in an earlier list), 1 would be dirty (NAPCS provisional classes), 50 Eurostat tables with a title and no description. Stop: the order ended. catalog.data.gov's Census, BLS and NCES organisations gave 0 records with a labelling sentence in their short descriptions."}

@@ -1,0 +1,165 @@
+{"source": "data.cityofchicago.org", "query": "validated", "read": 9, "with_hit": 0, "time": "2026-12-03T00:41:23+00:00"}
+{"source": "data.cityofchicago.org", "query": "verified", "read": 12, "with_hit": 2, "time": "2026-12-03T00:41:25+00:00"}
+{"source": "data.cityofchicago.org", "query": "quality assured", "read": 1, "with_hit": 0, "time": "2026-12-03T00:41:27+00:00"}
+{"source": "data.cityofchicago.org", "query": "audited", "read": 2, "with_hit": 0, "time": "2026-12-03T00:41:29+00:00"}
+{"source": "data.cityofchicago.org", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T00:41:30+00:00"}
+{"source": "data.cityofchicago.org", "query": "reviewed", "read": 36, "with_hit": 6, "time": "2026-12-03T00:41:33+00:00"}
+{"source": "data.cityofchicago.org", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:41:35+00:00"}
+{"source": "data.cityofchicago.org", "query": "duplicate records", "read": 6, "with_hit": 3, "time": "2026-12-03T00:41:37+00:00"}
+{"source": "data.cityofchicago.org", "query": "data entry errors", "read": 1, "with_hit": 1, "time": "2026-12-03T00:41:39+00:00"}
+{"source": "data.cityofchicago.org", "query": "missing values", "read": 6, "with_hit": 0, "time": "2026-12-03T00:41:42+00:00"}
+{"source": "data.cityofchicago.org", "query": "suppressed", "read": 7, "with_hit": 0, "time": "2026-12-03T00:41:44+00:00"}
+{"source": "data.cityofchicago.org", "query": "redacted", "read": 5, "with_hit": 0, "time": "2026-12-03T00:41:46+00:00"}
+{"source": "data.cityofchicago.org", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T00:41:47+00:00"}
+{"source": "data.cityofchicago.org", "query": "sentinel", "read": 1, "with_hit": 1, "time": "2026-12-03T00:41:49+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"suppressed\"", "read": 7, "with_hit": 0, "time": "2026-12-03T00:41:51+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"redacted\"", "read": 5, "with_hit": 0, "time": "2026-12-03T00:41:53+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T00:41:55+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"data quality issues\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:41:57+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:41:58+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:00+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"duplicate records\"", "read": 6, "with_hit": 3, "time": "2026-12-03T00:42:02+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"missing values\"", "read": 6, "with_hit": 0, "time": "2026-12-03T00:42:04+00:00"}
+{"source": "data.cityofchicago.org", "query": "\"incomplete records\"", "read": 12, "with_hit": 3, "time": "2026-12-03T00:42:06+00:00"}
+{"source": "data.cityofchicago.org", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:10+00:00"}
+{"source": "data.cityofchicago.org", "query": "Centers for Disease Control", "read": 17, "with_hit": 5, "time": "2026-12-03T00:42:12+00:00"}
+{"source": "data.cityofchicago.org", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:13+00:00"}
+{"source": "data.cityofchicago.org", "query": "Census Bureau", "read": 34, "with_hit": 6, "time": "2026-12-03T00:42:19+00:00"}
+{"source": "data.cityofchicago.org", "query": "National Center for Education Statistics", "read": 50, "with_hit": 1, "time": "2026-12-03T00:42:22+00:00"}
+{"source": "data.cityofchicago.org", "query": "Health and Human Services", "read": 50, "with_hit": 4, "time": "2026-12-03T00:42:24+00:00"}
+{"source": "data.cityofchicago.org", "query": "Department of Health", "read": 50, "with_hit": 4, "time": "2026-12-03T00:42:26+00:00"}
+{"source": "data.cityofchicago.org", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:28+00:00"}
+{"source": "data.cityofchicago.org", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:36+00:00"}
+{"source": "data.cityofchicago.org", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:38+00:00"}
+{"source": "data.seattle.gov", "query": "validated", "read": 2, "with_hit": 0, "time": "2026-12-03T00:42:40+00:00"}
+{"source": "data.seattle.gov", "query": "verified", "read": 1, "with_hit": 0, "time": "2026-12-03T00:42:41+00:00"}
+{"source": "data.seattle.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:43+00:00"}
+{"source": "data.seattle.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:45+00:00"}
+{"source": "data.seattle.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T00:42:47+00:00"}
+{"source": "data.seattle.gov", "query": "reviewed", "read": 13, "with_hit": 0, "time": "2026-12-03T00:42:54+00:00"}
+{"source": "data.seattle.gov", "query": "known errors", "read": 2, "with_hit": 1, "time": "2026-12-03T00:42:56+00:00"}
+{"source": "data.seattle.gov", "query": "duplicate records", "read": 1, "with_hit": 0, "time": "2026-12-03T00:42:58+00:00"}
+{"source": "data.seattle.gov", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:00+00:00"}
+{"source": "data.seattle.gov", "query": "missing values", "read": 5, "with_hit": 0, "time": "2026-12-03T00:43:07+00:00"}
+{"source": "data.seattle.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:09+00:00"}
+{"source": "data.seattle.gov", "query": "redacted", "read": 2, "with_hit": 0, "time": "2026-12-03T00:43:10+00:00"}
+{"source": "data.seattle.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:12+00:00"}
+{"source": "data.seattle.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:19+00:00"}
+{"source": "data.seattle.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:20+00:00"}
+{"source": "data.seattle.gov", "query": "\"redacted\"", "read": 2, "with_hit": 0, "time": "2026-12-03T00:43:22+00:00"}
+{"source": "data.seattle.gov", "query": "\"not reported\"", "read": 41, "with_hit": 0, "time": "2026-12-03T00:43:25+00:00"}
+{"source": "data.seattle.gov", "query": "\"data quality issues\"", "read": 2, "with_hit": 0, "time": "2026-12-03T00:43:26+00:00"}
+{"source": "data.seattle.gov", "query": "\"known errors\"", "read": 2, "with_hit": 1, "time": "2026-12-03T00:43:28+00:00"}
+{"source": "data.seattle.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:30+00:00"}
+{"source": "data.seattle.gov", "query": "\"duplicate records\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:43:36+00:00"}
+{"source": "data.seattle.gov", "query": "\"missing values\"", "read": 5, "with_hit": 0, "time": "2026-12-03T00:43:38+00:00"}
+{"source": "data.seattle.gov", "query": "\"incomplete records\"", "read": 2, "with_hit": 0, "time": "2026-12-03T00:43:39+00:00"}
+{"source": "data.seattle.gov", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:41+00:00"}
+{"source": "data.seattle.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:46+00:00"}
+{"source": "data.seattle.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:48+00:00"}
+{"source": "data.seattle.gov", "query": "Census Bureau", "read": 3, "with_hit": 1, "time": "2026-12-03T00:43:50+00:00"}
+{"source": "data.seattle.gov", "query": "National Center for Education Statistics", "read": 2, "with_hit": 1, "time": "2026-12-03T00:43:52+00:00"}
+{"source": "data.seattle.gov", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T00:43:54+00:00"}
+{"source": "data.seattle.gov", "query": "Department of Health", "read": 3, "with_hit": 2, "time": "2026-12-03T00:43:59+00:00"}
+{"source": "data.seattle.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:01+00:00"}
+{"source": "data.seattle.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:03+00:00"}
+{"source": "data.seattle.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:08+00:00"}
+{"source": "data.lacity.org", "query": "validated", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:09+00:00"}
+{"source": "data.lacity.org", "query": "verified", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:11+00:00"}
+{"source": "data.lacity.org", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:13+00:00"}
+{"source": "data.lacity.org", "query": "audited", "read": 2, "with_hit": 1, "time": "2026-12-03T00:44:17+00:00"}
+{"source": "data.lacity.org", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:19+00:00"}
+{"source": "data.lacity.org", "query": "reviewed", "read": 25, "with_hit": 0, "time": "2026-12-03T00:44:24+00:00"}
+{"source": "data.lacity.org", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:26+00:00"}
+{"source": "data.lacity.org", "query": "duplicate records", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:28+00:00"}
+{"source": "data.lacity.org", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:30+00:00"}
+{"source": "data.lacity.org", "query": "missing values", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:35+00:00"}
+{"source": "data.lacity.org", "query": "suppressed", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:36+00:00"}
+{"source": "data.lacity.org", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:38+00:00"}
+{"source": "data.lacity.org", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:40+00:00"}
+{"source": "data.lacity.org", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:41+00:00"}
+{"source": "data.lacity.org", "query": "\"suppressed\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:43+00:00"}
+{"source": "data.lacity.org", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:45+00:00"}
+{"source": "data.lacity.org", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T00:44:47+00:00"}
+{"source": "data.lacity.org", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:49+00:00"}
+{"source": "data.lacity.org", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:51+00:00"}
+{"source": "data.lacity.org", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:44:53+00:00"}
+{"source": "data.lacity.org", "query": "\"duplicate records\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:54+00:00"}
+{"source": "data.lacity.org", "query": "\"missing values\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:44:56+00:00"}
+{"source": "data.lacity.org", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:03+00:00"}
+{"source": "data.lacity.org", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:05+00:00"}
+{"source": "data.lacity.org", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:07+00:00"}
+{"source": "data.lacity.org", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 1, "time": "2026-12-03T00:45:09+00:00"}
+{"source": "data.lacity.org", "query": "Census Bureau", "read": 5, "with_hit": 0, "time": "2026-12-03T00:45:11+00:00"}
+{"source": "data.lacity.org", "query": "National Center for Education Statistics", "read": 9, "with_hit": 4, "time": "2026-12-03T00:45:14+00:00"}
+{"source": "data.lacity.org", "query": "Health and Human Services", "read": 1, "with_hit": 0, "time": "2026-12-03T00:45:21+00:00"}
+{"source": "data.lacity.org", "query": "Department of Health", "read": 5, "with_hit": 0, "time": "2026-12-03T00:45:23+00:00"}
+{"source": "data.lacity.org", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:24+00:00"}
+{"source": "data.lacity.org", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:26+00:00"}
+{"source": "data.lacity.org", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T00:45:30+00:00"}
+{"source": "opendata.swiss", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-03T00:45:33+00:00"}
+{"source": "opendata.swiss", "query": "verified", "read": 14, "with_hit": 8, "time": "2026-12-03T00:45:36+00:00"}
+{"source": "opendata.swiss", "query": "quality assured", "read": 50, "with_hit": 1, "time": "2026-12-03T00:45:39+00:00"}
+{"source": "opendata.swiss", "query": "audited", "read": 1, "with_hit": 0, "time": "2026-12-03T00:45:41+00:00"}
+{"source": "opendata.swiss", "query": "curated", "read": 15, "with_hit": 14, "time": "2026-12-03T00:45:43+00:00"}
+{"source": "opendata.swiss", "query": "reviewed", "read": 29, "with_hit": 7, "time": "2026-12-03T00:45:46+00:00"}
+{"source": "opendata.swiss", "query": "known errors", "read": 50, "with_hit": 12, "time": "2026-12-03T00:45:49+00:00"}
+{"source": "opendata.swiss", "query": "duplicate records", "read": 50, "with_hit": 3, "time": "2026-12-03T00:45:51+00:00"}
+{"source": "opendata.swiss", "query": "data entry errors", "read": 50, "with_hit": 1, "time": "2026-12-03T00:45:54+00:00"}
+{"source": "opendata.swiss", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-03T00:45:57+00:00"}
+{"source": "opendata.swiss", "query": "suppressed", "read": 11, "with_hit": 0, "time": "2026-12-03T00:46:00+00:00"}
+{"source": "opendata.swiss", "query": "redacted", "read": 1, "with_hit": 0, "time": "2026-12-03T00:46:02+00:00"}
+{"source": "opendata.swiss", "query": "placeholder", "read": 1, "with_hit": 1, "time": "2026-12-03T00:46:04+00:00"}
+{"source": "opendata.swiss", "query": "sentinel", "read": 45, "with_hit": 22, "time": "2026-12-03T00:46:07+00:00"}
+{"source": "opendata.swiss", "query": "\"suppressed\"", "read": 11, "with_hit": 0, "time": "2026-12-03T00:46:09+00:00"}
+{"source": "opendata.swiss", "query": "\"redacted\"", "read": 1, "with_hit": 0, "time": "2026-12-03T00:46:11+00:00"}
+{"source": "opendata.swiss", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T00:46:15+00:00"}
+{"source": "opendata.swiss", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:16+00:00"}
+{"source": "opendata.swiss", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:18+00:00"}
+{"source": "opendata.swiss", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:20+00:00"}
+{"source": "opendata.swiss", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:22+00:00"}
+{"source": "opendata.swiss", "query": "\"missing values\"", "read": 4, "with_hit": 0, "time": "2026-12-03T00:46:24+00:00"}
+{"source": "opendata.swiss", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:26+00:00"}
+{"source": "opendata.swiss", "query": "Centers for Medicare", "read": 50, "with_hit": 5, "time": "2026-12-03T00:46:29+00:00"}
+{"source": "opendata.swiss", "query": "Centers for Disease Control", "read": 50, "with_hit": 6, "time": "2026-12-03T00:46:32+00:00"}
+{"source": "opendata.swiss", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T00:46:34+00:00"}
+{"source": "opendata.swiss", "query": "Census Bureau", "read": 32, "with_hit": 0, "time": "2026-12-03T00:46:37+00:00"}
+{"source": "opendata.swiss", "query": "National Center for Education Statistics", "read": 50, "with_hit": 3, "time": "2026-12-03T00:46:40+00:00"}
+{"source": "opendata.swiss", "query": "Health and Human Services", "read": 50, "with_hit": 8, "time": "2026-12-03T00:46:43+00:00"}
+{"source": "opendata.swiss", "query": "Department of Health", "read": 50, "with_hit": 4, "time": "2026-12-03T00:46:46+00:00"}
+{"source": "opendata.swiss", "query": "Office for National Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T00:46:49+00:00"}
+{"source": "opendata.swiss", "query": "Statistics Canada", "read": 50, "with_hit": 0, "time": "2026-12-03T00:46:52+00:00"}
+{"source": "opendata.swiss", "query": "Eurostat", "read": 15, "with_hit": 1, "time": "2026-12-03T00:46:55+00:00"}
+{"source": "data.gov.sg", "query": "validated", "read": 2, "with_hit": 2, "time": "2026-12-03T00:46:56+00:00"}
+{"source": "data.gov.sg", "query": "verified", "read": 2, "with_hit": 2, "time": "2026-12-03T00:46:57+00:00"}
+{"source": "data.gov.sg", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T00:46:59+00:00"}
+{"source": "data.gov.sg", "query": "audited", "read": 8, "with_hit": 8, "time": "2026-12-03T00:47:00+00:00"}
+{"source": "data.gov.sg", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:01+00:00"}
+{"source": "data.gov.sg", "query": "reviewed", "read": 16, "with_hit": 4, "time": "2026-12-03T00:47:02+00:00"}
+{"source": "data.gov.sg", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:03+00:00"}
+{"source": "data.gov.sg", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:04+00:00"}
+{"source": "data.gov.sg", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:05+00:00"}
+{"source": "data.gov.sg", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:07+00:00"}
+{"source": "data.gov.sg", "query": "suppressed", "read": 8, "with_hit": 0, "time": "2026-12-03T00:47:08+00:00"}
+{"source": "data.gov.sg", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:09+00:00"}
+{"source": "data.gov.sg", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:10+00:00"}
+{"source": "data.gov.sg", "query": "sentinel", "read": 1, "with_hit": 1, "time": "2026-12-03T00:47:12+00:00"}
+{"source": "data.gov.sg", "query": "\"suppressed\"", "read": 8, "with_hit": 0, "time": "2026-12-03T00:47:13+00:00"}
+{"source": "data.gov.sg", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:14+00:00"}
+{"source": "data.gov.sg", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T00:47:15+00:00"}
+{"source": "data.gov.sg", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:16+00:00"}
+{"source": "data.gov.sg", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:17+00:00"}
+{"source": "data.gov.sg", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:19+00:00"}
+{"source": "data.gov.sg", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:20+00:00"}
+{"source": "data.gov.sg", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:21+00:00"}
+{"source": "data.gov.sg", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:22+00:00"}
+{"source": "data.gov.sg", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:23+00:00"}
+{"source": "data.gov.sg", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:24+00:00"}
+{"source": "data.gov.sg", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:25+00:00"}
+{"source": "data.gov.sg", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:26+00:00"}
+{"source": "data.gov.sg", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:28+00:00"}
+{"source": "data.gov.sg", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:29+00:00"}
+{"source": "data.gov.sg", "query": "Department of Health", "read": 4, "with_hit": 1, "time": "2026-12-03T00:47:30+00:00"}
+{"source": "data.gov.sg", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:31+00:00"}
+{"source": "data.gov.sg", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T00:47:32+00:00"}
+{"source": "data.gov.sg", "query": "Eurostat", "read": 1, "with_hit": 0, "time": "2026-12-03T00:47:33+00:00"}

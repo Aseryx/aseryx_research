@@ -1,0 +1,165 @@
+{"source": "data.cdc.gov", "query": "validated", "read": 30, "with_hit": 0, "time": "2026-12-02T23:12:10+00:00"}
+{"source": "data.cdc.gov", "query": "verified", "read": 33, "with_hit": 15, "time": "2026-12-02T23:12:12+00:00"}
+{"source": "data.cdc.gov", "query": "quality assured", "read": 25, "with_hit": 25, "time": "2026-12-02T23:12:13+00:00"}
+{"source": "data.cdc.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T23:12:17+00:00"}
+{"source": "data.cdc.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T23:12:18+00:00"}
+{"source": "data.cdc.gov", "query": "reviewed", "read": 32, "with_hit": 4, "time": "2026-12-02T23:12:20+00:00"}
+{"source": "data.cdc.gov", "query": "known errors", "read": 19, "with_hit": 0, "time": "2026-12-02T23:12:22+00:00"}
+{"source": "data.cdc.gov", "query": "duplicate records", "read": 1, "with_hit": 1, "time": "2026-12-02T23:12:29+00:00"}
+{"source": "data.cdc.gov", "query": "data entry errors", "read": 7, "with_hit": 1, "time": "2026-12-02T23:12:31+00:00"}
+{"source": "data.cdc.gov", "query": "missing values", "read": 31, "with_hit": 0, "time": "2026-12-02T23:12:33+00:00"}
+{"source": "data.cdc.gov", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-02T23:12:35+00:00"}
+{"source": "data.cdc.gov", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-02T23:12:36+00:00"}
+{"source": "data.cdc.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T23:12:38+00:00"}
+{"source": "data.cdc.gov", "query": "sentinel", "read": 2, "with_hit": 2, "time": "2026-12-02T23:12:39+00:00"}
+{"source": "data.cdc.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:12:42+00:00"}
+{"source": "data.cdc.gov", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:12:44+00:00"}
+{"source": "data.cdc.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:12:45+00:00"}
+{"source": "data.cdc.gov", "query": "\"data quality issues\"", "read": 14, "with_hit": 0, "time": "2026-12-02T23:12:48+00:00"}
+{"source": "data.cdc.gov", "query": "\"known errors\"", "read": 19, "with_hit": 0, "time": "2026-12-02T23:12:49+00:00"}
+{"source": "data.cdc.gov", "query": "\"errata\"", "read": 43, "with_hit": 0, "time": "2026-12-02T23:12:56+00:00"}
+{"source": "data.cdc.gov", "query": "\"duplicate records\"", "read": 1, "with_hit": 1, "time": "2026-12-02T23:12:58+00:00"}
+{"source": "data.cdc.gov", "query": "\"missing values\"", "read": 31, "with_hit": 0, "time": "2026-12-02T23:12:59+00:00"}
+{"source": "data.cdc.gov", "query": "\"incomplete records\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:13:01+00:00"}
+{"source": "data.cdc.gov", "query": "Centers for Medicare", "read": 31, "with_hit": 9, "time": "2026-12-02T23:13:04+00:00"}
+{"source": "data.cdc.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 2, "time": "2026-12-02T23:13:06+00:00"}
+{"source": "data.cdc.gov", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-02T23:13:08+00:00"}
+{"source": "data.cdc.gov", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-02T23:13:11+00:00"}
+{"source": "data.cdc.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T23:13:12+00:00"}
+{"source": "data.cdc.gov", "query": "Health and Human Services", "read": 40, "with_hit": 8, "time": "2026-12-02T23:13:15+00:00"}
+{"source": "data.cdc.gov", "query": "Department of Health", "read": 50, "with_hit": 3, "time": "2026-12-02T23:13:16+00:00"}
+{"source": "data.cdc.gov", "query": "Office for National Statistics", "read": 29, "with_hit": 0, "time": "2026-12-02T23:13:19+00:00"}
+{"source": "data.cdc.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:23+00:00"}
+{"source": "data.cdc.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:26+00:00"}
+{"source": "data.cms.gov", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:29+00:00"}
+{"source": "data.cms.gov", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:34+00:00"}
+{"source": "data.cms.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:37+00:00"}
+{"source": "data.cms.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:40+00:00"}
+{"source": "data.cms.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:43+00:00"}
+{"source": "data.cms.gov", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:47+00:00"}
+{"source": "data.cms.gov", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:50+00:00"}
+{"source": "data.cms.gov", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:53+00:00"}
+{"source": "data.cms.gov", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-02T23:13:57+00:00"}
+{"source": "data.cms.gov", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:00+00:00"}
+{"source": "data.cms.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:03+00:00"}
+{"source": "data.cms.gov", "query": "redacted", "read": 8, "with_hit": 0, "time": "2026-12-02T23:14:06+00:00"}
+{"source": "data.cms.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:10+00:00"}
+{"source": "data.cms.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:13+00:00"}
+{"source": "data.cms.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:16+00:00"}
+{"source": "data.cms.gov", "query": "\"redacted\"", "read": 8, "with_hit": 0, "time": "2026-12-02T23:14:20+00:00"}
+{"source": "data.cms.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:14:23+00:00"}
+{"source": "data.cms.gov", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:26+00:00"}
+{"source": "data.cms.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:30+00:00"}
+{"source": "data.cms.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:34+00:00"}
+{"source": "data.cms.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:37+00:00"}
+{"source": "data.cms.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:41+00:00"}
+{"source": "data.cms.gov", "query": "\"incomplete records\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:14:44+00:00"}
+{"source": "data.cms.gov", "query": "Centers for Medicare", "read": 14, "with_hit": 0, "time": "2026-12-02T23:14:47+00:00"}
+{"source": "data.cms.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:50+00:00"}
+{"source": "data.cms.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:53+00:00"}
+{"source": "data.cms.gov", "query": "Census Bureau", "read": 1, "with_hit": 0, "time": "2026-12-02T23:14:56+00:00"}
+{"source": "data.cms.gov", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T23:14:59+00:00"}
+{"source": "data.cms.gov", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:02+00:00"}
+{"source": "data.cms.gov", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:05+00:00"}
+{"source": "data.cms.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:08+00:00"}
+{"source": "data.cms.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:11+00:00"}
+{"source": "data.cms.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:14+00:00"}
+{"source": "data.ca.gov", "query": "validated", "read": 10, "with_hit": 5, "time": "2026-12-02T23:15:16+00:00"}
+{"source": "data.ca.gov", "query": "verified", "read": 44, "with_hit": 31, "time": "2026-12-02T23:15:17+00:00"}
+{"source": "data.ca.gov", "query": "quality assured", "read": 1, "with_hit": 1, "time": "2026-12-02T23:15:19+00:00"}
+{"source": "data.ca.gov", "query": "audited", "read": 15, "with_hit": 2, "time": "2026-12-02T23:15:21+00:00"}
+{"source": "data.ca.gov", "query": "curated", "read": 6, "with_hit": 5, "time": "2026-12-02T23:15:23+00:00"}
+{"source": "data.ca.gov", "query": "reviewed", "read": 50, "with_hit": 36, "time": "2026-12-02T23:15:24+00:00"}
+{"source": "data.ca.gov", "query": "known errors", "read": 8, "with_hit": 6, "time": "2026-12-02T23:15:26+00:00"}
+{"source": "data.ca.gov", "query": "duplicate records", "read": 11, "with_hit": 10, "time": "2026-12-02T23:15:27+00:00"}
+{"source": "data.ca.gov", "query": "data entry errors", "read": 50, "with_hit": 20, "time": "2026-12-02T23:15:29+00:00"}
+{"source": "data.ca.gov", "query": "missing values", "read": 18, "with_hit": 0, "time": "2026-12-02T23:15:31+00:00"}
+{"source": "data.ca.gov", "query": "suppressed", "read": 27, "with_hit": 0, "time": "2026-12-02T23:15:33+00:00"}
+{"source": "data.ca.gov", "query": "redacted", "read": 2, "with_hit": 0, "time": "2026-12-02T23:15:34+00:00"}
+{"source": "data.ca.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:35+00:00"}
+{"source": "data.ca.gov", "query": "sentinel", "read": 8, "with_hit": 4, "time": "2026-12-02T23:15:37+00:00"}
+{"source": "data.ca.gov", "query": "\"suppressed\"", "read": 27, "with_hit": 0, "time": "2026-12-02T23:15:39+00:00"}
+{"source": "data.ca.gov", "query": "\"redacted\"", "read": 2, "with_hit": 0, "time": "2026-12-02T23:15:40+00:00"}
+{"source": "data.ca.gov", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:42+00:00"}
+{"source": "data.ca.gov", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:43+00:00"}
+{"source": "data.ca.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:44+00:00"}
+{"source": "data.ca.gov", "query": "\"errata\"", "read": 2, "with_hit": 0, "time": "2026-12-02T23:15:46+00:00"}
+{"source": "data.ca.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:47+00:00"}
+{"source": "data.ca.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:49+00:00"}
+{"source": "data.ca.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:15:50+00:00"}
+{"source": "data.ca.gov", "query": "Centers for Medicare", "read": 50, "with_hit": 2, "time": "2026-12-02T23:15:52+00:00"}
+{"source": "data.ca.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 5, "time": "2026-12-02T23:15:54+00:00"}
+{"source": "data.ca.gov", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 4, "time": "2026-12-02T23:15:56+00:00"}
+{"source": "data.ca.gov", "query": "Census Bureau", "read": 49, "with_hit": 8, "time": "2026-12-02T23:15:57+00:00"}
+{"source": "data.ca.gov", "query": "National Center for Education Statistics", "read": 24, "with_hit": 7, "time": "2026-12-02T23:15:59+00:00"}
+{"source": "data.ca.gov", "query": "Health and Human Services", "read": 50, "with_hit": 2, "time": "2026-12-02T23:16:01+00:00"}
+{"source": "data.ca.gov", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T23:16:03+00:00"}
+{"source": "data.ca.gov", "query": "Office for National Statistics", "read": 50, "with_hit": 9, "time": "2026-12-02T23:16:04+00:00"}
+{"source": "data.ca.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T23:16:06+00:00"}
+{"source": "data.ca.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T23:16:07+00:00"}
+{"source": "data.wa.gov", "query": "validated", "read": 35, "with_hit": 8, "time": "2026-12-02T23:16:09+00:00"}
+{"source": "data.wa.gov", "query": "verified", "read": 21, "with_hit": 2, "time": "2026-12-02T23:16:11+00:00"}
+{"source": "data.wa.gov", "query": "quality assured", "read": 2, "with_hit": 1, "time": "2026-12-02T23:16:12+00:00"}
+{"source": "data.wa.gov", "query": "audited", "read": 3, "with_hit": 0, "time": "2026-12-02T23:16:14+00:00"}
+{"source": "data.wa.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T23:16:16+00:00"}
+{"source": "data.wa.gov", "query": "reviewed", "read": 50, "with_hit": 7, "time": "2026-12-02T23:16:21+00:00"}
+{"source": "data.wa.gov", "query": "known errors", "read": 8, "with_hit": 0, "time": "2026-12-02T23:16:25+00:00"}
+{"source": "data.wa.gov", "query": "duplicate records", "read": 7, "with_hit": 0, "time": "2026-12-02T23:16:27+00:00"}
+{"source": "data.wa.gov", "query": "data entry errors", "read": 1, "with_hit": 0, "time": "2026-12-02T23:16:28+00:00"}
+{"source": "data.wa.gov", "query": "missing values", "read": 9, "with_hit": 0, "time": "2026-12-02T23:16:32+00:00"}
+{"source": "data.wa.gov", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-02T23:16:36+00:00"}
+{"source": "data.wa.gov", "query": "redacted", "read": 34, "with_hit": 0, "time": "2026-12-02T23:16:38+00:00"}
+{"source": "data.wa.gov", "query": "placeholder", "read": 1, "with_hit": 0, "time": "2026-12-02T23:16:41+00:00"}
+{"source": "data.wa.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T23:16:42+00:00"}
+{"source": "data.wa.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:16:44+00:00"}
+{"source": "data.wa.gov", "query": "\"redacted\"", "read": 34, "with_hit": 0, "time": "2026-12-02T23:16:46+00:00"}
+{"source": "data.wa.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:16:48+00:00"}
+{"source": "data.wa.gov", "query": "\"data quality issues\"", "read": 5, "with_hit": 3, "time": "2026-12-02T23:16:49+00:00"}
+{"source": "data.wa.gov", "query": "\"known errors\"", "read": 8, "with_hit": 0, "time": "2026-12-02T23:16:51+00:00"}
+{"source": "data.wa.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:16:53+00:00"}
+{"source": "data.wa.gov", "query": "\"duplicate records\"", "read": 7, "with_hit": 0, "time": "2026-12-02T23:16:54+00:00"}
+{"source": "data.wa.gov", "query": "\"missing values\"", "read": 9, "with_hit": 0, "time": "2026-12-02T23:16:56+00:00"}
+{"source": "data.wa.gov", "query": "\"incomplete records\"", "read": 33, "with_hit": 21, "time": "2026-12-02T23:16:58+00:00"}
+{"source": "data.wa.gov", "query": "Centers for Medicare", "read": 3, "with_hit": 0, "time": "2026-12-02T23:17:00+00:00"}
+{"source": "data.wa.gov", "query": "Centers for Disease Control", "read": 2, "with_hit": 0, "time": "2026-12-02T23:17:01+00:00"}
+{"source": "data.wa.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:03+00:00"}
+{"source": "data.wa.gov", "query": "Census Bureau", "read": 7, "with_hit": 0, "time": "2026-12-02T23:17:05+00:00"}
+{"source": "data.wa.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 3, "time": "2026-12-02T23:17:07+00:00"}
+{"source": "data.wa.gov", "query": "Health and Human Services", "read": 6, "with_hit": 0, "time": "2026-12-02T23:17:09+00:00"}
+{"source": "data.wa.gov", "query": "Department of Health", "read": 47, "with_hit": 1, "time": "2026-12-02T23:17:11+00:00"}
+{"source": "data.wa.gov", "query": "Office for National Statistics", "read": 2, "with_hit": 0, "time": "2026-12-02T23:17:12+00:00"}
+{"source": "data.wa.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:14+00:00"}
+{"source": "data.wa.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:16+00:00"}
+{"source": "data.texas.gov", "query": "validated", "read": 18, "with_hit": 7, "time": "2026-12-02T23:17:17+00:00"}
+{"source": "data.texas.gov", "query": "verified", "read": 15, "with_hit": 14, "time": "2026-12-02T23:17:19+00:00"}
+{"source": "data.texas.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:21+00:00"}
+{"source": "data.texas.gov", "query": "audited", "read": 15, "with_hit": 8, "time": "2026-12-02T23:17:22+00:00"}
+{"source": "data.texas.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:24+00:00"}
+{"source": "data.texas.gov", "query": "reviewed", "read": 47, "with_hit": 1, "time": "2026-12-02T23:17:26+00:00"}
+{"source": "data.texas.gov", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:27+00:00"}
+{"source": "data.texas.gov", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:29+00:00"}
+{"source": "data.texas.gov", "query": "data entry errors", "read": 1, "with_hit": 1, "time": "2026-12-02T23:17:30+00:00"}
+{"source": "data.texas.gov", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:32+00:00"}
+{"source": "data.texas.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:34+00:00"}
+{"source": "data.texas.gov", "query": "redacted", "read": 6, "with_hit": 0, "time": "2026-12-02T23:17:35+00:00"}
+{"source": "data.texas.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:37+00:00"}
+{"source": "data.texas.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:38+00:00"}
+{"source": "data.texas.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:40+00:00"}
+{"source": "data.texas.gov", "query": "\"redacted\"", "read": 6, "with_hit": 0, "time": "2026-12-02T23:17:42+00:00"}
+{"source": "data.texas.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T23:17:43+00:00"}
+{"source": "data.texas.gov", "query": "\"data quality issues\"", "read": 8, "with_hit": 0, "time": "2026-12-02T23:17:45+00:00"}
+{"source": "data.texas.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:47+00:00"}
+{"source": "data.texas.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:49+00:00"}
+{"source": "data.texas.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:50+00:00"}
+{"source": "data.texas.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:52+00:00"}
+{"source": "data.texas.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:53+00:00"}
+{"source": "data.texas.gov", "query": "Centers for Medicare", "read": 4, "with_hit": 0, "time": "2026-12-02T23:17:55+00:00"}
+{"source": "data.texas.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T23:17:57+00:00"}
+{"source": "data.texas.gov", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-02T23:17:58+00:00"}
+{"source": "data.texas.gov", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T23:18:00+00:00"}
+{"source": "data.texas.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T23:18:02+00:00"}
+{"source": "data.texas.gov", "query": "Health and Human Services", "read": 13, "with_hit": 2, "time": "2026-12-02T23:18:04+00:00"}
+{"source": "data.texas.gov", "query": "Department of Health", "read": 36, "with_hit": 4, "time": "2026-12-02T23:18:06+00:00"}
+{"source": "data.texas.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T23:18:07+00:00"}
+{"source": "data.texas.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T23:18:09+00:00"}
+{"source": "data.texas.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T23:18:10+00:00"}
