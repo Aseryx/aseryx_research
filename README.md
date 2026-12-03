@@ -10,6 +10,9 @@ The quality score rates one dataset from 0 to 100 on how clean and well-formed i
 
 | Folder | What it holds |
 |---|---|
+| [heldout12/](heldout12/results.md) | Held-out set 12: registered and stamped before download, scored once by 0.13.1, 0.12 and 0.13.0, with the results beside the registration. |
+| [v13-1/](v13-1/README.md) | Version 0.13.1, the version live in the product: the test plans it was chosen under, registered before their runs, and the release. |
+| [heldout11/](heldout11/README.md) | Held-out set 11: registered and stamped before download, scored once by 0.13 and 0.12, with the results beside the registration. |
 | [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download, scored once by v11 and v12. v12 matches v11. |
 | [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download, scored once by every version of the score from v6 to v11. No version passed. |
 | [METHODS.md](METHODS.md) | A short methods note: how set 9 was designed and run, what it found, and what it cannot show |
@@ -22,13 +25,13 @@ How a held-out set is registered, and from set 10 on published here before any d
 
 ## What is published and what is not
 
-Published: the test design, the labels and the evidence for them, the pass marks, every exclusion and deviation, per-file scores, intervals, the SHA-256 of every file we scored, and a proof of every v11 score.
+Published: the test design, the labels and the evidence for them, the pass marks, every exclusion and deviation, per-file scores, intervals, the SHA-256 of every file we scored, and a proof of every v11 score in sets 9 and 10.
 
 Not published: the scoring rules and the engines that run them, the cases written to break the score, and the cases that test its automatic checks. Where a registration contains any of these, the passage is withheld and marked.
 
 So this record can be checked, but the score cannot be run from it. You can read each label against the publisher's own documentation, recompute the marks from the per-file scores, and confirm a file against its SHA-256.
 
-For v11, the version live in the product, every published score also comes with a zero-knowledge proof. Anyone can verify the proofs, offline or against a public contract, without seeing the rules. Each test folder says what its proofs show and what they do not.
+For v11, every score published in sets 9 and 10 also comes with a zero-knowledge proof. Anyone can verify the proofs, offline or against a public contract, without seeing the rules. Each test folder says what its proofs show and what they do not.
 
 ## How the files are made
 
