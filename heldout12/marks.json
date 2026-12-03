@@ -1,0 +1,5117 @@
+{
+ "set": 12,
+ "part_A": {
+  "readings": {
+   "all": {
+    "all": {
+     "units": 74,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.5562888198757764,
+        "low": 0.42672858617131065,
+        "high": 0.6844050258684405,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.7391304347826086,
+        "low": 0.6086956521739131,
+        "high": 0.8604651162790697,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.25,
+        "low": 0.0967741935483871,
+        "high": 0.4166666666666667,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.6785714285714286,
+        "low": 0.5,
+        "high": 0.8461538461538461,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9548
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.5912267080745341,
+        "low": 0.45962732919254656,
+        "high": 0.7182821118991332,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.43478260869565216,
+        "low": 0.28888888888888886,
+        "high": 0.5813953488372093,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9548
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.5912267080745341,
+        "low": 0.45962732919254656,
+        "high": 0.7182821118991332,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.43478260869565216,
+        "low": 0.28888888888888886,
+        "high": 0.5813953488372093,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9548
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.03493788819875776,
+        "low": -0.023754789272030563,
+        "high": 0.09569028487947406,
+        "resamples": 10000,
+        "laterAhead": 0.8819,
+        "level": 0.0032,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.3043478260869565,
+        "low": -0.43999999999999995,
+        "high": -0.17499999999999993,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       },
+       "good90": {
+        "point": 0.14285714285714285,
+        "low": 0.032258064516129004,
+        "high": 0.2857142857142857,
+        "resamples": 10000,
+        "laterAhead": 0.9808,
+        "level": 0.0192,
+        "includesZero": false
+       },
+       "good50": {
+        "point": -0.4642857142857143,
+        "low": -0.6538461538461539,
+        "high": -0.27272727272727276,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       },
+       "twins": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9548,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "twins": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9548,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "databaseStyle": {
+     "units": 50,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.4780952380952381,
+        "low": 0.3201754385964912,
+        "high": 0.643640350877193,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.7142857142857143,
+        "low": 0.5588235294117647,
+        "high": 0.8571428571428571,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.13333333333333333,
+        "low": 0,
+        "high": 0.3333333333333333,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.7333333333333333,
+        "low": 0.5,
+        "high": 0.9375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9554
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.5285714285714286,
+        "low": 0.36607142857142855,
+        "high": 0.6901041666666666,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.4857142857142857,
+        "low": 0.3225806451612903,
+        "high": 0.65625,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.1,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9554
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.5285714285714286,
+        "low": 0.36607142857142855,
+        "high": 0.6901041666666666,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.4857142857142857,
+        "low": 0.3225806451612903,
+        "high": 0.65625,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.1,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9554
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.05047619047619051,
+        "low": -0.03809523809523807,
+        "high": 0.14583333333333337,
+        "resamples": 10000,
+        "laterAhead": 0.859,
+        "level": 0.0061,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.2285714285714286,
+        "low": -0.375,
+        "high": -0.09677419354838712,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0003,
+        "includesZero": false
+       },
+       "good90": {
+        "point": 0.06666666666666668,
+        "low": 0,
+        "high": 0.23076923076923078,
+        "resamples": 10000,
+        "laterAhead": 0.6441,
+        "level": 0.3559,
+        "includesZero": true
+       },
+       "good50": {
+        "point": -0.39999999999999997,
+        "low": -0.6666666666666666,
+        "high": -0.15384615384615385,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0012,
+        "includesZero": false
+       },
+       "twins": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9554,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "twins": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9554,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "by": {
+     "defectType": {
+      "figures subject to audit and revision": {
+       "files": 6,
+       "v12.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       }
+      },
+      "data not validated or reviewed by OSPI before reporting": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "preliminary data subject to adjustment": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "2 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "2 of 3",
+        "goodAt90": null
+       }
+      },
+      "provisional case counts subject to change": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "self-reported by submitting entities, not independently verified": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "missing demographic information in rare cases": {
+       "files": 2,
+       "v12.0": {
+        "read": 2,
+        "dirtyBelow70": "2 of 2",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       }
+      },
+      "provisional counts": {
+       "files": 2,
+       "v12.0": {
+        "read": 2,
+        "dirtyBelow70": "2 of 2",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       }
+      },
+      "a reporting period with incomplete or missing hospital data": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "a small number of duplicate records and errors": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "columns added later, earlier records have missing values": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "data entry errors (potential error flag)": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "duplicate records not removed from the legacy feed": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "duplicate records possible (overlapping reviewer subsets)": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "enrollment not audited for charter schools and Pre-K centers": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "features with an unverified status": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "known errors, use not recommended": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "not fully validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "part of the data flagged not validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "provenance of individual values could not be verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "provisional estimates": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw data as received from fishers, unprocessed": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw data without any quality control": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw unprocessed data as received from fishers": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "reported values not externally validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "room categories self-reported by principals": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported by submitting municipalities, not independently verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported compliance data": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported NAICS codes not verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "sensors 67, 68 and 69 showing duplicate records": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "spikes, negative numbers and other data anomalies": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "students missing demographics data in ATS": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "portal": {
+      "data.sfgov.org": {
+       "files": 18,
+       "v12.0": {
+        "read": 18,
+        "dirtyBelow70": "9 of 9",
+        "goodAt90": "5 of 9"
+       },
+       "v13.1": {
+        "read": 18,
+        "dirtyBelow70": "5 of 9",
+        "goodAt90": "5 of 9"
+       },
+       "v13.0": {
+        "read": 18,
+        "dirtyBelow70": "5 of 9",
+        "goodAt90": "5 of 9"
+       }
+      },
+      "data.cdc.gov": {
+       "files": 12,
+       "v12.0": {
+        "read": 12,
+        "dirtyBelow70": "6 of 8",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 12,
+        "dirtyBelow70": "4 of 8",
+        "goodAt90": "1 of 4"
+       },
+       "v13.0": {
+        "read": 12,
+        "dirtyBelow70": "4 of 8",
+        "goodAt90": "1 of 4"
+       }
+      },
+      "data.cityofnewyork.us": {
+       "files": 10,
+       "v12.0": {
+        "read": 10,
+        "dirtyBelow70": "5 of 6",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 10,
+        "dirtyBelow70": "2 of 6",
+        "goodAt90": "0 of 4"
+       },
+       "v13.0": {
+        "read": 10,
+        "dirtyBelow70": "2 of 6",
+        "goodAt90": "0 of 4"
+       }
+      },
+      "data.texas.gov": {
+       "files": 10,
+       "v12.0": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       }
+      },
+      "zenodo.org": {
+       "files": 8,
+       "v12.0": {
+        "read": 8,
+        "dirtyBelow70": "4 of 4",
+        "goodAt90": "1 of 4"
+       },
+       "v13.1": {
+        "read": 8,
+        "dirtyBelow70": "1 of 4",
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 8,
+        "dirtyBelow70": "1 of 4",
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.gov.au": {
+       "files": 5,
+       "v12.0": {
+        "read": 5,
+        "dirtyBelow70": "2 of 4",
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 5,
+        "dirtyBelow70": "1 of 4",
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 5,
+        "dirtyBelow70": "1 of 4",
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.gov.ie": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.wa.gov": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       }
+      },
+      "open.canada.ca": {
+       "files": 2,
+       "v12.0": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 2,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 2,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": null
+       }
+      },
+      "data.ca.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      }
+     },
+     "format": {
+      "csv": {
+       "files": 74,
+       "v12.0": {
+        "read": 74,
+        "dirtyBelow70": "34 of 46",
+        "goodAt90": "7 of 28"
+       },
+       "v13.1": {
+        "read": 74,
+        "dirtyBelow70": "20 of 46",
+        "goodAt90": "11 of 28"
+       },
+       "v13.0": {
+        "read": 74,
+        "dirtyBelow70": "20 of 46",
+        "goodAt90": "11 of 28"
+       }
+      }
+     }
+    }
+   },
+   "E": {
+    "all": {
+     "units": 35,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.548469387755102,
+        "low": 0.2862903225806452,
+        "high": 0.8,
+        "resamples": 9992
+       },
+       "dirty70": {
+        "point": 0.7142857142857143,
+        "low": 0.3333333333333333,
+        "high": 1,
+        "resamples": 9992
+       },
+       "good90": {
+        "point": 0.25,
+        "low": 0.10344827586206896,
+        "high": 0.41935483870967744,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.6785714285714286,
+        "low": 0.5,
+        "high": 0.8461538461538461,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.5051020408163265,
+        "low": 0.22666666666666666,
+        "high": 0.7847222222222222,
+        "resamples": 9992
+       },
+       "dirty70": {
+        "point": 0.2857142857142857,
+        "low": 0,
+        "high": 0.6666666666666666,
+        "resamples": 9992
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07407407407407407,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.5051020408163265,
+        "low": 0.22666666666666666,
+        "high": 0.7847222222222222,
+        "resamples": 9992
+       },
+       "dirty70": {
+        "point": 0.2857142857142857,
+        "low": 0,
+        "high": 0.6666666666666666,
+        "resamples": 9992
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07407407407407407,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": -0.04336734693877553,
+        "low": -0.1713286713286713,
+        "high": 0.06887755102040816,
+        "resamples": 9992,
+        "laterAhead": 0.23298638911128902,
+        "level": 0.020316253002401922,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.4285714285714286,
+        "low": -0.8333333333333334,
+        "high": 0,
+        "resamples": 9992,
+        "laterAhead": 0,
+        "level": 0.04243394715772618,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0.14285714285714285,
+        "low": 0.033333333333333354,
+        "high": 0.2857142857142857,
+        "resamples": 10000,
+        "laterAhead": 0.9857,
+        "level": 0.0143,
+        "includesZero": false
+       },
+       "good50": {
+        "point": -0.4642857142857143,
+        "low": -0.6521739130434783,
+        "high": -0.28571428571428564,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9992,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9992,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "databaseStyle": {
+     "units": 20,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.49333333333333335,
+        "low": 0.17647058823529413,
+        "high": 0.7857142857142857,
+        "resamples": 9973
+       },
+       "dirty70": {
+        "point": 0.8,
+        "low": 0.3333333333333333,
+        "high": 1,
+        "resamples": 9973
+       },
+       "good90": {
+        "point": 0.13333333333333333,
+        "low": 0,
+        "high": 0.3333333333333333,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.7333333333333333,
+        "low": 0.5,
+        "high": 0.9375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.44,
+        "low": 0.08823529411764706,
+        "high": 0.8125,
+        "resamples": 9973
+       },
+       "dirty70": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.6666666666666666,
+        "resamples": 9973
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.1111111111111111,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.44,
+        "low": 0.08823529411764706,
+        "high": 0.8125,
+        "resamples": 9973
+       },
+       "dirty70": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.6666666666666666,
+        "resamples": 9973
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.1111111111111111,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": -0.053333333333333344,
+        "low": -0.28125,
+        "high": 0.1578947368421053,
+        "resamples": 9973,
+        "laterAhead": 0.29710217587486215,
+        "level": 0.03910558507971523,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.6000000000000001,
+        "low": -1,
+        "high": 0,
+        "resamples": 9973,
+        "laterAhead": 0,
+        "level": 0.035295297302717334,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0.06666666666666668,
+        "low": 0,
+        "high": 0.2142857142857143,
+        "resamples": 10000,
+        "laterAhead": 0.6359,
+        "level": 0.3641,
+        "includesZero": true
+       },
+       "good50": {
+        "point": -0.39999999999999997,
+        "low": -0.6666666666666666,
+        "high": -0.15384615384615385,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0014,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9973,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9973,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "by": {
+     "defectType": {
+      "a small number of duplicate records and errors": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "data entry errors (potential error flag)": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "duplicate records not removed from the legacy feed": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "duplicate records possible (overlapping reviewer subsets)": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "known errors, use not recommended": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "sensors 67, 68 and 69 showing duplicate records": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "spikes, negative numbers and other data anomalies": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "portal": {
+      "data.sfgov.org": {
+       "files": 12,
+       "v12.0": {
+        "read": 12,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "5 of 9"
+       },
+       "v13.1": {
+        "read": 12,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "5 of 9"
+       },
+       "v13.0": {
+        "read": 12,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "5 of 9"
+       }
+      },
+      "zenodo.org": {
+       "files": 5,
+       "v12.0": {
+        "read": 5,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": "1 of 4"
+       },
+       "v13.1": {
+        "read": 5,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 5,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.cdc.gov": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       }
+      },
+      "data.cityofnewyork.us": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       }
+      },
+      "data.gov.ie": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.gov.au": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.ca.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.wa.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       }
+      },
+      "open.canada.ca": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "format": {
+      "csv": {
+       "files": 35,
+       "v12.0": {
+        "read": 35,
+        "dirtyBelow70": "5 of 7",
+        "goodAt90": "7 of 28"
+       },
+       "v13.1": {
+        "read": 35,
+        "dirtyBelow70": "2 of 7",
+        "goodAt90": "11 of 28"
+       },
+       "v13.0": {
+        "read": 35,
+        "dirtyBelow70": "2 of 7",
+        "goodAt90": "11 of 28"
+       }
+      }
+     }
+    }
+   },
+   "M": {
+    "files": 0
+   },
+   "S": {
+    "all": {
+     "units": 62,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.5593487394957983,
+        "low": 0.41822916666666665,
+        "high": 0.6989583333333333,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.7647058823529411,
+        "low": 0.6129032258064516,
+        "high": 0.9,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.25,
+        "low": 0.1,
+        "high": 0.4230769230769231,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.6785714285714286,
+        "low": 0.5,
+        "high": 0.84375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.6165966386554622,
+        "low": 0.47135135135135137,
+        "high": 0.7554630593132154,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.5,
+        "low": 0.3333333333333333,
+        "high": 0.6666666666666666,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5806451612903226,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.6165966386554622,
+        "low": 0.47135135135135137,
+        "high": 0.7554630593132154,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.5,
+        "low": 0.3333333333333333,
+        "high": 0.6666666666666666,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5806451612903226,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.057247899159663884,
+        "low": -0.0036420395421435936,
+        "high": 0.12485481997677117,
+        "resamples": 10000,
+        "laterAhead": 0.9676,
+        "level": 0.0016,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.2647058823529411,
+        "low": -0.41935483870967744,
+        "high": -0.12121212121212122,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       },
+       "good90": {
+        "point": 0.14285714285714285,
+        "low": 0.03225806451612906,
+        "high": 0.28125,
+        "resamples": 10000,
+        "laterAhead": 0.983,
+        "level": 0.017,
+        "includesZero": false
+       },
+       "good50": {
+        "point": -0.4642857142857143,
+        "low": -0.6521739130434783,
+        "high": -0.27999999999999997,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "databaseStyle": {
+     "units": 43,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.5023809523809524,
+        "low": 0.33444444444444443,
+        "high": 0.6736111111111112,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.75,
+        "low": 0.5806451612903226,
+        "high": 0.9,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.13333333333333333,
+        "low": 0,
+        "high": 0.3333333333333333,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.7333333333333333,
+        "low": 0.5,
+        "high": 0.9375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.575,
+        "low": 0.39819004524886875,
+        "high": 0.7413793103448276,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.5714285714285714,
+        "low": 0.38461538461538464,
+        "high": 0.75,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.09090909090909091,
+        "high": 0.5882352941176471,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.575,
+        "low": 0.39819004524886875,
+        "high": 0.7413793103448276,
+        "resamples": 10000
+       },
+       "dirty70": {
+        "point": 0.5714285714285714,
+        "low": 0.38461538461538464,
+        "high": 0.75,
+        "resamples": 10000
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.09090909090909091,
+        "high": 0.5882352941176471,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.07261904761904758,
+        "low": -0.01754385964912286,
+        "high": 0.1742424242424242,
+        "resamples": 10000,
+        "laterAhead": 0.9394,
+        "level": 0.0038,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.1785714285714286,
+        "low": -0.33333333333333337,
+        "high": -0.040000000000000036,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0044,
+        "includesZero": false
+       },
+       "good90": {
+        "point": 0.06666666666666668,
+        "low": 0,
+        "high": 0.2222222222222222,
+        "resamples": 10000,
+        "laterAhead": 0.6374,
+        "level": 0.3626,
+        "includesZero": true
+       },
+       "good50": {
+        "point": -0.39999999999999997,
+        "low": -0.6666666666666666,
+        "high": -0.15384615384615385,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0019,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "by": {
+     "defectType": {
+      "figures subject to audit and revision": {
+       "files": 6,
+       "v12.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 6",
+        "goodAt90": null
+       }
+      },
+      "data not validated or reviewed by OSPI before reporting": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "preliminary data subject to adjustment": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "2 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "2 of 3",
+        "goodAt90": null
+       }
+      },
+      "provisional case counts subject to change": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "self-reported by submitting entities, not independently verified": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": null
+       }
+      },
+      "provisional counts": {
+       "files": 2,
+       "v12.0": {
+        "read": 2,
+        "dirtyBelow70": "2 of 2",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       }
+      },
+      "enrollment not audited for charter schools and Pre-K centers": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "features with an unverified status": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "not fully validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "part of the data flagged not validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "provenance of individual values could not be verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "provisional estimates": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw data as received from fishers, unprocessed": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw data without any quality control": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "raw unprocessed data as received from fishers": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "reported values not externally validated": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "room categories self-reported by principals": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported by submitting municipalities, not independently verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported compliance data": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "self-reported NAICS codes not verified": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "portal": {
+      "data.sfgov.org": {
+       "files": 15,
+       "v12.0": {
+        "read": 15,
+        "dirtyBelow70": "6 of 6",
+        "goodAt90": "5 of 9"
+       },
+       "v13.1": {
+        "read": 15,
+        "dirtyBelow70": "4 of 6",
+        "goodAt90": "5 of 9"
+       },
+       "v13.0": {
+        "read": 15,
+        "dirtyBelow70": "4 of 6",
+        "goodAt90": "5 of 9"
+       }
+      },
+      "data.cdc.gov": {
+       "files": 10,
+       "v12.0": {
+        "read": 10,
+        "dirtyBelow70": "6 of 6",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 10,
+        "dirtyBelow70": "4 of 6",
+        "goodAt90": "1 of 4"
+       },
+       "v13.0": {
+        "read": 10,
+        "dirtyBelow70": "4 of 6",
+        "goodAt90": "1 of 4"
+       }
+      },
+      "data.texas.gov": {
+       "files": 10,
+       "v12.0": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 10,
+        "dirtyBelow70": "4 of 10",
+        "goodAt90": null
+       }
+      },
+      "data.cityofnewyork.us": {
+       "files": 7,
+       "v12.0": {
+        "read": 7,
+        "dirtyBelow70": "2 of 3",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 7,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "0 of 4"
+       },
+       "v13.0": {
+        "read": 7,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "0 of 4"
+       }
+      },
+      "zenodo.org": {
+       "files": 7,
+       "v12.0": {
+        "read": 7,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 4"
+       },
+       "v13.1": {
+        "read": 7,
+        "dirtyBelow70": "0 of 3",
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 7,
+        "dirtyBelow70": "0 of 3",
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.gov.ie": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.wa.gov": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "1 of 1"
+       }
+      },
+      "data.gov.au": {
+       "files": 3,
+       "v12.0": {
+        "read": 3,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 3,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 3,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.ca.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "open.canada.ca": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "format": {
+      "csv": {
+       "files": 62,
+       "v12.0": {
+        "read": 62,
+        "dirtyBelow70": "26 of 34",
+        "goodAt90": "7 of 28"
+       },
+       "v13.1": {
+        "read": 62,
+        "dirtyBelow70": "17 of 34",
+        "goodAt90": "11 of 28"
+       },
+       "v13.0": {
+        "read": 62,
+        "dirtyBelow70": "17 of 34",
+        "goodAt90": "11 of 28"
+       }
+      }
+     }
+    }
+   },
+   "G": {
+    "all": {
+     "units": 30,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.23214285714285715,
+        "low": 0.08333333333333333,
+        "high": 0.3950617283950617,
+        "resamples": 8715
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715
+       },
+       "good90": {
+        "point": 0.25,
+        "low": 0.10344827586206896,
+        "high": 0.4230769230769231,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.6785714285714286,
+        "low": 0.5,
+        "high": 0.8461538461538461,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.23214285714285715,
+        "low": 0.08333333333333333,
+        "high": 0.3950617283950617,
+        "resamples": 8715
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5714285714285714,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.23214285714285715,
+        "low": 0.08333333333333333,
+        "high": 0.3950617283950617,
+        "resamples": 8715
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5714285714285714,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0.14285714285714285,
+        "low": 0.03448275862068967,
+        "high": 0.2857142857142857,
+        "resamples": 10000,
+        "laterAhead": 0.9873,
+        "level": 0.0127,
+        "includesZero": false
+       },
+       "good50": {
+        "point": -0.4642857142857143,
+        "low": -0.6538461538461539,
+        "high": -0.27586206896551724,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8715,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "databaseStyle": {
+     "units": 17,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.1,
+        "low": 0,
+        "high": 0.2857142857142857,
+        "resamples": 8803
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803
+       },
+       "good90": {
+        "point": 0.13333333333333333,
+        "low": 0,
+        "high": 0.3333333333333333,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.7333333333333333,
+        "low": 0.5,
+        "high": 0.9375,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.1,
+        "low": 0,
+        "high": 0.2857142857142857,
+        "resamples": 8803
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.11764705882352941,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.1,
+        "low": 0,
+        "high": 0.2857142857142857,
+        "resamples": 8803
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.42857142857142855,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.11764705882352941,
+        "high": 0.5833333333333334,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0.06666666666666668,
+        "low": 0,
+        "high": 0.21428571428571427,
+        "resamples": 10000,
+        "laterAhead": 0.6352,
+        "level": 0.3648,
+        "includesZero": true
+       },
+       "good50": {
+        "point": -0.39999999999999997,
+        "low": -0.6666666666666666,
+        "high": -0.1428571428571429,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0008,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 8803,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "by": {
+     "defectType": {
+      "a reporting period with incomplete or missing hospital data": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      },
+      "columns added later, earlier records have missing values": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "portal": {
+      "data.sfgov.org": {
+       "files": 9,
+       "v12.0": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       },
+       "v13.1": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       },
+       "v13.0": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       }
+      },
+      "data.cdc.gov": {
+       "files": 6,
+       "v12.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 6,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "1 of 4"
+       },
+       "v13.0": {
+        "read": 6,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "1 of 4"
+       }
+      },
+      "data.cityofnewyork.us": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       }
+      },
+      "data.gov.ie": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "zenodo.org": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.ca.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.gov.au": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.wa.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       }
+      }
+     },
+     "format": {
+      "csv": {
+       "files": 30,
+       "v12.0": {
+        "read": 30,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "7 of 28"
+       },
+       "v13.1": {
+        "read": 30,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "11 of 28"
+       },
+       "v13.0": {
+        "read": 30,
+        "dirtyBelow70": "0 of 2",
+        "goodAt90": "11 of 28"
+       }
+      }
+     }
+    }
+   },
+   "B": {
+    "all": {
+     "units": 31,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": 0.7559523809523809,
+        "low": 0.5517241379310345,
+        "high": 0.8928571428571429,
+        "resamples": 9571
+       },
+       "dirty70": {
+        "point": 1,
+        "low": 1,
+        "high": 1,
+        "resamples": 9571
+       },
+       "good90": {
+        "point": 0.25,
+        "low": 0.10344827586206896,
+        "high": 0.41379310344827586,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.6785714285714286,
+        "low": 0.5,
+        "high": 0.8518518518518519,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": 0.7440476190476191,
+        "low": 0.5,
+        "high": 0.9827586206896551,
+        "resamples": 9571
+       },
+       "dirty70": {
+        "point": 0.3333333333333333,
+        "low": 0,
+        "high": 1,
+        "resamples": 9571
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0.7440476190476191,
+        "low": 0.5,
+        "high": 0.9827586206896551,
+        "resamples": 9571
+       },
+       "dirty70": {
+        "point": 0.3333333333333333,
+        "low": 0,
+        "high": 1,
+        "resamples": 9571
+       },
+       "good90": {
+        "point": 0.39285714285714285,
+        "low": 0.21428571428571427,
+        "high": 0.5769230769230769,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.21428571428571427,
+        "low": 0.07142857142857142,
+        "high": 0.3793103448275862,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": -0.011904761904761862,
+        "low": -0.18333333333333335,
+        "high": 0.16666666666666663,
+        "resamples": 9571,
+        "laterAhead": 0.4096750600773169,
+        "level": 0.05589802528471424,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": -0.6666666666666667,
+        "low": -1,
+        "high": 0,
+        "resamples": 9571,
+        "laterAhead": 0,
+        "level": 0.08828753526277296,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0.14285714285714285,
+        "low": 0.03448275862068967,
+        "high": 0.2857142857142857,
+        "resamples": 10000,
+        "laterAhead": 0.9881,
+        "level": 0.0119,
+        "includesZero": false
+       },
+       "good50": {
+        "point": -0.4642857142857143,
+        "low": -0.6538461538461539,
+        "high": -0.28,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9571,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "dirty70": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 9571,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "databaseStyle": {
+     "units": 15,
+     "resamples": 10000,
+     "seed": 12,
+     "base": "v12.0",
+     "later": "v13.1",
+     "perVersion": {
+      "v12.0": {
+       "goodAboveDirty": {
+        "point": null
+       },
+       "dirty70": {
+        "point": null
+       },
+       "good90": {
+        "point": 0.13333333333333333,
+        "low": 0,
+        "high": 0.3333333333333333,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.7333333333333333,
+        "low": 0.5333333333333333,
+        "high": 0.9333333333333333,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.1": {
+       "goodAboveDirty": {
+        "point": null
+       },
+       "dirty70": {
+        "point": null
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.4,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.13333333333333333,
+        "high": 0.6,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      },
+      "v13.0": {
+       "goodAboveDirty": {
+        "point": null
+       },
+       "dirty70": {
+        "point": null
+       },
+       "good90": {
+        "point": 0.2,
+        "low": 0,
+        "high": 0.4,
+        "resamples": 10000
+       },
+       "good50": {
+        "point": 0.3333333333333333,
+        "low": 0.13333333333333333,
+        "high": 0.6,
+        "resamples": 10000
+       },
+       "twins": {
+        "point": null
+       }
+      }
+     },
+     "differences": {
+      "v12.0": {
+       "good90": {
+        "point": 0.06666666666666668,
+        "low": 0,
+        "high": 0.2,
+        "resamples": 10000,
+        "laterAhead": 0.6505,
+        "level": 0.3495,
+        "includesZero": true
+       },
+       "good50": {
+        "point": -0.39999999999999997,
+        "low": -0.6666666666666667,
+        "high": -0.13333333333333336,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 0.0005,
+        "includesZero": false
+       }
+      },
+      "v13.0": {
+       "good90": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       },
+       "good50": {
+        "point": 0,
+        "low": 0,
+        "high": 0,
+        "resamples": 10000,
+        "laterAhead": 0,
+        "level": 1,
+        "includesZero": true
+       }
+      }
+     }
+    },
+    "by": {
+     "defectType": {
+      "missing demographic information in rare cases": {
+       "files": 2,
+       "v12.0": {
+        "read": 2,
+        "dirtyBelow70": "2 of 2",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 2,
+        "dirtyBelow70": "1 of 2",
+        "goodAt90": null
+       }
+      },
+      "students missing demographics data in ATS": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": "1 of 1",
+        "goodAt90": null
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": "0 of 1",
+        "goodAt90": null
+       }
+      }
+     },
+     "portal": {
+      "data.sfgov.org": {
+       "files": 9,
+       "v12.0": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       },
+       "v13.1": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       },
+       "v13.0": {
+        "read": 9,
+        "dirtyBelow70": null,
+        "goodAt90": "5 of 9"
+       }
+      },
+      "data.cityofnewyork.us": {
+       "files": 7,
+       "v12.0": {
+        "read": 7,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 7,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "0 of 4"
+       },
+       "v13.0": {
+        "read": 7,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "0 of 4"
+       }
+      },
+      "data.cdc.gov": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       }
+      },
+      "data.gov.ie": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "zenodo.org": {
+       "files": 4,
+       "v12.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 4"
+       },
+       "v13.1": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       },
+       "v13.0": {
+        "read": 4,
+        "dirtyBelow70": null,
+        "goodAt90": "2 of 4"
+       }
+      },
+      "data.ca.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.gov.au": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "0 of 1"
+       }
+      },
+      "data.wa.gov": {
+       "files": 1,
+       "v12.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.1": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       },
+       "v13.0": {
+        "read": 1,
+        "dirtyBelow70": null,
+        "goodAt90": "1 of 1"
+       }
+      }
+     },
+     "format": {
+      "csv": {
+       "files": 31,
+       "v12.0": {
+        "read": 31,
+        "dirtyBelow70": "3 of 3",
+        "goodAt90": "7 of 28"
+       },
+       "v13.1": {
+        "read": 31,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "11 of 28"
+       },
+       "v13.0": {
+        "read": 31,
+        "dirtyBelow70": "1 of 3",
+        "goodAt90": "11 of 28"
+       }
+      }
+     }
+    }
+   }
+  },
+  "decision": {
+   "decided": false,
+   "counts": {
+    "v12.0": {
+     "good": 28,
+     "dirty": 46
+    },
+    "v13.1": {
+     "good": 28,
+     "dirty": 46
+    },
+    "v13.0": {
+     "good": 28,
+     "dirty": 46
+    }
+   },
+   "min_files_each": 50,
+   "all": {
+    "A1": {
+     "holds": true,
+     "mark_4_difference": {
+      "point": -0.4642857142857143,
+      "low": -0.6538461538461539,
+      "high": -0.27272727272727276,
+      "resamples": 10000,
+      "laterAhead": 0,
+      "level": 0,
+      "includesZero": false
+     }
+    },
+    "A2": {
+     "holds": true,
+     "A2_plus": false,
+     "mark_1_difference": {
+      "point": 0.03493788819875776,
+      "low": -0.023754789272030563,
+      "high": 0.09569028487947406,
+      "resamples": 10000,
+      "laterAhead": 0.8819,
+      "level": 0.0032,
+      "includesZero": true
+     },
+     "bound": -0.05
+    },
+    "A3": {
+     "holds": true,
+     "worse": []
+    },
+    "claim_rule": "not decided"
+   },
+   "databaseStyle": {
+    "A1": {
+     "holds": true,
+     "mark_4_difference": {
+      "point": -0.39999999999999997,
+      "low": -0.6666666666666666,
+      "high": -0.15384615384615385,
+      "resamples": 10000,
+      "laterAhead": 0,
+      "level": 0.0012,
+      "includesZero": false
+     }
+    },
+    "A2": {
+     "holds": true,
+     "A2_plus": false,
+     "mark_1_difference": {
+      "point": 0.05047619047619051,
+      "low": -0.03809523809523807,
+      "high": 0.14583333333333337,
+      "resamples": 10000,
+      "laterAhead": 0.859,
+      "level": 0.0061,
+      "includesZero": true
+     },
+     "bound": -0.05
+    },
+    "A3": {
+     "holds": true,
+     "worse": []
+    },
+    "claim_rule": "not decided"
+   },
+   "A4": {
+    "share": 0.39285714285714285,
+    "interval": [
+     0.21428571428571427,
+     0.5769230769230769
+    ],
+    "good_scored": 28,
+    "good_at_90_or_more": 11,
+    "met": false
+   }
+  },
+  "balanced_mark_1": {
+   "good_scored": 28,
+   "dirty_scored": 46,
+   "set_size": 28,
+   "draws": 1000,
+   "registered_mark_on_all_files": {
+    "v12.0": 0.5562888198757764,
+    "v13.1": 0.5912267080745341,
+    "v13.0": 0.5912267080745341
+   },
+   "versions": {
+    "v12.0": {
+     "median": 0.5554846938775511,
+     "middle_95": [
+      0.49043367346938777,
+      0.6237244897959183
+     ]
+    },
+    "v13.1": {
+     "median": 0.5886479591836735,
+     "middle_95": [
+      0.517219387755102,
+      0.6696428571428571
+     ]
+    },
+    "v13.0": {
+     "median": 0.5886479591836735,
+     "middle_95": [
+      0.517219387755102,
+      0.6696428571428571
+     ]
+    }
+   },
+   "differences": {
+    "v13.1 minus v12.0": {
+     "median": 0.03443877551020402,
+     "middle_95": [
+      0.0063775510204081565,
+      0.06186224489795922
+     ],
+     "registered_difference_on_all_files": 0.03493788819875776
+    },
+    "v13.1 minus v13.0": {
+     "median": 0,
+     "middle_95": [
+      0,
+      0
+     ],
+     "registered_difference_on_all_files": 0
+    }
+   }
+  },
+  "resamples": 10000,
+  "seed": 12,
+  "versions": [
+   "v12.0",
+   "v13.0",
+   "v13.1"
+  ]
+ },
+ "part_T": {
+  "originals": 18,
+  "chains": 196,
+  "skipped_chains": [],
+  "resamples": 10000,
+  "seed": 12,
+  "marked": [
+   "v12.0",
+   "v13.1"
+  ],
+  "reported": "v13.0",
+  "readings": {
+   "all chains": {
+    "point": {
+     "v12.0": {
+      "T1": 0.9387755102040817,
+      "T1_tolerance_1": 0.9642857142857143,
+      "T2": 0.1711477693044524,
+      "chains": 196,
+      "variants": 588
+     },
+     "v13.1": {
+      "T1": 0.9030612244897959,
+      "T1_tolerance_1": 0.9489795918367347,
+      "T2": 0.2551709648165176,
+      "chains": 196,
+      "variants": 588
+     },
+     "v13.0": {
+      "T1": 0.9030612244897959,
+      "T1_tolerance_1": 0.9489795918367347,
+      "T2": 0.2551709648165176,
+      "chains": 196,
+      "variants": 588
+     }
+    },
+    "intervals": {
+     "v12.0": {
+      "T1": [
+       0.9120370370370371,
+       0.965
+      ],
+      "T1_tolerance_1": [
+       0.9458128078817734,
+       0.9837837837837838
+      ],
+      "T2": [
+       0.08580312817507323,
+       0.2469767594686836
+      ]
+     },
+     "v13.1": {
+      "T1": [
+       0.8808290155440415,
+       0.9262672811059908
+      ],
+      "T1_tolerance_1": [
+       0.9313725490196079,
+       0.968421052631579
+      ],
+      "T2": [
+       0.14825503425196598,
+       0.3485375040486565
+      ]
+     },
+     "v13.0": {
+      "T1": [
+       0.8808290155440415,
+       0.9262672811059908
+      ],
+      "T1_tolerance_1": [
+       0.9313725490196079,
+       0.968421052631579
+      ],
+      "T2": [
+       0.14825503425196598,
+       0.3485375040486565
+      ]
+     }
+    },
+    "differences": {
+     "v13.1 minus v12.0": {
+      "point": {
+       "T1": -0.03571428571428581,
+       "T1_tolerance_1": -0.015306122448979553,
+       "T2": 0.08402319551206516
+      },
+      "interval": {
+       "T1": [
+        -0.07179487179487176,
+        0
+       ],
+       "T1_tolerance_1": [
+        -0.03296703296703296,
+        0
+       ],
+       "T2": [
+        -0.008630929957972905,
+        0.1873579475616737
+       ]
+      }
+     },
+     "v13.1 minus v13.0": {
+      "point": {
+       "T1": 0,
+       "T1_tolerance_1": 0,
+       "T2": 0
+      },
+      "interval": {
+       "T1": [
+        0,
+        0
+       ],
+       "T1_tolerance_1": [
+        0,
+        0
+       ],
+       "T2": [
+        0,
+        0
+       ]
+      }
+     }
+    },
+    "claim_holds": false
+   },
+   "without D11 to D13": {
+    "point": {
+     "v12.0": {
+      "T1": 0.9426751592356688,
+      "T1_tolerance_1": 0.9554140127388535,
+      "T2": 0.2907663195764437,
+      "chains": 157,
+      "variants": 471
+     },
+     "v13.1": {
+      "T1": 0.9235668789808917,
+      "T1_tolerance_1": 0.9426751592356688,
+      "T2": 0.42192123351997013,
+      "chains": 157,
+      "variants": 471
+     },
+     "v13.0": {
+      "T1": 0.9235668789808917,
+      "T1_tolerance_1": 0.9426751592356688,
+      "T2": 0.42192123351997013,
+      "chains": 157,
+      "variants": 471
+     }
+    },
+    "intervals": {
+     "v12.0": {
+      "T1": [
+       0.9113924050632911,
+       0.9735099337748344
+      ],
+      "T1_tolerance_1": [
+       0.9316770186335404,
+       0.98
+      ],
+      "T2": [
+       0.1736225032283919,
+       0.401159538450463
+      ]
+     },
+     "v13.1": {
+      "T1": [
+       0.8910256410256411,
+       0.9556962025316456
+      ],
+      "T1_tolerance_1": [
+       0.9182389937106918,
+       0.967948717948718
+      ],
+      "T2": [
+       0.28001675219752276,
+       0.5296205322093414
+      ]
+     },
+     "v13.0": {
+      "T1": [
+       0.8910256410256411,
+       0.9556962025316456
+      ],
+      "T1_tolerance_1": [
+       0.9182389937106918,
+       0.967948717948718
+      ],
+      "T2": [
+       0.28001675219752276,
+       0.5296205322093414
+      ]
+     }
+    },
+    "differences": {
+     "v13.1 minus v12.0": {
+      "point": {
+       "T1": -0.019108280254777066,
+       "T1_tolerance_1": -0.01273885350318471,
+       "T2": 0.1311549139435264
+      },
+      "interval": {
+       "T1": [
+        -0.05660377358490565,
+        0.014388489208633115
+       ],
+       "T1_tolerance_1": [
+        -0.0328947368421052,
+        0
+       ],
+       "T2": [
+        0.03245232491587602,
+        0.24028641315473837
+       ]
+      }
+     },
+     "v13.1 minus v13.0": {
+      "point": {
+       "T1": 0,
+       "T1_tolerance_1": 0,
+       "T2": 0
+      },
+      "interval": {
+       "T1": [
+        0,
+        0
+       ],
+       "T1_tolerance_1": [
+        0,
+        0
+       ],
+       "T2": [
+        0,
+        0
+       ]
+      }
+     }
+    },
+    "claim_holds": true
+   }
+  },
+  "per_recipe": {
+   "D1": {
+    "v12.0": {
+     "chains": 18,
+     "T2": 0.4870616647721862,
+     "mean_drop_per_burden": 482.55145283861526
+    },
+    "v13.1": {
+     "chains": 18,
+     "T2": 0.5606725984600439,
+     "mean_drop_per_burden": 96.51029056772305
+    },
+    "v13.0": {
+     "chains": 18,
+     "T2": 0.5606725984600439,
+     "mean_drop_per_burden": 96.51029056772305
+    }
+   },
+   "D2": {
+    "v12.0": {
+     "chains": 11,
+     "T2": 0.5577021890151953,
+     "mean_drop_per_burden": 938.4947946539194
+    },
+    "v13.1": {
+     "chains": 11,
+     "T2": 0.7421163358715952,
+     "mean_drop_per_burden": 132.55576195676827
+    },
+    "v13.0": {
+     "chains": 11,
+     "T2": 0.7421163358715952,
+     "mean_drop_per_burden": 132.55576195676827
+    }
+   },
+   "D3": {
+    "v12.0": {
+     "chains": 13,
+     "T2": 0.6288777138578403,
+     "mean_drop_per_burden": 1072.437947884393
+    },
+    "v13.1": {
+     "chains": 13,
+     "T2": 0.765483914550655,
+     "mean_drop_per_burden": 124.65210616692345
+    },
+    "v13.0": {
+     "chains": 13,
+     "T2": 0.765483914550655,
+     "mean_drop_per_burden": 124.65210616692345
+    }
+   },
+   "D4": {
+    "v12.0": {
+     "chains": 18,
+     "T2": 0.30099926419149425,
+     "mean_drop_per_burden": 46.77971130017563
+    },
+    "v13.1": {
+     "chains": 18,
+     "T2": 0.7391109772228108,
+     "mean_drop_per_burden": 104.78210868424136
+    },
+    "v13.0": {
+     "chains": 18,
+     "T2": 0.7391109772228108,
+     "mean_drop_per_burden": 104.78210868424136
+    }
+   },
+   "D5": {
+    "v12.0": {
+     "chains": 18,
+     "T2": -0.1308902438897834,
+     "mean_drop_per_burden": 39.66830625691853
+    },
+    "v13.1": {
+     "chains": 18,
+     "T2": 0.09993331209473831,
+     "mean_drop_per_burden": 259.12182126368066
+    },
+    "v13.0": {
+     "chains": 18,
+     "T2": 0.09993331209473831,
+     "mean_drop_per_burden": 259.12182126368066
+    }
+   },
+   "D6": {
+    "v12.0": {
+     "chains": 17,
+     "T2": 0.13983526549514708,
+     "mean_drop_per_burden": 297.6832877514597
+    },
+    "v13.1": {
+     "chains": 17,
+     "T2": 0.216616577553884,
+     "mean_drop_per_burden": 430.5256669760525
+    },
+    "v13.0": {
+     "chains": 17,
+     "T2": 0.216616577553884,
+     "mean_drop_per_burden": 430.5256669760525
+    }
+   },
+   "D7": {
+    "v12.0": {
+     "chains": 18,
+     "T2": 0.344037090535244,
+     "mean_drop_per_burden": 1424.453127846669
+    },
+    "v13.1": {
+     "chains": 18,
+     "T2": 0.4202554027757599,
+     "mean_drop_per_burden": 3205.9666474474566
+    },
+    "v13.0": {
+     "chains": 18,
+     "T2": 0.4202554027757599,
+     "mean_drop_per_burden": 3205.9666474474566
+    }
+   },
+   "D8": {
+    "v12.0": {
+     "chains": 13,
+     "T2": null,
+     "mean_drop_per_burden": 0
+    },
+    "v13.1": {
+     "chains": 13,
+     "T2": null,
+     "mean_drop_per_burden": 0
+    },
+    "v13.0": {
+     "chains": 13,
+     "T2": null,
+     "mean_drop_per_burden": 0
+    }
+   },
+   "D9": {
+    "v12.0": {
+     "chains": 18,
+     "T2": 0.3805424826496685,
+     "mean_drop_per_burden": 140.66940923724084
+    },
+    "v13.1": {
+     "chains": 18,
+     "T2": 0.7517459469321705,
+     "mean_drop_per_burden": 80.77935269784685
+    },
+    "v13.0": {
+     "chains": 18,
+     "T2": 0.7517459469321705,
+     "mean_drop_per_burden": 80.77935269784685
+    }
+   },
+   "D10": {
+    "v12.0": {
+     "chains": 13,
+     "T2": 0.36787906098043227,
+     "mean_drop_per_burden": 349.02795289036555
+    },
+    "v13.1": {
+     "chains": 13,
+     "T2": 0.9738794471964304,
+     "mean_drop_per_burden": 95.92849015775576
+    },
+    "v13.0": {
+     "chains": 13,
+     "T2": 0.9738794471964304,
+     "mean_drop_per_burden": 95.92849015775576
+    }
+   },
+   "D11": {
+    "v12.0": {
+     "chains": 17,
+     "T2": 0.15380686896299536,
+     "mean_drop_per_burden": 31.53031620341587
+    },
+    "v13.1": {
+     "chains": 17,
+     "T2": 0.1872787281749105,
+     "mean_drop_per_burden": 47.06017343793414
+    },
+    "v13.0": {
+     "chains": 17,
+     "T2": 0.1872787281749105,
+     "mean_drop_per_burden": 47.06017343793414
+    }
+   },
+   "D12": {
+    "v12.0": {
+     "chains": 9,
+     "T2": -0.28372656442211863,
+     "mean_drop_per_burden": 0.2222078031645383
+    },
+    "v13.1": {
+     "chains": 9,
+     "T2": 0.010073132464690602,
+     "mean_drop_per_burden": 0.2222078031645383
+    },
+    "v13.0": {
+     "chains": 9,
+     "T2": 0.010073132464690602,
+     "mean_drop_per_burden": 0.2222078031645383
+    }
+   },
+   "D13": {
+    "v12.0": {
+     "chains": 13,
+     "T2": 0.6790060553396733,
+     "mean_drop_per_burden": 1162.7032661431997
+    },
+    "v13.1": {
+     "chains": 13,
+     "T2": 0.5454425594714915,
+     "mean_drop_per_burden": 431.9840230957175
+    },
+    "v13.0": {
+     "chains": 13,
+     "T2": 0.5454425594714915,
+     "mean_drop_per_burden": 431.9840230957175
+    }
+   }
+  },
+  "decided": false,
+  "claim": "not decided: fewer than 20 originals"
+ },
+ "part_B": {
+  "tables_listed": 19,
+  "tables_without_layer2": [
+   {
+    "id": "B-U270",
+    "time_ordered": true,
+    "why": "ValueError: the engine reads 130 columns and the header has 129"
+   }
+  ],
+  "tables": 18,
+  "time_ordered_tables": 1,
+  "resamples": 10000,
+  "seed": 12,
+  "all": {
+   "B1": {
+    "trees": {
+     "rho": 0.8245614035087719,
+     "low": 0.5283018867924528,
+     "high": 0.9331958960381921,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 18,
+     "files": 18,
+     "tables": 18,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": 0.5686274509803921,
+     "low": 0.07803588917356745,
+     "high": 0.8558061072969032,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 18,
+     "files": 18,
+     "tables": 18,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B2": {
+    "trees": {
+     "rho": 0.5906862745098039,
+     "low": 0.00126056409734243,
+     "high": 0.9230769230769231,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17,
+     "tables": 17,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": 0.47794117647058826,
+     "low": -0.1011580056179775,
+     "high": 0.8492462311557789,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17,
+     "tables": 17,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B3": {
+    "trees": {
+     "rho": 0.7667698658410733,
+     "low": 0.44547144884278517,
+     "high": 0.928577038145101,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 18,
+     "files": 18,
+     "tables": 18,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": 0.5170278637770898,
+     "low": 0.04592901878914405,
+     "high": 0.8534031413612565,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 18,
+     "files": 18,
+     "tables": 18,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B4": {
+    "trees": {
+     "bands": {
+      "tables": {
+       "strong": 7,
+       "moderate": 7,
+       "weak": 4
+      },
+      "median_A": {
+       "strong": 0.9982213032455746,
+       "moderate": 0.9572482327238979,
+       "weak": 0.656826487640656
+      },
+      "falls": true,
+      "each_band_has_3": true
+     },
+     "consistency": {
+      "readings": {
+       "steady": {
+        "tables": 9,
+        "share_d_at_least_0.01": 0
+       },
+       "shifts": {
+        "tables": 8,
+        "share_d_at_least_0.01": 0.75
+       }
+      },
+      "shifts_higher": true
+     },
+     "tables_A": 18,
+     "tables_D": 17,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "bands": {
+      "tables": {
+       "strong": 7,
+       "moderate": 7,
+       "weak": 4
+      },
+      "median_A": {
+       "strong": 0.9714802496496943,
+       "moderate": 0.8868499203481421,
+       "weak": 0.62858647203003
+      },
+      "falls": true,
+      "each_band_has_3": true
+     },
+     "consistency": {
+      "readings": {
+       "steady": {
+        "tables": 9,
+        "share_d_at_least_0.01": 0.1111111111111111
+       },
+       "shifts": {
+        "tables": 8,
+        "share_d_at_least_0.01": 0.625
+       }
+      },
+      "shifts_higher": true
+     },
+     "tables_A": 18,
+     "tables_D": 17,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   }
+  },
+  "by_kind": {
+   "4": {
+    "B1": {
+     "trees": {
+      "rho": 0.8245614035087719,
+      "low": 0.5283018867924528,
+      "high": 0.9331958960381921,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 18,
+      "files": 18,
+      "tables": 18,
+      "verdict": "not decidable"
+     },
+     "logreg": {
+      "rho": 0.5686274509803921,
+      "low": 0.07803588917356745,
+      "high": 0.8558061072969032,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 18,
+      "files": 18,
+      "tables": 18,
+      "verdict": "not decidable"
+     },
+     "overall": "not decidable"
+    },
+    "B2": {
+     "trees": {
+      "rho": 0.5906862745098039,
+      "low": 0.00126056409734243,
+      "high": 0.9230769230769231,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 17,
+      "files": 17,
+      "tables": 17,
+      "verdict": "not decidable"
+     },
+     "logreg": {
+      "rho": 0.47794117647058826,
+      "low": -0.1011580056179775,
+      "high": 0.8492462311557789,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 17,
+      "files": 17,
+      "tables": 17,
+      "verdict": "not decidable"
+     },
+     "overall": "not decidable"
+    },
+    "B3": {
+     "trees": {
+      "rho": 0.7667698658410733,
+      "low": 0.44547144884278517,
+      "high": 0.928577038145101,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 18,
+      "files": 18,
+      "tables": 18,
+      "verdict": "not decidable"
+     },
+     "logreg": {
+      "rho": 0.5170278637770898,
+      "low": 0.04592901878914405,
+      "high": 0.8534031413612565,
+      "resamples": 10000,
+      "skipped": 0,
+      "groups": 18,
+      "files": 18,
+      "tables": 18,
+      "verdict": "not decidable"
+     },
+     "overall": "not decidable"
+    },
+    "B4": {
+     "trees": {
+      "bands": {
+       "tables": {
+        "strong": 7,
+        "moderate": 7,
+        "weak": 4
+       },
+       "median_A": {
+        "strong": 0.9982213032455746,
+        "moderate": 0.9572482327238979,
+        "weak": 0.656826487640656
+       },
+       "falls": true,
+       "each_band_has_3": true
+      },
+      "consistency": {
+       "readings": {
+        "steady": {
+         "tables": 9,
+         "share_d_at_least_0.01": 0
+        },
+        "shifts": {
+         "tables": 8,
+         "share_d_at_least_0.01": 0.75
+        }
+       },
+       "shifts_higher": true
+      },
+      "tables_A": 18,
+      "tables_D": 17,
+      "verdict": "not decidable"
+     },
+     "logreg": {
+      "bands": {
+       "tables": {
+        "strong": 7,
+        "moderate": 7,
+        "weak": 4
+       },
+       "median_A": {
+        "strong": 0.9714802496496943,
+        "moderate": 0.8868499203481421,
+        "weak": 0.62858647203003
+       },
+       "falls": true,
+       "each_band_has_3": true
+      },
+      "consistency": {
+       "readings": {
+        "steady": {
+         "tables": 9,
+         "share_d_at_least_0.01": 0.1111111111111111
+        },
+        "shifts": {
+         "tables": 8,
+         "share_d_at_least_0.01": 0.625
+        }
+       },
+       "shifts_higher": true
+      },
+      "tables_A": 18,
+      "tables_D": 17,
+      "verdict": "not decidable"
+     },
+     "overall": "not decidable"
+    }
+   }
+  },
+  "time_ordered": {
+   "B1": {
+    "trees": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B2": {
+    "trees": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B3": {
+    "trees": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "rho": null,
+     "low": null,
+     "high": null,
+     "files": 1,
+     "tables": 1,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   },
+   "B4": {
+    "trees": {
+     "bands": {
+      "tables": {
+       "strong": 0,
+       "moderate": 1,
+       "weak": 0
+      },
+      "median_A": {
+       "strong": null,
+       "moderate": 0.9681779902344596,
+       "weak": null
+      },
+      "falls": false,
+      "each_band_has_3": false
+     },
+     "consistency": {
+      "readings": {
+       "steady": {
+        "tables": 0,
+        "share_d_at_least_0.01": null
+       },
+       "shifts": {
+        "tables": 1,
+        "share_d_at_least_0.01": 1
+       }
+      },
+      "shifts_higher": false
+     },
+     "tables_A": 1,
+     "tables_D": 1,
+     "verdict": "not decidable"
+    },
+    "logreg": {
+     "bands": {
+      "tables": {
+       "strong": 0,
+       "moderate": 1,
+       "weak": 0
+      },
+      "median_A": {
+       "strong": null,
+       "moderate": 0.6037671612835737,
+       "weak": null
+      },
+      "falls": false,
+      "each_band_has_3": false
+     },
+     "consistency": {
+      "readings": {
+       "steady": {
+        "tables": 0,
+        "share_d_at_least_0.01": null
+       },
+       "shifts": {
+        "tables": 1,
+        "share_d_at_least_0.01": 1
+       }
+      },
+      "shifts_higher": false
+     },
+     "tables_A": 1,
+     "tables_D": 1,
+     "verdict": "not decidable"
+    },
+    "overall": "not decidable"
+   }
+  },
+  "observations": {
+   "trees": {
+    "label_signal": {
+     "rho": 0.7941176470588235,
+     "low": 0.3606841422609873,
+     "high": 0.9650021820448877,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17
+    },
+    "consistency": {
+     "rho": 0.34068627450980393,
+     "low": -0.3943427685390739,
+     "high": 0.8433960476146487,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17
+    }
+   },
+   "logreg": {
+    "label_signal": {
+     "rho": 0.47794117647058826,
+     "low": -0.08096486874714867,
+     "high": 0.8701663444385291,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17
+    },
+    "consistency": {
+     "rho": -0.45588235294117646,
+     "low": -0.8567884893022448,
+     "high": 0.25095824152200735,
+     "resamples": 10000,
+     "skipped": 0,
+     "groups": 17,
+     "files": 17
+    }
+   }
+  },
+  "determinism": {
+   "processes": [
+    1,
+    4
+   ],
+   "tables": 19,
+   "equal": 19,
+   "differences": [],
+   "seconds": {
+    "one": 79.861,
+    "many": 23.72
+   }
+  },
+  "band_check": {
+   "mismatches": []
+  }
+ },
+ "symmetry": {
+  "files": 15,
+  "alike": 13,
+  "missing_form": [
+   "A-G003",
+   "A-G059"
+  ],
+  "differ": [],
+  "copies": [
+   {
+    "id": "A-G003",
+    "csv": 98,
+    "jsonl": 98,
+    "runtime": null
+   },
+   {
+    "id": "A-G006",
+    "csv": 0,
+    "jsonl": 0,
+    "runtime": 0
+   },
+   {
+    "id": "A-G012",
+    "csv": 20,
+    "jsonl": 20,
+    "runtime": 20
+   },
+   {
+    "id": "A-G015",
+    "csv": 43,
+    "jsonl": 43,
+    "runtime": 43
+   },
+   {
+    "id": "A-G020",
+    "csv": 62,
+    "jsonl": 62,
+    "runtime": 62
+   },
+   {
+    "id": "A-G023",
+    "csv": 85,
+    "jsonl": 85,
+    "runtime": 85
+   },
+   {
+    "id": "A-G025",
+    "csv": 81,
+    "jsonl": 81,
+    "runtime": 81
+   },
+   {
+    "id": "A-G026",
+    "csv": 33,
+    "jsonl": 33,
+    "runtime": 33
+   },
+   {
+    "id": "A-G027",
+    "csv": 84,
+    "jsonl": 84,
+    "runtime": 84
+   },
+   {
+    "id": "A-G030",
+    "csv": 70,
+    "jsonl": 70,
+    "runtime": 70
+   },
+   {
+    "id": "A-G056",
+    "csv": 89,
+    "jsonl": 89,
+    "runtime": 89
+   },
+   {
+    "id": "A-G059",
+    "csv": 80,
+    "jsonl": 80,
+    "runtime": null
+   },
+   {
+    "id": "A-G060",
+    "csv": 26,
+    "jsonl": 26,
+    "runtime": 26
+   },
+   {
+    "id": "A-G062",
+    "csv": 91,
+    "jsonl": 91,
+    "runtime": 91
+   },
+   {
+    "id": "A-G064",
+    "csv": 100,
+    "jsonl": 100,
+    "runtime": 100
+   }
+  ]
+ },
+ "timing": [
+  {
+   "file": "a-d028_traffic_crashes_resulting_in_injury_parti.csv",
+   "version": "v12.0",
+   "seconds": 10,
+   "max_rss_bytes": 24526848
+  },
+  {
+   "file": "a-d028_traffic_crashes_resulting_in_injury_parti.csv",
+   "version": "v13.1",
+   "seconds": 10,
+   "max_rss_bytes": 26591232
+  },
+  {
+   "file": "a-d028_traffic_crashes_resulting_in_injury_parti.csv",
+   "version": "v13.0",
+   "seconds": 9.94,
+   "max_rss_bytes": 26738688
+  },
+  {
+   "file": "a-g003_a_curated_geotechnical_database_from_over.csv",
+   "version": "v12.0",
+   "seconds": 9.86,
+   "max_rss_bytes": 42827776
+  },
+  {
+   "file": "a-g003_a_curated_geotechnical_database_from_over.csv",
+   "version": "v13.1",
+   "seconds": 9.84,
+   "max_rss_bytes": 42860544
+  },
+  {
+   "file": "a-g003_a_curated_geotechnical_database_from_over.csv",
+   "version": "v13.0",
+   "seconds": 9.82,
+   "max_rss_bytes": 42860544
+  },
+  {
+   "file": "a-d036_traffic_crashes_resulting_in_injury_victi.csv",
+   "version": "v12.0",
+   "seconds": 6.7,
+   "max_rss_bytes": 24444928
+  },
+  {
+   "file": "a-d036_traffic_crashes_resulting_in_injury_victi.csv",
+   "version": "v13.1",
+   "seconds": 6.73,
+   "max_rss_bytes": 24690688
+  },
+  {
+   "file": "a-d036_traffic_crashes_resulting_in_injury_victi.csv",
+   "version": "v13.0",
+   "seconds": 6.69,
+   "max_rss_bytes": 24985600
+  },
+  {
+   "file": "a-d027_wow_be_personal_weather_station_network_r.csv",
+   "version": "v12.0",
+   "seconds": 5.77,
+   "max_rss_bytes": 24215552
+  },
+  {
+   "file": "a-d027_wow_be_personal_weather_station_network_r.csv",
+   "version": "v13.1",
+   "seconds": 5.73,
+   "max_rss_bytes": 24723456
+  },
+  {
+   "file": "a-d027_wow_be_personal_weather_station_network_r.csv",
+   "version": "v13.0",
+   "seconds": 5.72,
+   "max_rss_bytes": 24690688
+  },
+  {
+   "file": "a-d013_street_signs.csv",
+   "version": "v12.0",
+   "seconds": 4.48,
+   "max_rss_bytes": 26673152
+  },
+  {
+   "file": "a-d013_street_signs.csv",
+   "version": "v13.1",
+   "seconds": 4.46,
+   "max_rss_bytes": 24772608
+  },
+  {
+   "file": "a-d013_street_signs.csv",
+   "version": "v13.0",
+   "seconds": 4.45,
+   "max_rss_bytes": 25133056
+  }
+ ]
+}
