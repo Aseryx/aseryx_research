@@ -1,0 +1,1030 @@
+{
+ "seed": 14,
+ "kaggle_token_in_place": false,
+ "g_pool": 12,
+ "d_pool": 87,
+ "drawn_per_label": 10,
+ "decide_floor_met": false,
+ "caps": {
+  "family": 3,
+  "cap_group": 10
+ },
+ "dirty_classes": [
+  "E",
+  "M",
+  "S",
+  "G",
+  "B"
+ ],
+ "good": {
+  "order": [
+   "A-G008",
+   "A-G007",
+   "A-G002",
+   "A-G015",
+   "A-G001",
+   "A-G006",
+   "A-G003",
+   "A-G014",
+   "A-G005",
+   "A-G016",
+   "A-G009",
+   "A-G011",
+   "A-G013",
+   "A-G012",
+   "A-G010",
+   "A-G004"
+  ],
+  "drawn": [
+   {
+    "id": "A-G008",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:schoolyard to playgrounds",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G007",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.gov.au:students with a disability enrolments",
+    "cap_group": "data.gov.au:department for education",
+    "publisher_key": "department for education",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G015",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:parks properties",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of parks and recreation (dpr)",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G006",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:street construction inspections and corrective",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of transportation (dot)",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G003",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.gov.au:students with a disability by",
+    "cap_group": "data.gov.au:department for education",
+    "publisher_key": "department for education",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G005",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.gov.au:students with a disability by",
+    "cap_group": "data.gov.au:department for education",
+    "publisher_key": "department for education",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G016",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.gov.au:students with a disability by",
+    "cap_group": "data.gov.au:department for education",
+    "publisher_key": "department for education",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G013",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.gov.au:progress towards sustainable forest management",
+    "cap_group": "data.gov.au:sustainable development goals",
+    "publisher_key": "sustainable development goals",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G010",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:opendata parksproperties",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of parks and recreation (dpr)",
+    "class": null,
+    "status": "checked"
+   },
+   {
+    "id": "A-G004",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.ca.gov:vegetation ballona wetlands ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "checked"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-G002",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G001",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G014",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G009",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-G011",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:students with a disability by"
+   },
+   {
+    "id": "A-G012",
+    "pass": 1,
+    "reason": "family cap (3): data.gov.au:students with a disability by"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.gov.au:students with a disability by": 3,
+    "data.ca.gov:vegetation ballona wetlands ds": 1,
+    "data.cityofnewyork.us:opendata parksproperties": 1,
+    "data.cityofnewyork.us:parks properties": 1,
+    "data.cityofnewyork.us:schoolyard to playgrounds": 1,
+    "data.cityofnewyork.us:street construction inspections and corrective": 1,
+    "data.gov.au:progress towards sustainable forest management": 1,
+    "data.gov.au:students with a disability enrolments": 1
+   },
+   "cap_group": {
+    "data.cityofnewyork.us": 4,
+    "data.gov.au:department for education": 4,
+    "data.ca.gov:california department of fish and wildlife": 1,
+    "data.gov.au:sustainable development goals": 1
+   },
+   "database_style": {
+    "unknown": 10
+   },
+   "class": {
+    "null": 10
+   },
+   "status": {
+    "checked": 10
+   }
+  },
+  "twin_originals": []
+ },
+ "dirty": {
+  "order": [
+   "A-D043",
+   "A-D037",
+   "A-D080",
+   "A-D061",
+   "A-D088",
+   "A-D077",
+   "A-D045",
+   "A-D083",
+   "A-D005",
+   "A-D015",
+   "A-D040",
+   "A-D049",
+   "A-D070",
+   "A-D011",
+   "A-D071",
+   "A-D069",
+   "A-D054",
+   "A-D031",
+   "A-D023",
+   "A-D072",
+   "A-D059",
+   "A-D001",
+   "A-D028",
+   "A-D056",
+   "A-D030",
+   "A-D003",
+   "A-D027",
+   "A-D086",
+   "A-D004",
+   "A-D064",
+   "A-D017",
+   "A-D019",
+   "A-D078",
+   "A-D057",
+   "A-D052",
+   "A-D082",
+   "A-D013",
+   "A-D085",
+   "A-D087",
+   "A-D050",
+   "A-D012",
+   "A-D024",
+   "A-D048",
+   "A-D074",
+   "A-D073",
+   "A-D053",
+   "A-D063",
+   "A-D044",
+   "A-D042",
+   "A-D007",
+   "A-D062",
+   "A-D075",
+   "A-D089",
+   "A-D026",
+   "A-D025",
+   "A-D055",
+   "A-D092",
+   "A-D018",
+   "A-D006",
+   "A-D065",
+   "A-D066",
+   "A-D081",
+   "A-D008",
+   "A-D009",
+   "A-D002",
+   "A-D022",
+   "A-D036",
+   "A-D021",
+   "A-D020",
+   "A-D067",
+   "A-D047",
+   "A-D076",
+   "A-D046",
+   "A-D041",
+   "A-D029",
+   "A-D034",
+   "A-D016",
+   "A-D091",
+   "A-D051",
+   "A-D060",
+   "A-D039",
+   "A-D058",
+   "A-D010",
+   "A-D038",
+   "A-D033",
+   "A-D035",
+   "A-D032",
+   "A-D068",
+   "A-D084",
+   "A-D090",
+   "A-D079",
+   "A-D014"
+  ],
+  "drawn": [
+   {
+    "id": "A-D037",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "zenodo.org:disaster related medical geology bibliometric",
+    "cap_group": "zenodo.org:baler, serdar",
+    "publisher_key": "baler, serdar",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D064",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "zenodo.org:reframing the ai compute continuum",
+    "cap_group": "zenodo.org:krayem, sulaiman, blasco-lopez, maria-francisca",
+    "publisher_key": "krayem, sulaiman, blasco-lopez, maria-francisca",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D043",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cdc.gov:provisional covid deaths by week",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "nchs/dvs",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D086",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.ca.gov:preliminary year to date valley",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D080",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cms.gov:fiscal intermediary shared system attending",
+    "cap_group": "data.cms.gov:office of enterprise data and analytics (oeda)",
+    "publisher_key": "office of enterprise data and analytics (oeda)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D061",
+    "pass": 1,
+    "database_style": "unknown",
+    "family": "data.cms.gov:fiscal intermediary shared system attending",
+    "cap_group": "data.cms.gov:office of enterprise data and analytics (oeda)",
+    "publisher_key": "office of enterprise data and analytics (oeda)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D063",
+    "pass": 2,
+    "database_style": "unknown",
+    "family": "zenodo.org:cleaned gbif occurrence dataset fortaiwan",
+    "cap_group": "zenodo.org:gao, linqiang",
+    "publisher_key": "gao, linqiang",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D042",
+    "pass": 2,
+    "database_style": "unknown",
+    "family": "zenodo.org:native invasive and global joint",
+    "cap_group": "zenodo.org:anonymous",
+    "publisher_key": "anonymous",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D089",
+    "pass": 2,
+    "database_style": "unknown",
+    "family": "zenodo.org:bibliographic database on intelligent acoustic",
+    "cap_group": "zenodo.org:fredianelli, luca",
+    "publisher_key": "fredianelli, luca",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D065",
+    "pass": 2,
+    "database_style": "unknown",
+    "family": "zenodo.org:omp ccs compendium",
+    "cap_group": "zenodo.org:song, xue-chao, canellas, elena",
+    "publisher_key": "song, xue-chao, canellas, elena",
+    "class": "E",
+    "status": "checked"
+   }
+  ],
+  "replacements": [
+   {
+    "id": "A-D088",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cms.gov:fiscal intermediary shared system attending",
+    "cap_group": "data.cms.gov:office of enterprise data and analytics (oeda)",
+    "publisher_key": "office of enterprise data and analytics (oeda)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D045",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:campaign finance summary totals",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D083",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:campaign finance transactions",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D071",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cdc.gov:table iii deaths in u",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "national center for immunization and respiratory diseases (ncird)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D054",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:named for a place living",
+    "cap_group": "zenodo.org:hotham, tristan",
+    "publisher_key": "hotham, tristan",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D059",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:school end of year attendance",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D028",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.ca.gov:i presgma groundwatermanagementplans",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D030",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:large scale characterization of stable",
+    "cap_group": "zenodo.org:vital, mélanie, jara, edison",
+    "publisher_key": "vital, mélanie, jara, edison",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D019",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.ny.gov:rsbs single family on site",
+    "cap_group": "data.ny.gov",
+    "publisher_key": "new york state energy research and development authority",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D057",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:charter mandated quarterly report on",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of citywide administrative services (dcas)",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D052",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:citywide end of year attendance",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D013",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:air traffic passenger statistics",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D085",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cdc.gov:nndss table ii chlamydia to",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "division of health informatics and surveillance (dhis), centers for disease control and prevention",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D044",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:experimental plasma discharge dataset from",
+    "cap_group": "zenodo.org:valencia de almeida, felipe, facundo severo, jose helder",
+    "publisher_key": "valencia de almeida, felipe, facundo severo, jose helder",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D075",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:end of year borough attendance",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D026",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:san francisco land use",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "city and county of san francisco planning department",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D006",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.ca.gov:infant mortality deaths per live",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D066",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cdc.gov:nssp emergency department visit trajectories",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "unknown",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D081",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:state of biodiversity documentation in",
+    "cap_group": "zenodo.org:berba, carmela maria p., matias, ambrocio melvin a.",
+    "publisher_key": "berba, carmela maria p., matias, ambrocio melvin a.",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D009",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:data and supporting materials for",
+    "cap_group": "zenodo.org:hasif, md asraf mahmud, lee, juhee",
+    "publisher_key": "hasif, md asraf mahmud, lee, juhee",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D036",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.wa.gov:generated series",
+    "cap_group": "data.wa.gov:public disclosure commission",
+    "publisher_key": "public disclosure commission",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D067",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.ca.gov:water rights demand analysis methodology",
+    "cap_group": "data.ca.gov:california state water resources control board",
+    "publisher_key": "california state water resources control board",
+    "class": "S",
+    "status": "checked"
+   },
+   {
+    "id": "A-D047",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:campaign finance san francisco campaign",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D046",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.ca.gov:water quality effluent electronic self",
+    "cap_group": "data.ca.gov:california state water resources control board",
+    "publisher_key": "california state water resources control board",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D034",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:two stage aspect based sentiment",
+    "cap_group": "zenodo.org:patricia, allyssa, mauritsius, tuga",
+    "publisher_key": "patricia, allyssa, mauritsius, tuga",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D051",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:london underground stations geospatial passenger",
+    "cap_group": "zenodo.org:williams, aled",
+    "publisher_key": "williams, aled",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D039",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:ai coding agents and software",
+    "cap_group": "zenodo.org:kusper, gábor, zaletnyik, péter tibor",
+    "publisher_key": "kusper, gábor, zaletnyik, péter tibor",
+    "class": "E",
+    "status": "checked"
+   },
+   {
+    "id": "A-D010",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.sfgov.org:campaign finance filings received by",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D084",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "data.cityofnewyork.us:district end of year attendance",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "G",
+    "status": "checked"
+   },
+   {
+    "id": "A-D090",
+    "pass": 3,
+    "database_style": "unknown",
+    "family": "zenodo.org:dataset for maternal health risks",
+    "cap_group": "zenodo.org:mwifunyi, rukia, kibinda, nyaura",
+    "publisher_key": "mwifunyi, rukia, kibinda, nyaura",
+    "class": "G",
+    "status": "checked"
+   }
+  ],
+  "skips": [
+   {
+    "id": "A-D023",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D078",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D055",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D038",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D033",
+    "pass": 1,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D077",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D005",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D015",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D040",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D049",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D070",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D011",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D069",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D031",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D023",
+    "pass": 3,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D072",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D001",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D056",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D003",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D027",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D004",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D017",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D078",
+    "pass": 3,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D082",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D087",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D050",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D012",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D024",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D048",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D074",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D073",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D053",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D007",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D062",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D025",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D055",
+    "pass": 3,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D092",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D018",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D008",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D002",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D022",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D021",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D020",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D076",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D041",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D029",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D016",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D091",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D060",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D058",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D038",
+    "pass": 3,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D033",
+    "pass": 3,
+    "reason": "not eligible"
+   },
+   {
+    "id": "A-D035",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D032",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D068",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D079",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   },
+   {
+    "id": "A-D014",
+    "pass": 3,
+    "reason": "family cap (3): data.cms.gov:fiscal intermediary shared system attending"
+   }
+  ],
+  "class_cap": 2,
+  "class_taken": {
+   "E": 6,
+   "S": 2,
+   "G": 2
+  },
+  "counts": {
+   "family": {
+    "data.cms.gov:fiscal intermediary shared system attending": 2,
+    "data.ca.gov:preliminary year to date valley": 1,
+    "data.cdc.gov:provisional covid deaths by week": 1,
+    "zenodo.org:bibliographic database on intelligent acoustic": 1,
+    "zenodo.org:cleaned gbif occurrence dataset fortaiwan": 1,
+    "zenodo.org:disaster related medical geology bibliometric": 1,
+    "zenodo.org:native invasive and global joint": 1,
+    "zenodo.org:omp ccs compendium": 1,
+    "zenodo.org:reframing the ai compute continuum": 1
+   },
+   "cap_group": {
+    "data.cms.gov:office of enterprise data and analytics (oeda)": 2,
+    "data.ca.gov:california department of public health": 1,
+    "data.cdc.gov": 1,
+    "zenodo.org:anonymous": 1,
+    "zenodo.org:baler, serdar": 1,
+    "zenodo.org:fredianelli, luca": 1,
+    "zenodo.org:gao, linqiang": 1,
+    "zenodo.org:krayem, sulaiman, blasco-lopez, maria-francisca": 1,
+    "zenodo.org:song, xue-chao, canellas, elena": 1
+   },
+   "database_style": {
+    "unknown": 10
+   },
+   "class": {
+    "E": 6,
+    "G": 2,
+    "S": 2
+   },
+   "status": {
+    "checked": 10
+   }
+  }
+ }
+}

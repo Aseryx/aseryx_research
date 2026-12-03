@@ -1,0 +1,859 @@
+{"key": "data.cdc.gov:hrdz-jaxc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:3371780", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.texas.gov:b3nn-gwnk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14177823", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.gov.au:air-quality-monitoring-2016", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:azmd-939x", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:4g6p-3ed6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:15346340", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.ca.gov:adopt-a-highway-aah-all-other-locations", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:50d3a14e-9311-4e91-bd6e-a7ff2ad70532", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV)"}
+{"key": "data.texas.gov:xbn6-ssme", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:joshua-tree-range-california-ds3020", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:x9gk-5huc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:pb4z-432k", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:mc73-t4fs", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:gb4e-yj24", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14204175", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:18813629", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:5e976319-9769-4f77-aab9-d170e0131efe", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, XLSX)"}
+{"key": "data.cdc.gov:wcwi-x3uk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21805177", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:unemployment", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"key": "data.texas.gov:4zvn-snz8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19047974", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.ie:cv16022-aranporcupine-nephrops-under-water-tv-uwtv-survey-2016", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:hi6h-neyh", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:759d-qk63", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rhwp-grxi", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21778718", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2010", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:btm4-e4ak", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21465629", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rdng-ki53", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-05-dunmore-east-tide-gauge-co-waterford-ireland-2012-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.wa.gov:jpfc-mfcm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:7dac1fec-93fc-11ea-a132-f48c505b2a29", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2015-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:7yc5-fec2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:7rci-qmm9", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:22694220", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:mbss-ruju", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:xvdv-hq7x", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-12-roonagh-pier-tide-guage-co-mayo-ireland-2016-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:qhc5-mubk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:kp49-9dp8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:4ueh-89p9", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24711881", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:d2ef-idww", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:i07_wellreportstatsbysection", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:8hzs-zshh", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:29km-avyc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:fj6i-3v3k", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-07-galway-port-tide-gauge-co-galway-ireland-2006-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:9d7ff914-bf17-4314-8a0e-63e9be022220", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24680994", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:vbim-akqf", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23298982", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:solar-footprints-in-california", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:death-profiles-by-county", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.wa.gov:7ns5-h7wk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2011-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:y4ut-ybj7", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.sfgov.org:nfpa-mg4g", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:kkix-nh4v", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:6wcu-cfa3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:82ci-krud", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:mr4u-abm2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:d4jk-jw33", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:u3nh-2phm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:river-otters-high-mountain-lakes-ds8131", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22724676", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:p48c-iqtu", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:45b4-9j7u", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:7873-6w4v", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:zt9s-n5aj", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7838663", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24147362", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:tfu6-pjxh", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.gov.uk:higher-education-student-statistics-uk-2024-25", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-06-kilrush-lough-tide-gauge-co-clare-ireland-2016-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:atyy-2rrv", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:ab36a4ab-9b69-49b1-8be6-6faa3f0d0c67", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:bw3b-karf", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24690522", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:q85u-gmyc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:e718cfd5-206f-44c0-b8bb-ebe475a578f4", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:a345-26ab", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vqyf-z2g3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:2af751e7-79f9-4da8-9b45-14688818dca3", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"key": "data.cityofnewyork.us:cqhz-kkvd", "d": "none", "auto": "under 100 rows (the portal page figure is 85)"}
+{"key": "zenodo.org:19777659", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23128990", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20411711", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:xaa3-fatk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:u9k7-x2z3", "d": "none", "auto": "under 100 rows (the portal page figure is 5)"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-18-sligo-rosses-point-tide-gauge-co-sligo-ireland-2008-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2024-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:geothermal-resource-potential-by-field", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rgnm-fkqb", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23649280", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"key": "zenodo.org:10635012", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:4656117", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:cdfw-facilities-ds30761", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:6h77-yxi3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24422514", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.gov.au:air-quality-monitoring-2009", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4656021", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:a215afd0-cc2e-4414-adc9-c610a74b4d95", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:76vv-a7x8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2009-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:fztq-uwup", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.gov.uk:national-pancreatic-cancer-audit-state-of-the-nation-report-2025", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:1b36a356-defd-4813-acea-47bc3abd859b", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:bgiq-btw8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:nxjg-bhem", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.gov.au:reported-retained-annual-catch-from-commonwealth-fisheries-logbooks", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7317517", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-19-ballyglass-pier-tide-gauge-co-mayo-ireland-2008-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:pedestrian-counting-system-past-hour-counts-per-minute1", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:6ucq-tfej", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:e2d5-ggg7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:wz6d-d3jb", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:b1f61b7e-4ba6-4244-bc79-c1174f2f92cd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:10818023", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:1303036", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:268432", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:melbourne-pedestrian-counting-system-past-hour-counts-per-minute", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:non-state-school-audit-information", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:62d6-pm5i", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23044885", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:18715282", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JPG, MD, XLSX, ZIP)"}
+{"key": "zenodo.org:23166891", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:77eeadf4-0c19-48bf-a47a-fa9eef01f409", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14617243", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:ycfm-qijh", "d": "none", "auto": "under 100 rows (the portal page figure is 5)"}
+{"key": "zenodo.org:22705289", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:ugqd-j3dx", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-ces17", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:waxm-p5qv", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:xni9-ncns", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14578383", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:5122232", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:8d4c1f24-c6b3-4a5a-8e20-00f487e27af8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-oak-grove-san-diego-county-2011-ds712", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24138959", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"key": "data.cdc.gov:q2dj-esu7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:licensed-bed-classification-and-designations-trends", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:california-fish-passage-assessment-database-ds69", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:2pmj-y4p4", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:d4v7-r7ct", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:kn79-hsxy", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vdzy-6i9v", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21865211", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cityofnewyork.us:nie4-bv6q", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:jgk8-6dpn", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:hm3s-vk7u", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22105839", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:24694610", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:18891399", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:southern-sea-otter-stranding-database", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"key": "data.gov.ie:burrishoole-catchment-river-water-level", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23128884", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.wa.gov:r3cb-bb5k", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22043301", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.ca.gov:ca-urban-retail-water-system-water-loss-annual-loss-audit-data", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22850960", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:hk9y-quqm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21862974", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:monthly-summary-reports-of-selected-california-reportable-diseases", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24563183", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:mortcaselgd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vq7a-fvin", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:15345571", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.cdc.gov:6ie8-bpiy", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:15871723", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "zenodo.org:2613651", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9976-4iqj", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:nr4s-juj3", "d": "none", "auto": "under 100 rows (the portal page figure is 29)"}
+{"key": "data.cdc.gov:wzwe-859x", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:iu3b-5ngj", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-garrapata-state-park-ds2945", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2020", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:3999420", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:rish-national-tide-gauge-network-intgn-21-aranmore-island-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:economically-significant-sites-ospr-ds3561", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:d2rk-yvas", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3qs9-qnbs", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:01867404-ba2a-470e-94b7-0604607cfa30", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:kivi-tmb3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24703162", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:2ae46860-f82a-4127-bb1f-b02e36ef6a70", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:18174058", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:4n6u-rqyh", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:v2g4-wqg2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:6606950", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22870279", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:7430106", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:bwhw-9jek", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-ces13", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:8yup-c35n", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rcdh-n3ej", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2023-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:x4sg-2jca", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:g3c9-wbme", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22310769", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:seuz-s2cv", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:ballycotton-cocork-ireland-sea-surface-temperature-data-2010-", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:muep-c3qd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2018-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4656756", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9y49-tura", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23867804", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:8e33f524-988f-494d-8602-b60c6ee90d87", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22701098", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-ces13ii", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23619311", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20167930", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:sixg-saap", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7329866", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "open.canada.ca:fadfb984-da1e-464d-afae-c8b60da2f65f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:83tt-3c36", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:9759b79f-5636-4f0a-b8b2-d47f37e32633", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:7dk4-g6vg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:85eaed08-de08-41f5-ac2b-16a046b7158e", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14617176", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2019", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:nsw-estuary-water-quality-data-compilation-soc-201034494", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:6809070", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:23535041", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:21843221", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:hwyy-s2tt", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:ksfb-ug5d", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:w46e-8kr3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:mcdp-77g7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:malin-head-sea-surface-temperature-data-collection-from-1958-to-near-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-buncrana-pier-tide-gauge-co-donegal-ireland-2024-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:fish-and-game-division-8-districts-fish-and-game-code-11000-ds3417", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:779ea77a-0ad1-42f2-853e-833e1cbb9a13", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"key": "data.sfgov.org:8gtc-pjc6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17626537", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "zenodo.org:23106441", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"key": "zenodo.org:11541211", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"key": "zenodo.org:15852130", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:6tk5-h85s", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24762331", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XML, ZIP)"}
+{"key": "data.gov.au:air-quality-monitoring-2021-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4656091", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:bhau-5xgs", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23343762", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19816685", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:muzy-jte6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:b6sy-qq3u", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:8120048", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:vmmu-wj3w", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:hc4f-j6nb", "d": "none", "auto": "under 100 rows (the portal page figure is 93)"}
+{"key": "data.sfgov.org:pyt2-uhqw", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20381044", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.ca.gov:california-fire-perimeters-all", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:58ec1dc1-f225-4290-b6d7-a26ad19b528b", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:cpem-dkkm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:logboatrecord-ni", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOJSON, ZIP)"}
+{"key": "data.cdc.gov:en3s-hzsr", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:thir-stei", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "huggingface.co:projecte-aina/cv17_es_other_automatically_verified", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:647a-wjd2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23862174", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2010-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ex65-qa8z", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3svv-v5nh", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:at7e-uhkc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ircd-wk4g", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:c97954e2-0146-4cdd-afc5-f91250e126fd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:j32a-sa6u", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vsak-wrfu", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:rish-national-tide-gauge-network-intgn-19-ballyglass-harbour-tide-gauge-co-mayo-ireland-2008-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:14472861", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24529880", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23651756", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24330229", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:a6kg-wufg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:nmdn-2xuz", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:15257565", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CKPT, TAR, ZIP)"}
+{"key": "zenodo.org:10655312", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"key": "zenodo.org:13693256", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:20134864", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:w79a-dgrh", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:19627517", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2016-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:cv16024-aran-grounds-celtic-sea-nephrops-uwtv-leg-1-survey", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:dau3-4s8f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:2qxe-cmv4", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:rsgh-akpg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9kbf-icdi", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22641742", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CFF, GZ, MD, PDF)"}
+{"key": "data.texas.gov:v6dz-uadb", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21415886", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.gov.ie:cv17018-celtic-sea-nephrops-underwater-tv-uwtv-survey", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:y2iy-8irm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:qf2u-z2br", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:pwn4-m3yp", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:5122101", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.au:air-quality-monitoring-2021", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:y4ft-s73h", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:7gnu-j6js", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:n8mc-b4w4", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3ts8-hsrw", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:q8j9-sue7", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:4654722", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.ca.gov:respondents-indicating-at-least-1-type-of-adverse-childhood-experience-lghc-indicator-archived", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:ttik-xitn", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17007637", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, TXT, ZIP)"}
+{"key": "open.canada.ca:c43fd28d-3288-4ad2-87f1-a95abac706b8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ny.gov:6vh9-pjsr", "d": "none", "auto": "under 100 rows (the portal page figure is 67)"}
+{"key": "data.cityofnewyork.us:8ujr-b4gc", "d": "none", "auto": "under 100 rows (the portal page figure is 67)"}
+{"key": "zenodo.org:22710827", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:39z2-9zu6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:nihpi-verified-sales-by-propertytype", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ci7c-73kg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:ejrc-vnwu", "d": "none", "auto": "under 100 rows (the portal page figure is 40)"}
+{"key": "data.ca.gov:vegetation-great-valley-ecoregion-ds2632", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-hm01", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:l-site-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3rge-nu2a", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:922w-z7da", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:10054223", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:use-of-dogs-for-pursuit-take-of-mammals-title-14-section-265-ds438", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:86e4ae14-c9fb-409a-b758-20b2390e894f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17983516", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.cdc.gov:rnah-xd9n", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23128872", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:queensland-subterranean-aquatic-fauna-database", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:16926533", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.sfgov.org:nwes-mmgh", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:public-hospital-redesign-and-incentives-in-medi-cal-prime-program-demonstration-year-11-demonst", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-14-ballycotton-harbour-tide-gauge-co-cork-ireland-2010-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2017", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:statewide-death-profiles", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:22696052", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: M, MD, PNG, ZIP)"}
+{"key": "data.cdc.gov:x8ni-jytx", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24536980", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.ie:atlantic-marine-energy-test-site-amets-area", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20247946", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3nij-2pw6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:xkb8-kh2a", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24525114", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.texas.gov:fptj-ua8d", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4663809", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3nnm-4jni", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9k8a-cbgx", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:e-head-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24587492", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:2364749d-70a0-4874-956d-a636401ac5a6", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GPKG, OTHER, PDF, XLSX)"}
+{"key": "data.cdc.gov:7xvh-y5vh", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:h3kf-bqpq", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:road-condition-survey-2023-2024", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-hm07", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:jr4g-zdpg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:046e01e0-8f38-44c3-a541-e868b7761915", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, XML, ZIP)"}
+{"key": "data.texas.gov:vmy5-jctb", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17049285", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:n3mp-t5uj", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-20-killybegs-port-tide-gauge-co-donegal-ireland-2007-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:mwkk-wzmy", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-ces14", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:5e7acd31-b242-4f09-8a64-000af872d68f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:8bda-nhxv", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.wa.gov:u9in-9mwd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21923879", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21459686", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:23386613", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:8vk5-fzts", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:mxqn-36ks", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:uw7a-a5t8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:kebt-3t25", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:kpi-ces16", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24084572", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PSV, PY, TXT, XLSX)"}
+{"key": "zenodo.org:23190133", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:av7e-ktvq", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:riparian-area-raptors-sierra-nevada-foothills-ds294", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:accessible-parking-pay-display-_fcc", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:acme-vg9e", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:drinking-water-public-water-system-number-of-service-connections-service-connection-type", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-03-wexford-town-tide-gauge-co-wexford-ireland-2007-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:53g5-jf7x", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:82nv-dn3y", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.gov.au:koala-hospital-data", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23260540", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX)"}
+{"key": "zenodo.org:23299932", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.gov.au:consolidated-exposures-immediate-risk-basis-foreign-claims-by-country", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"key": "data.sfgov.org:uzd4-f6yf", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3m2r-fh4s", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ju63-2fep", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-napa-county-update-2016-ds28991", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:m26n-jhf2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:3250828", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:g6fu-zp23", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:phwv-i65c", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23128992", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:kgpb-mxxd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2014-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24000301", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:j7i3-u9ke", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:uxwq-vny5", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:bfhx-j6n5", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:nsw-bellinger-river-health-program-2017-2020-dpie-science-water-quality-and-macroinvertebrate-d", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLS, XLSX, ZIP)"}
+{"key": "open.canada.ca:502da2ef-bffa-4d9b-9e9c-a7425ff3c594", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:xy7w-35q7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23128863", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:bnkrdisaa", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19725212", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rtjs-ain8", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:8034265", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ny.gov:cif3-ww3e", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "open.canada.ca:a74878c6-19a7-44f1-90e3-5884800870ee", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7741926", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:6kf3-4udg", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:7556172", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:tfcp-ufzp", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:9b4355d0-fcbe-481c-bddd-3c52ade88ec7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:d6p8-wqjm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7425539", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:15496450", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.sfgov.org:m48z-6ji4", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:reported-annual-fishing-effort-from-commonwealth-fisheries-logbooks", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:rate-of-return-for-fiscal-years-2002-03-to-2015-16", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:u4vw-xsmf", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:18871290", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.gov.ie:tional-tide-gauge-network-intgn-05-dunmore-east-harbour-tide-gauge-co-waterford-ireland-2012-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:15522411", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"key": "data.gov.au:198900d5-0d06-4bd0-832b-e30a7c4e8873", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.uk:mortcaseaa", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24754619", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XML, ZIP)"}
+{"key": "data.ca.gov:medi-cal-providers-fee-for-service", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:national-woodland-bat-survey-verified-bat-activity", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:wrrd-u9wx", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:hbbg-vj7f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:provider-suspended-and-ineligible-list-si-list", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2012-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-electoral-ward-level", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24592260", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-02-howth-harbour-tide-gauge-co-dublin-ireland-2017-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:dwqk-w36f", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:24434093", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "zenodo.org:24439972", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.ca.gov:california-land-ownership-public", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22818527", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:4b595b87-ad3f-438c-8310-c3d545be1aee", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:3373693", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23943494", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: IPYNB, MD, PDF, TAR, ZIP)"}
+{"key": "zenodo.org:18297683", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24096530", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:i17_delta_levees_centerlines_2007", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:cdyv-s5d7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:8a1c5bbe-05aa-4808-bcaf-179b2b09b8a0", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, WMS, ZIP)"}
+{"key": "zenodo.org:22737074", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:california-fire-perimeters-1950", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4009497", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24417375", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:gvsb-yw6g", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-great-valley-compilation-ds3231", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19861333", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"key": "data.cdc.gov:5c6r-xi2t", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ngaa-n8ir", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:5248308", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:chmz-4uae", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:bnkrdislgd", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:5fyu-rtk3", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:9axm-gjt8", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:42jj-z7fa", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:consolidated-exposures-immediate-risk-basis-international-claims-by-country", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"key": "data.cdc.gov:6uy5-4d9d", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.sfgov.org:gnap-fj3t", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:fx53-jkka", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-17-inishmore-tide-gauge-co-galway-ireland-2007-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-mojave-desert-national-preserve-ds3128", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7635138", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.au:air-quality-monitoring-2017-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24055896", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"key": "data.ca.gov:i07_wellcompletionreports", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:a3fc35bd-6ff9-44af-875a-ee2f957f5b93", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:nr42-fsyk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:8ezu-y38w", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:xkkf-xrst", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:nio-organogram-of-staff-roles-salaries-june", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ezfr-g6hf", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:pay-and-display-fees_areas_2026_fcc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24297110", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:17507332", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20769836", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:akn2-qxic", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:well-completion-reports", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:eanj-9nie", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:northern-ireland-planning-statistics-annual-dataset", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24225551", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:kuw6-zcm2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vuhn-dxkt", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:hkr7-mcee", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:3apk-4u4f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:ukww-au2k", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:fyv2-xffj", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9x7v-wy9u", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21501632", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PARQUET, ZIP)"}
+{"key": "zenodo.org:23735695", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.gov.au:05e851cf-57a5-4127-948a-1b41732d538c", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:20781567", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.uk:kpi-ces13i", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:11228628", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:c6ph-pcpz", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17187663", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:8d49698f-40f9-40da-b097-a3f4c90adf5a", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"key": "data.sfgov.org:wg3w-h783", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:20388990", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:br6q-ssj3", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:-national-tide-gauge-network-intgn-15-castletownbere-harbour-tide-gauge-co-cork-ireland-2006-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:59ju-ara6", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:discipline-audits", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"key": "data.cdc.gov:tzyy-aayg", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:12568603", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.wa.gov:adqc-mmw7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:kpbd-vsd5", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "open.canada.ca:493966f9-f683-4e56-8fa6-8799999c00bd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:recent-large-fire-perimeters-gt-5000-acres", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7556162", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:vmgc-uspy", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:c7ru-d68s", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rbrz-y4zd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:nk7g-qeep", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23932849", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"key": "data.cityofnewyork.us:dfv3-jzjw", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:adopt-a-highway-aah-all-highways", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:u2nj-bus9", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:hyak-nxqs", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:20254891", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:4679520", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:wvxf-dwi5", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:23299020", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:acoustic-bat-survey-terrestrial-species-stressor-monitoring-ds28251", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:medi-cal-certified-eligibles-data-by-month-with-demographics", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:snev-n7vb", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:riparian-habitats-sierra-nevada-foothills-ds304", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9d9z-vf8f", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:atlantic-marine-energy-test-site-amets-cable-route", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7542774", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "zenodo.org:22942803", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:g8m3-pdis", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:bbb65698-f8c4-4d0e-b0e4-1fa57043bba1", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:vegetation-fallbrook-naval-weapons-station-ds2958", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:rsk8-spa7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2019-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:5122537", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:gqw3-444p", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:e1d9eb0f-5481-4c4b-99a9-7fadfc6dc11b", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:21516996", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2013-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ca.gov:i17_delta_levees_centerlines_2017", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:tional-tide-gauge-network-intgn-17-inishmore-kilronan-pier-tide-gauge-co-galway-ireland-2007-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-16-dingle-harbour-tide-gauge-co-kerry-ireland-2016-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21413746", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PART-00, PART-01, PART-02, PART-03, SHA256, TAR, TXT, ZST)"}
+{"key": "data.ca.gov:i17_delta_levees_anatomy_2007", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:national-non-hodgkin-lymphoma-audit-state-of-the-nation-report-2025", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:qb86-fg8z", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21271031", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:22718024", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:hmz2-vwda", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:54ys-qyzm", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:xtu7-vn3r", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:8339691", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:7413650", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MAT, PDF, TXT, ZIP)"}
+{"key": "data.cityofnewyork.us:8gr8-ngjc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:k3fc-45qw", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:jbtw-tj3x", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:986w-8kut", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:24705000", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.gov.ie:onal-tide-gauge-network-intgn-13-malin-head-portmore-pier-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:mental-health-services-monthly-statistics", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV, XLS)"}
+{"key": "data.sfgov.org:b6tj-gt35", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23975143", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:5cei-gny5", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:accessible_parking_spaces_fcc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:n322-ce6f", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:19129489", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.gov.uk:bnkrdishsct", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:95m5-agj4", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:1824b622-081d-45f8-9f08-6f43ecf0dfb2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19182242", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:cah8-bpvk", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:23128948", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:kxvg-q6s7", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:24698275", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:5129091", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:8cyw-fici", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:dkyk-v5f5", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:9kjw-3miq", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.texas.gov:s5fz-28rp", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:wh8n-imgd", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:ubjr-y9qw", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:x2iq-5477", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.ny.gov:c8sd-bzeb", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:7661", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:tdge-ieq8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:17877749", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:vi7r-brsi", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23268776", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "zenodo.org:24526746", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:qz3x-mf9n", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2025-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:fbd73cfe-e6f3-4ebd-8724-fdf373620702", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:20aa6a7a-37c1-4b79-abe8-d977cb4c8563", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JSON, PDF)"}
+{"key": "data.cdc.gov:bytj-42x7", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:19295636", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:10817772", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:97bc-2r74", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:7a098ea9-cc31-4d79-b326-89f6cd1fbb7d", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:mortcasehsct", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:01725c2d-0bf5-4b9c-bbb4-8a8fb76ddb57", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cdc.gov:v2zw-2d2v", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:sn5i-xuny", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:dttw-5yxu", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:5wdd-3g8t", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "zenodo.org:8004460", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, XLSX)"}
+{"key": "data.ca.gov:covid-19-time-series-metrics-by-county-and-state-archived", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:mrip-2k2a", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:u4ef-3s9d", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:16809569", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "zenodo.org:17007603", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cdc.gov:kw6u-z8u2", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:iuq5-y9ct", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "open.canada.ca:d8616c52-a812-44ad-8754-7bcc0d8de305", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, HTML, XLSX, ZIP)"}
+{"key": "zenodo.org:3951670", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PDF, XLSX)"}
+{"key": "data.gov.au:air-quality-monitoring-2022-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:mqk5-vp9c", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:4654858", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.au:air-quality-monitoring-2020-grouped-by-pollutant", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:xssa-9qw5", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:nk42-j6hc", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:d2zt-4m8y", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:cv17017-nephrops-galway-bay-porcupine-underwater-tv-uwtv-survey", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.ie:extractive-industries-registered-sites", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.sfgov.org:dgfp-6ijr", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.gov.uk:road-condition-survey-2024-2025", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:15487019", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cdc.gov:68sm-zh95", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22958539", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"key": "data.cityofnewyork.us:itfs-ms3e", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:22982507", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "data.cityofnewyork.us:rytv-g5ui", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cityofnewyork.us:c5up-ki6j", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:14616480", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:23607746", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "zenodo.org:21257993", "d": "none", "auto": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "d": "none", "auto": "excluded: already used (id in a candidate or draw list)"}
+{"key": "data.cdc.gov:aspp-bzzu", "d": "none", "auto": "excluded: already used (title in a candidate or draw list)"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/24057976-4d92-46a7-9915-b12608a3768a/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d77776bb-62af-4922-858a-a82ba52e4246/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d9f12e5e-cabe-4d60-9ae8-fbf6a18aff47/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:beraterolelk/kaggle-grandmaster-tabular-hyperparameters-zoo", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:ryleymcconkey/ml-turbulence-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/b3492fcf-a0d6-4959-a0f5-6acbb2278e95/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/463f6d4a-fd18-481c-afc6-91d36324c94a/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:18967567", "d": "none", "s": 0, "db": "unknown", "n": "auto_label: ambiguous dirty tags ['E', 'G']"}
+{"key": "data.ca.gov:infant-mortality-deaths-per-1000-live-births-lghc-indicator", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/f10f0d1b-ef01-4f1c-be1a-9701e08f5b0a/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/e935d254-2d9a-4c4c-a28d-a3b34a40e607/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:22051029", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.sfgov.org:qizs-bwft", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:unaissait/curated-chest-xray-image-dataset-for-covid19", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:24408854", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:chimwemwesinyinza/kalulushi-municipal-council-zambia-open-data", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cbf0011d-1dcc-408c-a529-8392391ec3af/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/8cb4c77e-c393-4841-a400-38e085a76f04/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.sfgov.org:rkru-6vcg", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/d70c976f-4230-4aec-9b78-3d0ff9198beb/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:usharengaraju/coursera-ipo-tweets", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.ca.gov:cdfw-approved-mitigation-service-areas-ds2659", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/46d2b756-d8db-40db-8813-e2ac9699414d/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/095f84bf-4d74-461b-830b-5fcc5cae4144/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.gov.au:students-with-a-disability-by-age-and-gender", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4235e93e-331a-4345-95cb-b2af561a2b8c/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/deea52b2-15c9-4b1a-9fd6-c4341ebabffd/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:imsparsh/musicnet-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.ca.gov:vegetation-ballona-wetlands-ds2966", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.ny.gov:8wa7-87p5", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/27f9604f-1834-4a0c-8afe-75209d093134/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.gov.au:students-with-a-disability-by-school-year", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:kunalgp/top-1000-most-played-spotify-songs-of-all-time", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:LiteFold/RetroEnv-Curated", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cffa589a-598f-4317-92b6-2f1f112fd7db/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/6300ac24-4179-4a28-a3f3-ed7b0a06b3c2/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:gauravkumar2525/zomato-restaurant-dataset", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "open.canada.ca:40fd1840-7a7c-4c98-a6ae-1088ffb0d32a", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/c05911e3-563a-4c9d-bee0-09cea59de406/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/285e83bb-f153-4f8a-b386-5e6ad0a8aff2/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.sfgov.org:c5ge-t6pj", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:zeeshier/student-admission-records", "d": "none", "s": 0, "db": "unknown", "n": "auto_label: ambiguous dirty tags ['E', 'G']"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/ff182662-558a-473c-922e-a8511643e774/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.ca.gov:i07_presgma_groundwatermanagementplans", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:art3mis/chembl22", "d": "good", "s": 0, "db": "unknown"}
+{"key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:AnonymNeurIPS2026submission/TruthfulQA-Audited", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:beraterolelk/kaggle-grandmaster-winning-solutions-2015-2026", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:rosswade/santa-2026-elf-calculator-proved", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cf9cc428-fc56-48bc-a9f8-2654f3e01328/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:ydkf-mpxb", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:24347665", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "huggingface.co:Ridham115/indian-scam-sms-synthetic-audited", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3396dbb6-b1d7-45b1-a3c3-3630dbcceb10/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4f64860a-4368-451f-a9d9-ab4e4457f068/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:junicus/gemma4-31b-rollout-corpus", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:paperxd/cleaned-life-expectancy-dataset", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "open.canada.ca:6ec87320-55c8-4561-b9c9-e42a729cc264", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:ahsanneural/rare-neurological-diseases-mri-curated-edition", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:dhruvildave/spotify-charts", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:23439876", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "data.gov.au:students-with-a-disability-enrolments-by-school-type", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/9e8afcac-8727-4615-892c-f9c2133c62dd/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:roysouravcu/forbes-billionaires-of-2021", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:saketk511/1500-north-american-resturants", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.wa.gov:ebcs-4xag", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:18942744", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "kaggle.com:davidwallach/financial-tweets", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:osamahosamabdellatif/high-quality-invoice-images-for-ocr", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:mucahiddemircan/real-and-fake-news-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "open.canada.ca:9c285bb1-7919-426a-b6c0-29a4d2edde48", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:21802516", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/77ce886b-fcaf-4eef-8030-769e0ef55742/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/cff94111-e355-42e3-a8d2-7e62e6e2106d/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:dariushafshar/squares-in-squares-certified-packings", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:bhavya2910/indian-scam-sms-synthetic-audited", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:14723300", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "data.cdc.gov:hkhc-f7hg", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "zenodo.org:23857879", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.gov.ie:nephrops-nephrops-norvegicus-underwater-tv-surveys-ireland-2002-present", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.sfgov.org:9ggq-m8hp", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.ca.gov:water-quality-effluent-electronic-self-monitoring-report-esmr-data", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:bbtf-6p3c", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.sfgov.org:4c8t-ngau", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:ruchi798/data-science-tweets", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/b9e26fc2-6e71-4f80-8884-c25dabb74065/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:gabrieldejesus/labadain-30k-plus-tetun", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/01307335-54cb-4ee2-aa3e-944a61c80128/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:alexchilton/santa-2026-rudolph-programs", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5e5934d3-450e-4879-8f25-a3c43f95f3ef/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:18313509", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "data.cityofnewyork.us:rfu7-paqe", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:zhurunda/santa-2026-verified-frontier-programs", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:sgsi-66kk", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:howsmyflattening/covid19-challenges", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:smka-gz6w", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "kaggle.com:jayangupta00/biomedical-oncology-literature", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:shafi09/iphoneblur", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:youneseloiarm/comex-gold-futures-dataset-gc-contract", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/2001b9c2-40e3-48b8-b607-4442ba0a5ee5/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:24136396", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cdc.gov:c8as-e7h6", "d": "good", "s": 0, "db": "unknown"}
+{"key": "open.canada.ca:187dbcbc-7cc5-4a41-8e70-f2fa838f88d6", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cdc.gov:9dzk-mvmi", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "kaggle.com:vedauv/global-retail-and-e-commerce-product-price", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cdc.gov:ppmd-3u54", "d": "none", "s": 0, "db": "unknown", "n": "auto_label: ambiguous dirty tags ['G', 'S']"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/8934f94a-adaf-4192-b5ad-9d000e0e0a76/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:uxsm-hzx3", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "kaggle.com:turkikhalidalshuaibi/haris-weapon-detection-dataset-curated", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:databounty-io/regex-pattern-generation-with-verified-match-sets-cmskdvm7", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:beraterolelk/arc-agi-5000-synthetic-reasoning-tasks", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/158adc21-0ef1-48da-abc0-269e5935c0fd/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:nudratabbas/hospital-records-for-data-cleaning-medium", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:gqq2-hgxd", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/f08341c9-ee08-497d-8799-4b8f09c3c4c7/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/1639daa6-6aba-47f2-bf13-74342b9ff295/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/46bc04b7-cbe9-4157-a9b8-8fb1a0af5c30/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:jjdaguirre/forbes-billionaires-2022", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:17038401", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "zenodo.org:21233963", "d": "none", "s": 0, "db": "unknown", "n": "auto_label: ambiguous dirty tags ['E', 'G']"}
+{"key": "kaggle.com:robsonger/github-curated-topics", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:saadatkhalid/cyber-security-attacks-cleaned", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:24354208", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "zenodo.org:8375655", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "kaggle.com:mhmashuk/fifa-world-cup-0226-match-player-and-team-stat", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cdc.gov:rdmq-nq56", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:financekim/curated-cxr-report-generation-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.ca.gov:water-rights-demand-analysis-methodology-datasets", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "kaggle.com:vivekrathi055/sentiment-analysis-on-financial-tweets", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:imageomics/Curated_GoldStandard_Hoyal_Cuthill", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:akhilnathreddy/qm9-curated", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5b46146c-4c66-42e5-ad82-1ca04fb8c1b7/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:youneseloiarm/nymex-crude-oil-futures-dataset-cl-contract", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:ghu2-eden", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/e23c7d89-6145-4b28-a3a6-216168539210/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/11f057e9-b45c-4d70-8eef-5ccfe149542b/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:jerzydziewierz/bee-vs-wasp", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cdc.gov:7esm-uptm", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/1fc70571-1bff-4836-b10e-54a99269b5ea/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:amiteshpatra07/cattle-dataset-pig-sheep-cow-horse", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.au:students-with-a-disability-by-educational-setting", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/447ac2de-68bb-4364-a1e6-2d1449c69e42/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:himelsarder/retail-product-dataset-with-missing-values", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/ba7475b5-6d9b-46e2-89f9-6af3a6ecd744/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:peyw-qepe", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:waalbannyantudre/hate-speech-detection-curated-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:nudratabbas/real-world-retail-data-for-data-cleaning-easy", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cdc.gov:i6ej-9eac", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "kaggle.com:haidang2405/senseshift-rl-real-world-active-sensing", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.au:students-with-a-disability-by-primary-verified-disability", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:hrideshkedia/labor-force-and-earnings-by-educational-attainment", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/6058c157-5c7b-4900-b88c-fc24a5680b11/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:lashagoch/life-expectancy-who-updated", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:irakozekelly/crop-pest-and-disease-dataset", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:pcosgenaudit/pcosgen-deduplicated", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.au:forest-area-under-an-independently-verified-forest-management-certification-scheme", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/da243d59-b3a9-476e-a5ee-dd5dbe4dc17e/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "open.canada.ca:624a12cf-2de1-4d9c-94e1-3697d93fa4cb", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cityofnewyork.us:2a5f-5ryi", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:23378000", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:enfh-gkve", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:ahsanneural/mexico-cartel-crisis-20232026", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.wa.gov:6gjz-cjxr", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/5d281d1e-b906-4f5c-8c2f-4ab1bd97ea43/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:parsewave/automationbench-verified-v0-0", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:ashrafkhetran/the-movies-database-tmdb-1950-2025", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3a59aa8b-46fb-4a5e-a255-c28494d53194/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:seyamalam/beijing-hourly-air-quality-audited-measurements", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:thinkdatasci/project-cchain", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:selfishgene/synthetic-faces-high-quality-sfhq-part-2", "d": "good", "s": 0, "db": "unknown"}
+{"key": "zenodo.org:6153441", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/4e8a09af-97a2-4739-9588-cd47fd703872/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:couponswift/student-software-discount-and-pricing-data", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.sfgov.org:pitq-e56w", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:alfrandom/protein-secondary-structure", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cityofnewyork.us:vquv-pjuh", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "data.cityofnewyork.us:vajk-p37e", "d": "B", "s": 0, "db": "unknown", "dt": "B"}
+{"key": "data.cityofnewyork.us:hags-jh3e", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "huggingface.co:BinAlsadiq/validated_common_voice_delta_22_0_en", "d": "good", "s": 0, "db": "unknown"}
+{"key": "kaggle.com:willianoliveiragibin/soybean-agricultural", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.gov.au:students-with-a-disability-by-school-year-and-region", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cdc.gov:7mbm-jety", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "data.ca.gov:preliminary-year-to-date-valley-fever-case-counts-in-california", "d": "S", "s": 0, "db": "unknown", "dt": "S"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/fade2ff9-e520-4884-8bb2-3b3c7be9c493/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:kieukieu174/rivf2026-ambiguity-instance-aware-audited-results", "d": "good", "s": 0, "db": "unknown"}
+{"key": "huggingface.co:PritRai75/youtube-spam-collection-audited", "d": "good", "s": 0, "db": "unknown"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/7353bd93-8af0-42a5-afbd-c76bae3a54fc/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "zenodo.org:24392556", "d": "E", "s": 0, "db": "unknown", "dt": "E"}
+{"key": "zenodo.org:19116572", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/3c818122-9568-4d6a-baaa-a43daf2dc241/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "data.cms.gov:https://data.cms.gov/data-api/v1/dataset/07b5c392-bc7c-4b66-a137-cfe426bff5b1/data-viewer", "d": "G", "s": 0, "db": "unknown", "dt": "G"}
+{"key": "kaggle.com:alitaqishah/urdu-depression-severity-dataset-2024-2025", "d": "good", "s": 0, "db": "unknown"}

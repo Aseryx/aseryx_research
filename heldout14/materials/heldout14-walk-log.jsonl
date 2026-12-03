@@ -1,0 +1,598 @@
+{"source":"catalog.data.gov","query":null,"read":0,"with_hit":0,"skipped":true,"reason":"skipped: known-dead from set 12","time":"2026-12-03T22:28:56+00:00"}
+{"source":"data.govt.nz","query":null,"read":0,"with_hit":0,"skipped":true,"reason":"skipped: known-dead from set 12","time":"2026-12-03T22:28:56+00:00"}
+{"source": "huggingface.co", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-03T22:28:58+00:00"}
+{"source": "data.virginia.gov", "query": "validated", "read": 50, "with_hit": 15, "time": "2026-12-03T22:28:58+00:00"}
+{"source": "data.ca.gov", "query": "validated", "read": 10, "with_hit": 5, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.texas.gov", "query": "validated", "read": 18, "with_hit": 7, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.gouv.fr", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.wa.gov", "query": "validated", "read": 35, "with_hit": 8, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.cityofnewyork.us", "query": "validated", "read": 35, "with_hit": 0, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.sfgov.org", "query": "validated", "read": 30, "with_hit": 4, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "opendata.dk", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.gov.au", "query": "validated", "read": 50, "with_hit": 3, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.ny.gov", "query": "validated", "read": 38, "with_hit": 0, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "huggingface.co", "query": "verified", "read": 50, "with_hit": 23, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.gov.ie", "query": "validated", "read": 50, "with_hit": 3, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.virginia.gov", "query": "verified", "read": 50, "with_hit": 18, "time": "2026-12-03T22:28:59+00:00"}
+{"source": "data.sfgov.org", "query": "verified", "read": 11, "with_hit": 6, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "kaggle.com", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.gouv.fr", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.ca.gov", "query": "verified", "read": 45, "with_hit": 32, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.texas.gov", "query": "verified", "read": 15, "with_hit": 14, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "opendata.dk", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.cityofnewyork.us", "query": "verified", "read": 32, "with_hit": 20, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.wa.gov", "query": "verified", "read": 21, "with_hit": 2, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.cms.gov", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "huggingface.co", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.gov.au", "query": "verified", "read": 50, "with_hit": 29, "time": "2026-12-03T22:29:00+00:00"}
+{"source": "data.ny.gov", "query": "verified", "read": 32, "with_hit": 0, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.ca.gov", "query": "quality assured", "read": 1, "with_hit": 1, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.virginia.gov", "query": "quality assured", "read": 50, "with_hit": 43, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.gouv.fr", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.texas.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.gov.uk", "query": "validated", "read": 50, "with_hit": 9, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.sfgov.org", "query": "quality assured", "read": 13, "with_hit": 13, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "opendata.dk", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.cityofnewyork.us", "query": "quality assured", "read": 4, "with_hit": 2, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.gov.ie", "query": "verified", "read": 50, "with_hit": 4, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "huggingface.co", "query": "audited", "read": 45, "with_hit": 41, "time": "2026-12-03T22:29:01+00:00"}
+{"source": "data.wa.gov", "query": "quality assured", "read": 2, "with_hit": 1, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "open.canada.ca", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.virginia.gov", "query": "audited", "read": 50, "with_hit": 3, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "kaggle.com", "query": "verified", "read": 50, "with_hit": 30, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.ca.gov", "query": "audited", "read": 15, "with_hit": 2, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.gouv.fr", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.ny.gov", "query": "quality assured", "read": 7, "with_hit": 0, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.gov.au", "query": "quality assured", "read": 50, "with_hit": 37, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "huggingface.co", "query": "curated", "read": 50, "with_hit": 26, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "data.texas.gov", "query": "audited", "read": 15, "with_hit": 8, "time": "2026-12-03T22:29:02+00:00"}
+{"source": "opendata.dk", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "zenodo.org", "query": "validated", "read": 50, "with_hit": 19, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.cms.gov", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.wa.gov", "query": "audited", "read": 3, "with_hit": 0, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.sfgov.org", "query": "audited", "read": 5, "with_hit": 1, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.virginia.gov", "query": "curated", "read": 28, "with_hit": 11, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.gov.ie", "query": "quality assured", "read": 16, "with_hit": 8, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.ca.gov", "query": "curated", "read": 6, "with_hit": 5, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.gouv.fr", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.cityofnewyork.us", "query": "audited", "read": 28, "with_hit": 21, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "open.canada.ca", "query": "verified", "read": 50, "with_hit": 1, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "huggingface.co", "query": "reviewed", "read": 50, "with_hit": 6, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "kaggle.com", "query": "quality assured", "read": 12, "with_hit": 0, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.gov.au", "query": "audited", "read": 50, "with_hit": 3, "time": "2026-12-03T22:29:03+00:00"}
+{"source": "data.virginia.gov", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.cdc.gov", "query": "validated", "read": 30, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "opendata.dk", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.gov.uk", "query": "verified", "read": 50, "with_hit": 35, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.texas.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.sfgov.org", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "huggingface.co", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.gouv.fr", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.wa.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.ny.gov", "query": "audited", "read": 41, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.ca.gov", "query": "reviewed", "read": 50, "with_hit": 36, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.cityofnewyork.us", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "data.virginia.gov", "query": "known errors", "read": 12, "with_hit": 9, "time": "2026-12-03T22:29:04+00:00"}
+{"source": "huggingface.co", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:05+00:00"}
+{"source": "data.gov.ie", "query": "audited", "read": 50, "with_hit": 0, "time": "2026-12-03T22:29:05+00:00"}
+{"source": "data.cdc.gov", "query": "verified", "read": 33, "with_hit": 15, "time": "2026-12-03T22:29:05+00:00"}
+{"source": "data.gouv.fr", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:05+00:00"}
+{"source": "opendata.dk", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:29:05+00:00"}
+{"source":"catalog.data.gov","query":null,"read":0,"with_hit":0,"skipped":true,"reason":"skipped: known-dead from set 12","time":"2026-12-03T22:34:16+00:00"}
+{"source":"data.govt.nz","query":null,"read":0,"with_hit":0,"skipped":true,"reason":"skipped: known-dead from set 12","time":"2026-12-03T22:34:16+00:00"}
+{"source": "data.virginia.gov", "query": "duplicate records", "read": 5, "with_hit": 4, "time": "2026-12-03T22:34:17+00:00"}
+{"source": "huggingface.co", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.gouv.fr", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.ca.gov", "query": "known errors", "read": 8, "with_hit": 6, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.cityofnewyork.us", "query": "reviewed", "read": 50, "with_hit": 6, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "open.canada.ca", "query": "quality assured", "read": 50, "with_hit": 31, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "opendata.dk", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.gov.ie", "query": "curated", "read": 22, "with_hit": 0, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.sfgov.org", "query": "reviewed", "read": 50, "with_hit": 5, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.gov.au", "query": "curated", "read": 50, "with_hit": 29, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "huggingface.co", "query": "missing values", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "kaggle.com", "query": "audited", "read": 50, "with_hit": 12, "time": "2026-12-03T22:34:18+00:00"}
+{"source": "data.gov.uk", "query": "quality assured", "read": 50, "with_hit": 41, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.gouv.fr", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.virginia.gov", "query": "data entry errors", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.ca.gov", "query": "duplicate records", "read": 11, "with_hit": 10, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.cms.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.cityofnewyork.us", "query": "known errors", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "opendata.dk", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "huggingface.co", "query": "suppressed", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.ny.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:19+00:00"}
+{"source": "data.wa.gov", "query": "reviewed", "read": 50, "with_hit": 7, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.gouv.fr", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.texas.gov", "query": "reviewed", "read": 47, "with_hit": 1, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.cdc.gov", "query": "quality assured", "read": 25, "with_hit": 25, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.virginia.gov", "query": "missing values", "read": 20, "with_hit": 0, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.gov.au", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "open.canada.ca", "query": "audited", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.gov.ie", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "zenodo.org", "query": "verified", "read": 50, "with_hit": 15, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.ca.gov", "query": "data entry errors", "read": 50, "with_hit": 20, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "opendata.dk", "query": "data entry errors", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "data.cityofnewyork.us", "query": "duplicate records", "read": 4, "with_hit": 1, "time": "2026-12-03T22:34:20+00:00"}
+{"source": "huggingface.co", "query": "redacted", "read": 9, "with_hit": 0, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "kaggle.com", "query": "curated", "read": 50, "with_hit": 39, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.gouv.fr", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.virginia.gov", "query": "suppressed", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.wa.gov", "query": "known errors", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.gov.uk", "query": "audited", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.ny.gov", "query": "reviewed", "read": 47, "with_hit": 1, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.ca.gov", "query": "missing values", "read": 18, "with_hit": 0, "time": "2026-12-03T22:34:21+00:00"}
+{"source": "data.gov.au", "query": "known errors", "read": 50, "with_hit": 23, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.cms.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "open.canada.ca", "query": "curated", "read": 24, "with_hit": 16, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "opendata.dk", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.gov.ie", "query": "known errors", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.texas.gov", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "huggingface.co", "query": "placeholder", "read": 50, "with_hit": 32, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.gouv.fr", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.virginia.gov", "query": "redacted", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.cityofnewyork.us", "query": "data entry errors", "read": 9, "with_hit": 8, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.sfgov.org", "query": "known errors", "read": 4, "with_hit": 3, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.ny.gov", "query": "known errors", "read": 11, "with_hit": 0, "time": "2026-12-03T22:34:22+00:00"}
+{"source": "data.ca.gov", "query": "suppressed", "read": 27, "with_hit": 0, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "huggingface.co", "query": "sentinel", "read": 50, "with_hit": 19, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.virginia.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.gov.au", "query": "duplicate records", "read": 50, "with_hit": 32, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "kaggle.com", "query": "reviewed", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "opendata.dk", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.gouv.fr", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "zenodo.org", "query": "quality assured", "read": 50, "with_hit": 16, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.gov.ie", "query": "duplicate records", "read": 6, "with_hit": 4, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.cityofnewyork.us", "query": "missing values", "read": 12, "with_hit": 0, "time": "2026-12-03T22:34:23+00:00"}
+{"source": "data.virginia.gov", "query": "sentinel", "read": 4, "with_hit": 2, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "huggingface.co", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.ca.gov", "query": "redacted", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.texas.gov", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.cdc.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.gov.uk", "query": "curated", "read": 50, "with_hit": 7, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "open.canada.ca", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "opendata.dk", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.gov.au", "query": "data entry errors", "read": 50, "with_hit": 49, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.gouv.fr", "query": "sentinel", "read": 1, "with_hit": 1, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "data.cityofnewyork.us", "query": "suppressed", "read": 20, "with_hit": 0, "time": "2026-12-03T22:34:24+00:00"}
+{"source": "huggingface.co", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.ca.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.cms.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.texas.gov", "query": "data entry errors", "read": 1, "with_hit": 1, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.virginia.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "kaggle.com", "query": "known errors", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.gov.ie", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.wa.gov", "query": "duplicate records", "read": 7, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "huggingface.co", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "opendata.dk", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.gouv.fr", "query": "\"suppressed\"", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:25+00:00"}
+{"source": "data.cityofnewyork.us", "query": "redacted", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "open.canada.ca", "query": "known errors", "read": 15, "with_hit": 13, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.ca.gov", "query": "sentinel", "read": 8, "with_hit": 4, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.gov.au", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.virginia.gov", "query": "\"redacted\"", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.sfgov.org", "query": "duplicate records", "read": 6, "with_hit": 5, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "huggingface.co", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.gov.uk", "query": "reviewed", "read": 50, "with_hit": 4, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.gouv.fr", "query": "\"redacted\"", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "data.cityofnewyork.us", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:26+00:00"}
+{"source": "opendata.dk", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.virginia.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "open.canada.ca", "query": "duplicate records", "read": 3, "with_hit": 2, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.gov.ie", "query": "missing values", "read": 27, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.gov.au", "query": "suppressed", "read": 50, "with_hit": 17, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "kaggle.com", "query": "duplicate records", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.cms.gov", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "huggingface.co", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "zenodo.org", "query": "audited", "read": 50, "with_hit": 40, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.cityofnewyork.us", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.virginia.gov", "query": "\"data quality issues\"", "read": 5, "with_hit": 0, "time": "2026-12-03T22:34:27+00:00"}
+{"source": "data.sfgov.org", "query": "data entry errors", "read": 3, "with_hit": 2, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.ny.gov", "query": "duplicate records", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "opendata.dk", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "huggingface.co", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.gov.au", "query": "redacted", "read": 29, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.cdc.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.gov.ie", "query": "suppressed", "read": 11, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "open.canada.ca", "query": "data entry errors", "read": 50, "with_hit": 11, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.virginia.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:28+00:00"}
+{"source": "data.gouv.fr", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.ca.gov", "query": "\"suppressed\"", "read": 27, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.sfgov.org", "query": "missing values", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "huggingface.co", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "opendata.dk", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.texas.gov", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "kaggle.com", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.ca.gov", "query": "\"redacted\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.gov.au", "query": "placeholder", "read": 23, "with_hit": 3, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.gov.uk", "query": "known errors", "read": 27, "with_hit": 16, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.gov.ie", "query": "redacted", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:29+00:00"}
+{"source": "data.virginia.gov", "query": "\"errata\"", "read": 46, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.cms.gov", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.wa.gov", "query": "data entry errors", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "huggingface.co", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.cdc.gov", "query": "reviewed", "read": 33, "with_hit": 4, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.ca.gov", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.sfgov.org", "query": "suppressed", "read": 7, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.texas.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "opendata.dk", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.virginia.gov", "query": "\"duplicate records\"", "read": 1, "with_hit": 1, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "data.gov.ie", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:30+00:00"}
+{"source": "huggingface.co", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.gov.au", "query": "sentinel", "read": 50, "with_hit": 3, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "open.canada.ca", "query": "missing values", "read": 25, "with_hit": 1, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.cdc.gov", "query": "known errors", "read": 19, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.ca.gov", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "zenodo.org", "query": "curated", "read": 50, "with_hit": 30, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.wa.gov", "query": "missing values", "read": 9, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.virginia.gov", "query": "\"missing values\"", "read": 5, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "kaggle.com", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.gouv.fr", "query": "\"data quality issues\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.sfgov.org", "query": "redacted", "read": 12, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "data.texas.gov", "query": "redacted", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "huggingface.co", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:31+00:00"}
+{"source": "opendata.dk", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.ca.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.cdc.gov", "query": "duplicate records", "read": 1, "with_hit": 1, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.gov.au", "query": "\"suppressed\"", "read": 50, "with_hit": 17, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.virginia.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.gov.uk", "query": "duplicate records", "read": 50, "with_hit": 45, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.gov.ie", "query": "sentinel", "read": 22, "with_hit": 10, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.cms.gov", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "huggingface.co", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.ca.gov", "query": "\"errata\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.wa.gov", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:32+00:00"}
+{"source": "data.gouv.fr", "query": "\"known errors\"", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "opendata.dk", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "data.cdc.gov", "query": "data entry errors", "read": 7, "with_hit": 1, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "data.virginia.gov", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "huggingface.co", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "data.gov.au", "query": "\"redacted\"", "read": 29, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "data.ca.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "kaggle.com", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "data.gov.ie", "query": "\"suppressed\"", "read": 11, "with_hit": 0, "time": "2026-12-03T22:34:33+00:00"}
+{"source": "open.canada.ca", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.gouv.fr", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "huggingface.co", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "zenodo.org", "query": "reviewed", "read": 50, "with_hit": 11, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.ca.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "opendata.dk", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.virginia.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.cdc.gov", "query": "missing values", "read": 31, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.cms.gov", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.gov.au", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.gov.uk", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.gov.ie", "query": "\"redacted\"", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:34+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"suppressed\"", "read": 20, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "huggingface.co", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "data.gouv.fr", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "data.ca.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "open.canada.ca", "query": "redacted", "read": 18, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "data.ny.gov", "query": "data entry errors", "read": 4, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "data.virginia.gov", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "opendata.dk", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "huggingface.co", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:35+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"redacted\"", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "kaggle.com", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.gov.au", "query": "\"data quality issues\"", "read": 38, "with_hit": 14, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.gouv.fr", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.ca.gov", "query": "Centers for Medicare", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "open.canada.ca", "query": "placeholder", "read": 1, "with_hit": 1, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.gov.ie", "query": "\"not reported\"", "read": 15, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.virginia.gov", "query": "Census Bureau", "read": 50, "with_hit": 4, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "huggingface.co", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.texas.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.sfgov.org", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.ny.gov", "query": "missing values", "read": 19, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "opendata.dk", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:36+00:00"}
+{"source": "data.gouv.fr", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.cms.gov", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.ca.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 5, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "huggingface.co", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.virginia.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.sfgov.org", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.gov.uk", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.gov.au", "query": "\"known errors\"", "read": 50, "with_hit": 8, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "data.gov.ie", "query": "\"data quality issues\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:37+00:00"}
+{"source": "kaggle.com", "query": "placeholder", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "opendata.dk", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.wa.gov", "query": "redacted", "read": 34, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "huggingface.co", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.gouv.fr", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.ca.gov", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 4, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.virginia.gov", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"data quality issues\"", "read": 15, "with_hit": 1, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.sfgov.org", "query": "\"suppressed\"", "read": 7, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.gov.ie", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "data.wa.gov", "query": "placeholder", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "zenodo.org", "query": "known errors", "read": 50, "with_hit": 28, "time": "2026-12-03T22:34:38+00:00"}
+{"source": "huggingface.co", "query": "Eurostat", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "opendata.dk", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.gov.au", "query": "\"errata\"", "read": 50, "with_hit": 3, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.gouv.fr", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "open.canada.ca", "query": "sentinel", "read": 50, "with_hit": 19, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"known errors\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.virginia.gov", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.cms.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.ca.gov", "query": "Census Bureau", "read": 49, "with_hit": 8, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.sfgov.org", "query": "\"redacted\"", "read": 12, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.gov.ie", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:39+00:00"}
+{"source": "data.wa.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "kaggle.com", "query": "sentinel", "read": 50, "with_hit": 7, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.gov.uk", "query": "suppressed", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.gouv.fr", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.gov.au", "query": "\"duplicate records\"", "read": 22, "with_hit": 13, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "opendata.dk", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.virginia.gov", "query": "Office for National Statistics", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.ca.gov", "query": "National Center for Education Statistics", "read": 24, "with_hit": 7, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.gov.ie", "query": "\"duplicate records\"", "read": 3, "with_hit": 2, "time": "2026-12-03T22:34:40+00:00"}
+{"source": "data.sfgov.org", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.texas.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "open.canada.ca", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.ny.gov", "query": "suppressed", "read": 7, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.gouv.fr", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.wa.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.virginia.gov", "query": "Statistics Canada", "read": 12, "with_hit": 1, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"duplicate records\"", "read": 4, "with_hit": 1, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "opendata.dk", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "data.ca.gov", "query": "Health and Human Services", "read": 50, "with_hit": 3, "time": "2026-12-03T22:34:41+00:00"}
+{"source": "zenodo.org", "query": "duplicate records", "read": 50, "with_hit": 37, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.cms.gov", "query": "redacted", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.gov.ie", "query": "\"missing values\"", "read": 1, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.gov.au", "query": "\"missing values\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.texas.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.sfgov.org", "query": "\"data quality issues\"", "read": 6, "with_hit": 1, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.virginia.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "kaggle.com", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.ny.gov", "query": "redacted", "read": 4, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.gouv.fr", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "open.canada.ca", "query": "\"redacted\"", "read": 18, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.gov.uk", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "opendata.dk", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:42+00:00"}
+{"source": "data.cdc.gov", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"missing values\"", "read": 12, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.gov.ie", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.ca.gov", "query": "Department of Health", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.gov.au", "query": "\"incomplete records\"", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.ny.gov", "query": "placeholder", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.gouv.fr", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.cdc.gov", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:43+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"incomplete records\"", "read": 5, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "opendata.dk", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "data.cms.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "kaggle.com", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "open.canada.ca", "query": "\"not reported\"", "read": 13, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "data.gov.au", "query": "Centers for Medicare", "read": 21, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "data.ca.gov", "query": "Office for National Statistics", "read": 50, "with_hit": 9, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "data.gouv.fr", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:44+00:00"}
+{"source": "data.gov.uk", "query": "placeholder", "read": 4, "with_hit": 3, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "data.gov.ie", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "data.ca.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "open.canada.ca", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "data.gouv.fr", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "opendata.dk", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "data.ca.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:45+00:00"}
+{"source": "data.gov.au", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "open.canada.ca", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "data.gouv.fr", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "data.gov.ie", "query": "Centers for Disease Control", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "kaggle.com", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "data.cms.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:46+00:00"}
+{"source": "data.wa.gov", "query": "\"redacted\"", "read": 34, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "zenodo.org", "query": "data entry errors", "read": 50, "with_hit": 8, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "opendata.dk", "query": "Department of Health", "read": 15, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "open.canada.ca", "query": "\"errata\"", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "data.texas.gov", "query": "\"redacted\"", "read": 6, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "data.gov.ie", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "data.gov.au", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "data.gouv.fr", "query": "Eurostat", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:47+00:00"}
+{"source": "data.gov.uk", "query": "sentinel", "read": 50, "with_hit": 18, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.wa.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "open.canada.ca", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "opendata.dk", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.gov.ie", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "kaggle.com", "query": "\"data quality issues\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.cdc.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.texas.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:48+00:00"}
+{"source": "data.gov.au", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "data.cms.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "open.canada.ca", "query": "\"missing values\"", "read": 4, "with_hit": 0, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "opendata.dk", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "data.gov.ie", "query": "National Center for Education Statistics", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "data.cdc.gov", "query": "sentinel", "read": 2, "with_hit": 2, "time": "2026-12-03T22:34:49+00:00"}
+{"source": "data.texas.gov", "query": "\"data quality issues\"", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "kaggle.com", "query": "\"known errors\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "data.gov.au", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "open.canada.ca", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "data.gov.uk", "query": "\"suppressed\"", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "zenodo.org", "query": "missing values", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:50+00:00"}
+{"source": "opendata.dk", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.cdc.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.texas.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.gov.ie", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.gov.au", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.cms.gov", "query": "\"redacted\"", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "kaggle.com", "query": "\"errata\"", "read": 10, "with_hit": 0, "time": "2026-12-03T22:34:51+00:00"}
+{"source": "data.cdc.gov", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:52+00:00"}
+{"source": "data.sfgov.org", "query": "\"known errors\"", "read": 4, "with_hit": 3, "time": "2026-12-03T22:34:52+00:00"}
+{"source": "data.texas.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:52+00:00"}
+{"source": "open.canada.ca", "query": "Centers for Medicare", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:52+00:00"}
+{"source": "data.gov.ie", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.ny.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.texas.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.gov.au", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.cdc.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.gov.uk", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "kaggle.com", "query": "\"duplicate records\"", "read": 50, "with_hit": 1, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.wa.gov", "query": "\"data quality issues\"", "read": 5, "with_hit": 3, "time": "2026-12-03T22:34:53+00:00"}
+{"source": "data.texas.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:54+00:00"}
+{"source": "data.ny.gov", "query": "\"suppressed\"", "read": 7, "with_hit": 0, "time": "2026-12-03T22:34:54+00:00"}
+{"source": "data.cdc.gov", "query": "\"data quality issues\"", "read": 14, "with_hit": 0, "time": "2026-12-03T22:34:54+00:00"}
+{"source": "data.wa.gov", "query": "\"known errors\"", "read": 8, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.gov.ie", "query": "Office for National Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "zenodo.org", "query": "suppressed", "read": 50, "with_hit": 2, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.gov.au", "query": "Office for National Statistics", "read": 50, "with_hit": 5, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.cms.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "open.canada.ca", "query": "Centers for Disease Control", "read": 50, "with_hit": 31, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.ny.gov", "query": "\"redacted\"", "read": 4, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "kaggle.com", "query": "\"missing values\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.wa.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:55+00:00"}
+{"source": "data.gov.uk", "query": "\"not reported\"", "read": 12, "with_hit": 0, "time": "2026-12-03T22:34:56+00:00"}
+{"source": "data.gov.ie", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:56+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Centers for Disease Control", "read": 3, "with_hit": 0, "time": "2026-12-03T22:34:56+00:00"}
+{"source": "data.gov.au", "query": "Statistics Canada", "read": 50, "with_hit": 4, "time": "2026-12-03T22:34:56+00:00"}
+{"source": "data.gov.au", "query": "Eurostat", "read": 4, "with_hit": 1, "time": "2026-12-03T22:34:57+00:00"}
+{"source": "data.ny.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:57+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:57+00:00"}
+{"source": "data.cms.gov", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:57+00:00"}
+{"source": "kaggle.com", "query": "\"incomplete records\"", "read": 33, "with_hit": 0, "time": "2026-12-03T22:34:57+00:00"}
+{"source": "data.gov.ie", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-03T22:34:58+00:00"}
+{"source": "data.gov.uk", "query": "\"data quality issues\"", "read": 5, "with_hit": 0, "time": "2026-12-03T22:34:58+00:00"}
+{"source": "open.canada.ca", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 17, "time": "2026-12-03T22:34:58+00:00"}
+{"source": "data.sfgov.org", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:34:58+00:00"}
+{"source": "data.ny.gov", "query": "\"data quality issues\"", "read": 18, "with_hit": 0, "time": "2026-12-03T22:34:59+00:00"}
+{"source": "open.canada.ca", "query": "Census Bureau", "read": 18, "with_hit": 0, "time": "2026-12-03T22:34:59+00:00"}
+{"source": "data.cms.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:00+00:00"}
+{"source": "data.gov.uk", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:00+00:00"}
+{"source": "kaggle.com", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:00+00:00"}
+{"source": "zenodo.org", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:00+00:00"}
+{"source": "data.ny.gov", "query": "\"known errors\"", "read": 11, "with_hit": 0, "time": "2026-12-03T22:35:00+00:00"}
+{"source": "open.canada.ca", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:01+00:00"}
+{"source": "data.texas.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:01+00:00"}
+{"source": "data.ny.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:01+00:00"}
+{"source": "kaggle.com", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:02+00:00"}
+{"source": "data.cdc.gov", "query": "\"known errors\"", "read": 19, "with_hit": 0, "time": "2026-12-03T22:35:02+00:00"}
+{"source": "data.gov.uk", "query": "\"errata\"", "read": 3, "with_hit": 0, "time": "2026-12-03T22:35:02+00:00"}
+{"source": "data.cms.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:02+00:00"}
+{"source": "open.canada.ca", "query": "Health and Human Services", "read": 50, "with_hit": 1, "time": "2026-12-03T22:35:03+00:00"}
+{"source": "data.texas.gov", "query": "Centers for Medicare", "read": 4, "with_hit": 0, "time": "2026-12-03T22:35:03+00:00"}
+{"source": "zenodo.org", "query": "placeholder", "read": 50, "with_hit": 40, "time": "2026-12-03T22:35:03+00:00"}
+{"source": "data.cdc.gov", "query": "\"errata\"", "read": 43, "with_hit": 0, "time": "2026-12-03T22:35:04+00:00"}
+{"source": "data.wa.gov", "query": "\"duplicate records\"", "read": 7, "with_hit": 0, "time": "2026-12-03T22:35:04+00:00"}
+{"source": "kaggle.com", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:04+00:00"}
+{"source": "data.gov.uk", "query": "\"duplicate records\"", "read": 3, "with_hit": 3, "time": "2026-12-03T22:35:04+00:00"}
+{"source": "data.texas.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:05+00:00"}
+{"source": "open.canada.ca", "query": "Department of Health", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:05+00:00"}
+{"source": "data.cms.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:05+00:00"}
+{"source": "data.wa.gov", "query": "\"missing values\"", "read": 9, "with_hit": 0, "time": "2026-12-03T22:35:05+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Census Bureau", "read": 33, "with_hit": 2, "time": "2026-12-03T22:35:06+00:00"}
+{"source": "kaggle.com", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:06+00:00"}
+{"source": "zenodo.org", "query": "sentinel", "read": 50, "with_hit": 32, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "data.texas.gov", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "open.canada.ca", "query": "Office for National Statistics", "read": 50, "with_hit": 3, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "data.gov.uk", "query": "\"missing values\"", "read": 28, "with_hit": 0, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "data.cms.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "data.wa.gov", "query": "\"incomplete records\"", "read": 33, "with_hit": 21, "time": "2026-12-03T22:35:07+00:00"}
+{"source": "kaggle.com", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:08+00:00"}
+{"source": "open.canada.ca", "query": "Statistics Canada", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:08+00:00"}
+{"source": "data.texas.gov", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:09+00:00"}
+{"source": "data.sfgov.org", "query": "\"duplicate records\"", "read": 6, "with_hit": 5, "time": "2026-12-03T22:35:09+00:00"}
+{"source": "data.gov.uk", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:09+00:00"}
+{"source": "open.canada.ca", "query": "Eurostat", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:09+00:00"}
+{"source": "data.cms.gov", "query": "\"incomplete records\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:10+00:00"}
+{"source": "data.sfgov.org", "query": "\"missing values\"", "read": 3, "with_hit": 0, "time": "2026-12-03T22:35:10+00:00"}
+{"source": "data.ny.gov", "query": "\"duplicate records\"", "read": 2, "with_hit": 0, "time": "2026-12-03T22:35:10+00:00"}
+{"source": "kaggle.com", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:11+00:00"}
+{"source": "zenodo.org", "query": "\"suppressed\"", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:11+00:00"}
+{"source": "data.texas.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:11+00:00"}
+{"source": "data.gov.uk", "query": "Centers for Medicare", "read": 50, "with_hit": 4, "time": "2026-12-03T22:35:12+00:00"}
+{"source": "data.ny.gov", "query": "\"missing values\"", "read": 19, "with_hit": 0, "time": "2026-12-03T22:35:12+00:00"}
+{"source": "data.cms.gov", "query": "Centers for Medicare", "read": 14, "with_hit": 0, "time": "2026-12-03T22:35:13+00:00"}
+{"source": "data.cdc.gov", "query": "\"duplicate records\"", "read": 1, "with_hit": 1, "time": "2026-12-03T22:35:13+00:00"}
+{"source": "data.sfgov.org", "query": "\"incomplete records\"", "read": 7, "with_hit": 0, "time": "2026-12-03T22:35:13+00:00"}
+{"source": "kaggle.com", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:13+00:00"}
+{"source": "data.sfgov.org", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:14+00:00"}
+{"source": "data.texas.gov", "query": "Health and Human Services", "read": 13, "with_hit": 2, "time": "2026-12-03T22:35:14+00:00"}
+{"source": "data.gov.uk", "query": "Centers for Disease Control", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:14+00:00"}
+{"source": "zenodo.org", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:15+00:00"}
+{"source": "kaggle.com", "query": "Office for National Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:15+00:00"}
+{"source": "data.cms.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:15+00:00"}
+{"source": "data.cityofnewyork.us", "query": "National Center for Education Statistics", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:15+00:00"}
+{"source": "data.sfgov.org", "query": "Centers for Disease Control", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:16+00:00"}
+{"source": "data.texas.gov", "query": "Department of Health", "read": 36, "with_hit": 4, "time": "2026-12-03T22:35:16+00:00"}
+{"source": "data.gov.uk", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:17+00:00"}
+{"source": "data.wa.gov", "query": "Centers for Medicare", "read": 3, "with_hit": 0, "time": "2026-12-03T22:35:17+00:00"}
+{"source": "kaggle.com", "query": "Statistics Canada", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:17+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Health and Human Services", "read": 22, "with_hit": 9, "time": "2026-12-03T22:35:18+00:00"}
+{"source": "data.cms.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:18+00:00"}
+{"source": "data.texas.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:18+00:00"}
+{"source": "data.wa.gov", "query": "Centers for Disease Control", "read": 2, "with_hit": 0, "time": "2026-12-03T22:35:18+00:00"}
+{"source": "data.gov.uk", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:19+00:00"}
+{"source": "data.texas.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:19+00:00"}
+{"source": "zenodo.org", "query": "\"not reported\"", "read": 50, "with_hit": 1, "time": "2026-12-03T22:35:19+00:00"}
+{"source": "kaggle.com", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:19+00:00"}
+{"source": "data.cms.gov", "query": "Census Bureau", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:21+00:00"}
+{"source": "data.texas.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:21+00:00"}
+{"source": "data.ny.gov", "query": "\"incomplete records\"", "read": 5, "with_hit": 0, "time": "2026-12-03T22:35:21+00:00"}
+{"source": "data.gov.uk", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:21+00:00"}
+{"source": "data.ny.gov", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:23+00:00"}
+{"source": "data.cms.gov", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:23+00:00"}
+{"source": "zenodo.org", "query": "\"data quality issues\"", "read": 41, "with_hit": 12, "time": "2026-12-03T22:35:23+00:00"}
+{"source": "data.sfgov.org", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:24+00:00"}
+{"source": "data.cdc.gov", "query": "\"missing values\"", "read": 31, "with_hit": 0, "time": "2026-12-03T22:35:24+00:00"}
+{"source": "data.gov.uk", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:24+00:00"}
+{"source": "data.sfgov.org", "query": "Census Bureau", "read": 10, "with_hit": 0, "time": "2026-12-03T22:35:25+00:00"}
+{"source": "data.cms.gov", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:25+00:00"}
+{"source": "data.cdc.gov", "query": "\"incomplete records\"", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:26+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Department of Health", "read": 50, "with_hit": 4, "time": "2026-12-03T22:35:26+00:00"}
+{"source": "data.wa.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:26+00:00"}
+{"source": "zenodo.org", "query": "\"known errors\"", "read": 6, "with_hit": 6, "time": "2026-12-03T22:35:26+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Office for National Statistics", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:27+00:00"}
+{"source": "data.wa.gov", "query": "Census Bureau", "read": 7, "with_hit": 0, "time": "2026-12-03T22:35:27+00:00"}
+{"source": "data.gov.uk", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:27+00:00"}
+{"source": "data.cms.gov", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:28+00:00"}
+{"source": "data.wa.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 3, "time": "2026-12-03T22:35:28+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:29+00:00"}
+{"source": "data.gov.uk", "query": "Office for National Statistics", "read": 50, "with_hit": 2, "time": "2026-12-03T22:35:30+00:00"}
+{"source": "zenodo.org", "query": "\"errata\"", "read": 50, "with_hit": 4, "time": "2026-12-03T22:35:30+00:00"}
+{"source": "data.wa.gov", "query": "Health and Human Services", "read": 6, "with_hit": 0, "time": "2026-12-03T22:35:30+00:00"}
+{"source": "data.cms.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:31+00:00"}
+{"source": "data.gov.uk", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:32+00:00"}
+{"source": "data.ny.gov", "query": "Centers for Disease Control", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:32+00:00"}
+{"source": "data.wa.gov", "query": "Department of Health", "read": 47, "with_hit": 1, "time": "2026-12-03T22:35:32+00:00"}
+{"source": "data.sfgov.org", "query": "National Center for Education Statistics", "read": 14, "with_hit": 1, "time": "2026-12-03T22:35:32+00:00"}
+{"source": "data.cdc.gov", "query": "Centers for Medicare", "read": 31, "with_hit": 9, "time": "2026-12-03T22:35:33+00:00"}
+{"source": "data.cms.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:33+00:00"}
+{"source": "data.ny.gov", "query": "Bureau of Labor Statistics", "read": 11, "with_hit": 0, "time": "2026-12-03T22:35:33+00:00"}
+{"source": "data.sfgov.org", "query": "Health and Human Services", "read": 2, "with_hit": 0, "time": "2026-12-03T22:35:33+00:00"}
+{"source": "zenodo.org", "query": "\"duplicate records\"", "read": 50, "with_hit": 49, "time": "2026-12-03T22:35:34+00:00"}
+{"source": "data.cdc.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 1, "time": "2026-12-03T22:35:34+00:00"}
+{"source": "data.gov.uk", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:35+00:00"}
+{"source": "data.sfgov.org", "query": "Department of Health", "read": 50, "with_hit": 10, "time": "2026-12-03T22:35:35+00:00"}
+{"source": "data.cms.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:35+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:35+00:00"}
+{"source": "zenodo.org", "query": "\"missing values\"", "read": 50, "with_hit": 1, "time": "2026-12-03T22:35:37+00:00"}
+{"source": "data.wa.gov", "query": "Office for National Statistics", "read": 2, "with_hit": 0, "time": "2026-12-03T22:35:39+00:00"}
+{"source": "data.wa.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:40+00:00"}
+{"source": "data.ny.gov", "query": "Census Bureau", "read": 17, "with_hit": 0, "time": "2026-12-03T22:35:41+00:00"}
+{"source": "data.sfgov.org", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:42+00:00"}
+{"source": "data.cdc.gov", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-03T22:35:42+00:00"}
+{"source": "data.ny.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 3, "time": "2026-12-03T22:35:43+00:00"}
+{"source": "data.sfgov.org", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:43+00:00"}
+{"source": "data.cdc.gov", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:44+00:00"}
+{"source": "data.wa.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:47+00:00"}
+{"source": "data.sfgov.org", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:35:50+00:00"}
+{"source": "data.ny.gov", "query": "Health and Human Services", "read": 37, "with_hit": 0, "time": "2026-12-03T22:35:50+00:00"}
+{"source": "data.cdc.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-03T22:35:52+00:00"}
+{"source": "data.cdc.gov", "query": "Health and Human Services", "read": 40, "with_hit": 8, "time": "2026-12-03T22:35:54+00:00"}
+{"source": "data.cdc.gov", "query": "Department of Health", "read": 50, "with_hit": 3, "time": "2026-12-03T22:35:55+00:00"}
+{"source": "data.ny.gov", "query": "Department of Health", "read": 45, "with_hit": 2, "time": "2026-12-03T22:35:58+00:00"}
+{"source": "data.ny.gov", "query": "Office for National Statistics", "read": 5, "with_hit": 0, "time": "2026-12-03T22:35:59+00:00"}
+{"source": "data.ny.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:36:00+00:00"}
+{"source": "data.cdc.gov", "query": "Office for National Statistics", "read": 29, "with_hit": 0, "time": "2026-12-03T22:36:01+00:00"}
+{"source": "data.cdc.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-03T22:36:02+00:00"}
+{"source": "data.cdc.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:36:03+00:00"}
+{"source": "data.ny.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-03T22:36:06+00:00"}
+{"source": "zenodo.org", "query": "\"incomplete records\"", "read": 21, "with_hit": 5, "time": "2026-12-03T22:36:10+00:00"}
+{"source": "zenodo.org", "query": "Centers for Medicare", "read": 50, "with_hit": 8, "time": "2026-12-03T22:36:16+00:00"}
+{"source": "zenodo.org", "query": "Centers for Disease Control", "read": 50, "with_hit": 11, "time": "2026-12-03T22:36:19+00:00"}
+{"source": "zenodo.org", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 5, "time": "2026-12-03T22:36:24+00:00"}
+{"source": "zenodo.org", "query": "Census Bureau", "read": 50, "with_hit": 6, "time": "2026-12-03T22:36:27+00:00"}
+{"source": "zenodo.org", "query": "National Center for Education Statistics", "read": 50, "with_hit": 9, "time": "2026-12-03T22:36:31+00:00"}
+{"source": "zenodo.org", "query": "Health and Human Services", "read": 50, "with_hit": 7, "time": "2026-12-03T22:36:35+00:00"}
+{"source": "zenodo.org", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-03T22:36:41+00:00"}
+{"source": "zenodo.org", "query": "Office for National Statistics", "read": 50, "with_hit": 3, "time": "2026-12-03T22:36:46+00:00"}
+{"source": "zenodo.org", "query": "Statistics Canada", "read": 50, "with_hit": 33, "time": "2026-12-03T22:36:49+00:00"}
+{"source": "zenodo.org", "query": "Eurostat", "read": 50, "with_hit": 6, "time": "2026-12-03T22:36:53+00:00"}

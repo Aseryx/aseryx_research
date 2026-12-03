@@ -1,0 +1,751 @@
+{"type": "not_recorded", "key": "data.cdc.gov:hrdz-jaxc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:3371780", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.texas.gov:b3nn-gwnk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14177823", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:azmd-939x", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:4g6p-3ed6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15346340", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.ca.gov:adopt-a-highway-aah-all-other-locations", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:50d3a14e-9311-4e91-bd6e-a7ff2ad70532", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV)"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/kaggle-grandmaster-tabular-hyperparameters-zoo", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:xbn6-ssme", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:ryleymcconkey/ml-turbulence-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.ca.gov:joshua-tree-range-california-ds3020", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:x9gk-5huc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:pb4z-432k", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:mc73-t4fs", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:gb4e-yj24", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14204175", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:18967567", "reason": "read against the labelling rules: auto_label: ambiguous dirty tags ['E', 'G']"}
+{"type": "not_recorded", "key": "zenodo.org:18813629", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:5e976319-9769-4f77-aab9-d170e0131efe", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:wcwi-x3uk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21805177", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:unemployment", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.texas.gov:4zvn-snz8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19047974", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv16022-aranporcupine-nephrops-under-water-tv-uwtv-survey-2016", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:hi6h-neyh", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:759d-qk63", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rhwp-grxi", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21778718", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:btm4-e4ak", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21465629", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rdng-ki53", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-05-dunmore-east-tide-gauge-co-waterford-ireland-2012-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.wa.gov:jpfc-mfcm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:7dac1fec-93fc-11ea-a132-f48c505b2a29", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2015-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:7yc5-fec2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:7rci-qmm9", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22694220", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:mbss-ruju", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:xvdv-hq7x", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-12-roonagh-pier-tide-guage-co-mayo-ireland-2016-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:qhc5-mubk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:kp49-9dp8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:4ueh-89p9", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24711881", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:d2ef-idww", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:i07_wellreportstatsbysection", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:8hzs-zshh", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:unaissait/curated-chest-xray-image-dataset-for-covid19", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:29km-avyc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:fj6i-3v3k", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-07-galway-port-tide-gauge-co-galway-ireland-2006-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:9d7ff914-bf17-4314-8a0e-63e9be022220", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24680994", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vbim-akqf", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23298982", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:chimwemwesinyinza/kalulushi-municipal-council-zambia-open-data", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.ca.gov:solar-footprints-in-california", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:death-profiles-by-county", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.wa.gov:7ns5-h7wk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2011-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:y4ut-ybj7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:nfpa-mg4g", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:kkix-nh4v", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:6wcu-cfa3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:82ci-krud", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:mr4u-abm2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:d4jk-jw33", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:u3nh-2phm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:river-otters-high-mountain-lakes-ds8131", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22724676", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:p48c-iqtu", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:usharengaraju/coursera-ipo-tweets", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:45b4-9j7u", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:7873-6w4v", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:zt9s-n5aj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7838663", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24147362", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:tfu6-pjxh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:higher-education-student-statistics-uk-2024-25", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-06-kilrush-lough-tide-gauge-co-clare-ireland-2016-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:atyy-2rrv", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:ab36a4ab-9b69-49b1-8be6-6faa3f0d0c67", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:bw3b-karf", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24690522", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:q85u-gmyc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:e718cfd5-206f-44c0-b8bb-ebe475a578f4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:a345-26ab", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vqyf-z2g3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:2af751e7-79f9-4da8-9b45-14688818dca3", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:cqhz-kkvd", "reason": "under 100 rows (the portal page figure is 85)"}
+{"type": "not_recorded", "key": "zenodo.org:19777659", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:imsparsh/musicnet-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:23128990", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20411711", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:xaa3-fatk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:u9k7-x2z3", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-18-sligo-rosses-point-tide-gauge-co-sligo-ireland-2008-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2024-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:geothermal-resource-potential-by-field", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rgnm-fkqb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23649280", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:10635012", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:4656117", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:cdfw-facilities-ds30761", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:6h77-yxi3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24422514", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4656021", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:a215afd0-cc2e-4414-adc9-c610a74b4d95", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:76vv-a7x8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2009-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:fztq-uwup", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-pancreatic-cancer-audit-state-of-the-nation-report-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:1b36a356-defd-4813-acea-47bc3abd859b", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bgiq-btw8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:nxjg-bhem", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:national-tide-gauge-network-intgn-21-aranmore-island-pier-tide-gauge-co-donegal-ireland-2008-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:reported-retained-annual-catch-from-commonwealth-fisheries-logbooks", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7317517", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-19-ballyglass-pier-tide-gauge-co-mayo-ireland-2008-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:kunalgp/top-1000-most-played-spotify-songs-of-all-time", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.au:pedestrian-counting-system-past-hour-counts-per-minute1", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:6ucq-tfej", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:e2d5-ggg7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wz6d-d3jb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:b1f61b7e-4ba6-4244-bc79-c1174f2f92cd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:10818023", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:1303036", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:268432", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:melbourne-pedestrian-counting-system-past-hour-counts-per-minute", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:non-state-school-audit-information", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "huggingface.co:LiteFold/RetroEnv-Curated", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:62d6-pm5i", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23044885", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:18715282", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JPG, MD, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23166891", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:77eeadf4-0c19-48bf-a47a-fa9eef01f409", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14617243", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ycfm-qijh", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "zenodo.org:22705289", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:ugqd-j3dx", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces17", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:waxm-p5qv", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:xni9-ncns", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14578383", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:5122232", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:8d4c1f24-c6b3-4a5a-8e20-00f487e27af8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-oak-grove-san-diego-county-2011-ds712", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24138959", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:q2dj-esu7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:licensed-bed-classification-and-designations-trends", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:california-fish-passage-assessment-database-ds69", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:gauravkumar2525/zomato-restaurant-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:2pmj-y4p4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:d4v7-r7ct", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:kn79-hsxy", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vdzy-6i9v", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21865211", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:nie4-bv6q", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:jgk8-6dpn", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hm3s-vk7u", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22105839", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24694610", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:18891399", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:southern-sea-otter-stranding-database", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:burrishoole-catchment-river-water-level", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128884", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.wa.gov:r3cb-bb5k", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22043301", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.ca.gov:ca-urban-retail-water-system-water-loss-annual-loss-audit-data", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22850960", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hk9y-quqm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21862974", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:monthly-summary-reports-of-selected-california-reportable-diseases", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:zeeshier/student-admission-records", "reason": "read against the labelling rules: auto_label: ambiguous dirty tags ['E', 'G']"}
+{"type": "not_recorded", "key": "open.canada.ca:584f2b1f-180b-4150-961d-14b80533d392", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:art3mis/chembl22", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:24563183", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcaselgd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vq7a-fvin", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15345571", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.cdc.gov:6ie8-bpiy", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15871723", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:2613651", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9976-4iqj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:92fd75b3-cd3d-4e2d-add0-c8c71a3a375d", "reason": "excluded: already used (id named in SOURCES.md, a corpus record or a registration)"}
+{"type": "not_recorded", "key": "data.cdc.gov:nr4s-juj3", "reason": "under 100 rows (the portal page figure is 29)"}
+{"type": "not_recorded", "key": "data.cdc.gov:wzwe-859x", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:AnonymNeurIPS2026submission/TruthfulQA-Audited", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:iu3b-5ngj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-garrapata-state-park-ds2945", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/kaggle-grandmaster-winning-solutions-2015-2026", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:3999420", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-21-aranmore-island-tide-gauge-co-donegal-ireland-2008-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:rosswade/santa-2026-elf-calculator-proved", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.ca.gov:economically-significant-sites-ospr-ds3561", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:d2rk-yvas", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3qs9-qnbs", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:01867404-ba2a-470e-94b7-0604607cfa30", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:kivi-tmb3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24703162", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:2ae46860-f82a-4127-bb1f-b02e36ef6a70", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:18174058", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:4n6u-rqyh", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:v2g4-wqg2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:6606950", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22870279", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:7430106", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bwhw-9jek", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:Ridham115/indian-scam-sms-synthetic-audited", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:224dfbe8-8f87-453c-9661-bf67967e55db", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:8yup-c35n", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rcdh-n3ej", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2023-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:x4sg-2jca", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:g3c9-wbme", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22310769", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:seuz-s2cv", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:ballycotton-cocork-ireland-sea-surface-temperature-data-2010-", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:muep-c3qd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2018-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4656756", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9y49-tura", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23867804", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:8e33f524-988f-494d-8602-b60c6ee90d87", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22701098", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13ii", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23619311", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:junicus/gemma4-31b-rollout-corpus", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:20167930", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:sixg-saap", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:paperxd/cleaned-life-expectancy-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:7329866", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "open.canada.ca:fadfb984-da1e-464d-afae-c8b60da2f65f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:83tt-3c36", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:9759b79f-5636-4f0a-b8b2-d47f37e32633", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:7dk4-g6vg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:85eaed08-de08-41f5-ac2b-16a046b7158e", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14617176", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:nsw-estuary-water-quality-data-compilation-soc-201034494", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:6809070", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-03-wexford-harbour-tide-gauge-co-wexford-ireland-2007-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23535041", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:21843221", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hwyy-s2tt", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ksfb-ug5d", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:w46e-8kr3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:mcdp-77g7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:malin-head-sea-surface-temperature-data-collection-from-1958-to-near-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-buncrana-pier-tide-gauge-co-donegal-ireland-2024-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:fish-and-game-division-8-districts-fish-and-game-code-11000-ds3417", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:ahsanneural/rare-neurological-diseases-mri-curated-edition", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "kaggle.com:dhruvildave/spotify-charts", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:779ea77a-0ad1-42f2-853e-833e1cbb9a13", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "data.sfgov.org:8gtc-pjc6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17626537", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:23106441", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:11541211", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:15852130", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:6tk5-h85s", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24762331", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XML, ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4656091", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:bhau-5xgs", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:roysouravcu/forbes-billionaires-of-2021", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:23343762", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:saketk511/1500-north-american-resturants", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "kaggle.com:davidwallach/financial-tweets", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.ie:ce15009-querci-quantifying-environmental-controls-on-cold-water-coral-reef-growth-survey", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:osamahosamabdellatif/high-quality-invoice-images-for-ocr", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "kaggle.com:mucahiddemircan/real-and-fake-news-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:19816685", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:muzy-jte6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:b6sy-qq3u", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:8120048", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vmmu-wj3w", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hc4f-j6nb", "reason": "under 100 rows (the portal page figure is 93)"}
+{"type": "not_recorded", "key": "data.sfgov.org:pyt2-uhqw", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20381044", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.ca.gov:california-fire-perimeters-all", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:58ec1dc1-f225-4290-b6d7-a26ad19b528b", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:cpem-dkkm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:logboatrecord-ni", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOJSON, ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:en3s-hzsr", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:thir-stei", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:projecte-aina/cv17_es_other_automatically_verified", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:647a-wjd2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23862174", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-lgd-level", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2010-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ex65-qa8z", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3svv-v5nh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:dariushafshar/squares-in-squares-certified-packings", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:at7e-uhkc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ircd-wk4g", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:c97954e2-0146-4cdd-afc5-f91250e126fd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:j32a-sa6u", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vsak-wrfu", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:rish-national-tide-gauge-network-intgn-19-ballyglass-harbour-tide-gauge-co-mayo-ireland-2008-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:14472861", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24529880", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "huggingface.co:bhavya2910/indian-scam-sms-synthetic-audited", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:fa84a70f-03ad-4946-b0f8-a3b481dd5248", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23651756", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24330229", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:a6kg-wufg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:nmdn-2xuz", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15257565", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CKPT, TAR, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:10655312", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "zenodo.org:13693256", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:20134864", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:w79a-dgrh", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19627517", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2016-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv16024-aran-grounds-celtic-sea-nephrops-uwtv-leg-1-survey", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:dau3-4s8f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:2qxe-cmv4", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:rsgh-akpg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9kbf-icdi", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:nephrops-nephrops-norvegicus-underwater-tv-surveys-ireland-2002-present", "reason": "excluded: already used (id named in SOURCES.md, a corpus record or a registration)"}
+{"type": "not_recorded", "key": "zenodo.org:22641742", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CFF, GZ, MD, PDF)"}
+{"type": "not_recorded", "key": "data.texas.gov:v6dz-uadb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21415886", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv17018-celtic-sea-nephrops-underwater-tv-uwtv-survey", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:y2iy-8irm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:qf2u-z2br", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:pwn4-m3yp", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:5122101", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2021", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:y4ft-s73h", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:7gnu-j6js", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:n8mc-b4w4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:ruchi798/data-science-tweets", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:3ts8-hsrw", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:q8j9-sue7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4654722", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.ca.gov:respondents-indicating-at-least-1-type-of-adverse-childhood-experience-lghc-indicator-archived", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:gabrieldejesus/labadain-30k-plus-tetun", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:ttik-xitn", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17007637", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, TXT, ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:c43fd28d-3288-4ad2-87f1-a95abac706b8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ny.gov:6vh9-pjsr", "reason": "under 100 rows (the portal page figure is 67)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8ujr-b4gc", "reason": "under 100 rows (the portal page figure is 67)"}
+{"type": "not_recorded", "key": "zenodo.org:22710827", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:39z2-9zu6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:nihpi-verified-sales-by-propertytype", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ci7c-73kg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:ejrc-vnwu", "reason": "under 100 rows (the portal page figure is 40)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-great-valley-ecoregion-ds2632", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:alexchilton/santa-2026-rudolph-programs", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm01", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:l-site-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3rge-nu2a", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:922w-z7da", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:10054223", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:use-of-dogs-for-pursuit-take-of-mammals-title-14-section-265-ds438", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:86e4ae14-c9fb-409a-b758-20b2390e894f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17983516", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rnah-xd9n", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128872", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:queensland-subterranean-aquatic-fauna-database", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:zhurunda/santa-2026-verified-frontier-programs", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:16926533", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.sfgov.org:nwes-mmgh", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:public-hospital-redesign-and-incentives-in-medi-cal-prime-program-demonstration-year-11-demonst", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:howsmyflattening/covid19-challenges", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-14-ballycotton-harbour-tide-gauge-co-cork-ireland-2010-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:smka-gz6w", "reason": "under 100 rows (the portal page figure is 5)"}
+{"type": "not_recorded", "key": "kaggle.com:jayangupta00/biomedical-oncology-literature", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:statewide-death-profiles", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-14-ballycotton-tide-gauge-co-cork-ireland-2010-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:shafi09/iphoneblur", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "kaggle.com:youneseloiarm/comex-gold-futures-dataset-gc-contract", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:22696052", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: M, MD, PNG, ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:x8ni-jytx", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24536980", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:atlantic-marine-energy-test-site-amets-area", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20247946", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3nij-2pw6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:xkb8-kh2a", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24525114", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:c8as-e7h6", "reason": "under 100 rows (the portal page figure is 94)"}
+{"type": "not_recorded", "key": "data.texas.gov:fptj-ua8d", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4663809", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3nnm-4jni", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9k8a-cbgx", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:e-head-met-ocean-buoy-quality-controlled-data-sbe37-sensor-temperature-salinity-and-oxygen-2018-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24587492", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9dzk-mvmi", "reason": "under 100 rows (the portal page figure is 28)"}
+{"type": "not_recorded", "key": "open.canada.ca:2364749d-70a0-4874-956d-a636401ac5a6", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GPKG, OTHER, PDF, XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:7xvh-y5vh", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:h3kf-bqpq", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:road-condition-survey-2023-2024", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-hm07", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:jr4g-zdpg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:046e01e0-8f38-44c3-a541-e868b7761915", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, XML, ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:vedauv/global-retail-and-e-commerce-product-price", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:vmy5-jctb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17049285", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:n3mp-t5uj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-20-killybegs-port-tide-gauge-co-donegal-ireland-2007-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:mwkk-wzmy", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ppmd-3u54", "reason": "read against the labelling rules: auto_label: ambiguous dirty tags ['G', 'S']"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces14", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:5e7acd31-b242-4f09-8a64-000af872d68f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:turkikhalidalshuaibi/haris-weapon-detection-dataset-curated", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "huggingface.co:databounty-io/regex-pattern-generation-with-verified-match-sets-cmskdvm7", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:8bda-nhxv", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.wa.gov:u9in-9mwd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21923879", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21459686", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23386613", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8vk5-fzts", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:mxqn-36ks", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:uw7a-a5t8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:beraterolelk/arc-agi-5000-synthetic-reasoning-tasks", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:kebt-3t25", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces16", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24084572", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PSV, PY, TXT, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:23190133", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:nudratabbas/hospital-records-for-data-cleaning-medium", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:av7e-ktvq", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:riparian-area-raptors-sierra-nevada-foothills-ds294", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:accessible-parking-pay-display-_fcc", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:acme-vg9e", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:drinking-water-public-water-system-number-of-service-connections-service-connection-type", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-03-wexford-town-tide-gauge-co-wexford-ireland-2007-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:53g5-jf7x", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:82nv-dn3y", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:koala-hospital-data", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23260540", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:23299932", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:consolidated-exposures-immediate-risk-basis-foreign-claims-by-country", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "data.sfgov.org:uzd4-f6yf", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:jjdaguirre/forbes-billionaires-2022", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:3m2r-fh4s", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ju63-2fep", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-napa-county-update-2016-ds28991", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:m26n-jhf2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:3250828", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:g6fu-zp23", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21233963", "reason": "read against the labelling rules: auto_label: ambiguous dirty tags ['E', 'G']"}
+{"type": "not_recorded", "key": "data.cdc.gov:phwv-i65c", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128992", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:robsonger/github-curated-topics", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:kgpb-mxxd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:saadatkhalid/cyber-security-attacks-cleaned", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2014-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24000301", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:j7i3-u9ke", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:mhmashuk/fifa-world-cup-0226-match-player-and-team-stat", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:uxwq-vny5", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:bfhx-j6n5", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:nsw-bellinger-river-health-program-2017-2020-dpie-science-water-quality-and-macroinvertebrate-d", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, XLS, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:financekim/curated-cxr-report-generation-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:502da2ef-bffa-4d9b-9e9c-a7425ff3c594", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:xy7w-35q7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128863", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdisaa", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19725212", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rtjs-ain8", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:8034265", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ny.gov:cif3-ww3e", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:a74878c6-19a7-44f1-90e3-5884800870ee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7741926", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:6kf3-4udg", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7556172", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:tfcp-ufzp", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:vivekrathi055/sentiment-analysis-on-financial-tweets", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:9b4355d0-fcbe-481c-bddd-3c52ade88ec7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:d6p8-wqjm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:imageomics/Curated_GoldStandard_Hoyal_Cuthill", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:7425539", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15496450", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.sfgov.org:m48z-6ji4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:reported-annual-fishing-effort-from-commonwealth-fisheries-logbooks", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:rate-of-return-for-fiscal-years-2002-03-to-2015-16", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:u4vw-xsmf", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:b9c89625-d7dc-43fd-b5f0-d993c3f8a35f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:18871290", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-05-dunmore-east-harbour-tide-gauge-co-waterford-ireland-2012-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15522411", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: TXT)"}
+{"type": "not_recorded", "key": "data.gov.au:198900d5-0d06-4bd0-832b-e30a7c4e8873", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcaseaa", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24754619", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XML, ZIP)"}
+{"type": "not_recorded", "key": "data.ca.gov:medi-cal-providers-fee-for-service", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-woodland-bat-survey-verified-bat-activity", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:akhilnathreddy/qm9-curated", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:wrrd-u9wx", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:youneseloiarm/nymex-crude-oil-futures-dataset-cl-contract", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:hbbg-vj7f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:provider-suspended-and-ineligible-list-si-list", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2012-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-annual-descriptive-house-price-statistics-electoral-ward-level", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24592260", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-02-howth-harbour-tide-gauge-co-dublin-ireland-2017-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:dwqk-w36f", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24434093", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:24439972", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.ca.gov:california-land-ownership-public", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22818527", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:jerzydziewierz/bee-vs-wasp", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:4b595b87-ad3f-438c-8310-c3d545be1aee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:3373693", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23943494", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: IPYNB, MD, PDF, TAR, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:18297683", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24096530", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:i17_delta_levees_centerlines_2007", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:amiteshpatra07/cattle-dataset-pig-sheep-cow-horse", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.texas.gov:cdyv-s5d7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:8a1c5bbe-05aa-4808-bcaf-179b2b09b8a0", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: HTML, PDF, WMS, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:22737074", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:california-fire-perimeters-1950", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4009497", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24417375", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:gvsb-yw6g", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-great-valley-compilation-ds3231", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19861333", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GZ)"}
+{"type": "not_recorded", "key": "data.cdc.gov:5c6r-xi2t", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ngaa-n8ir", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:5248308", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cdc.gov:chmz-4uae", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdislgd", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:5fyu-rtk3", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9axm-gjt8", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:himelsarder/retail-product-dataset-with-missing-values", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:42jj-z7fa", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:consolidated-exposures-immediate-risk-basis-international-claims-by-country", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "data.cdc.gov:6uy5-4d9d", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:gnap-fj3t", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:fx53-jkka", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-17-inishmore-tide-gauge-co-galway-ireland-2007-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:waalbannyantudre/hate-speech-detection-curated-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-mojave-desert-national-preserve-ds3128", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:nudratabbas/real-world-retail-data-for-data-cleaning-easy", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:7635138", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2017-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24055896", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MD, ZIP)"}
+{"type": "not_recorded", "key": "data.ca.gov:i07_wellcompletionreports", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:a3fc35bd-6ff9-44af-875a-ee2f957f5b93", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:nr42-fsyk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:i6ej-9eac", "reason": "under 100 rows (the portal page figure is 72)"}
+{"type": "not_recorded", "key": "data.cdc.gov:8ezu-y38w", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:xkkf-xrst", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:nio-organogram-of-staff-roles-salaries-june", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ezfr-g6hf", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:pay-and-display-fees_areas_2026_fcc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24297110", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:haidang2405/senseshift-rl-real-world-active-sensing", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:17507332", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20769836", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:akn2-qxic", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:well-completion-reports", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:hrideshkedia/labor-force-and-earnings-by-educational-attainment", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:eanj-9nie", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:northern-ireland-planning-statistics-annual-dataset", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24225551", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:kuw6-zcm2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vuhn-dxkt", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hkr7-mcee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:3apk-4u4f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:ukww-au2k", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:fyv2-xffj", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9x7v-wy9u", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21501632", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PARQUET, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:23735695", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:05e851cf-57a5-4127-948a-1b41732d538c", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:20781567", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.uk:kpi-ces13i", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:11228628", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c6ph-pcpz", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17187663", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:8d49698f-40f9-40da-b097-a3f4c90adf5a", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: GEOTIF, PDF, TXT)"}
+{"type": "not_recorded", "key": "data.sfgov.org:wg3w-h783", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:lashagoch/life-expectancy-who-updated", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "kaggle.com:irakozekelly/crop-pest-and-disease-dataset", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:20388990", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:br6q-ssj3", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:-national-tide-gauge-network-intgn-15-castletownbere-harbour-tide-gauge-co-cork-ireland-2006-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:59ju-ara6", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:discipline-audits", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLS)"}
+{"type": "not_recorded", "key": "data.cdc.gov:tzyy-aayg", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:12568603", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.wa.gov:adqc-mmw7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:kpbd-vsd5", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:493966f9-f683-4e56-8fa6-8799999c00bd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:pcosgenaudit/pcosgen-deduplicated", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.ca.gov:recent-large-fire-perimeters-gt-5000-acres", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7556162", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:vmgc-uspy", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c7ru-d68s", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rbrz-y4zd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:nk7g-qeep", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23932849", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PDF, ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:dfv3-jzjw", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:2a5f-5ryi", "reason": "under 100 rows (the portal page figure is 25)"}
+{"type": "not_recorded", "key": "data.ca.gov:adopt-a-highway-aah-all-highways", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:u2nj-bus9", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hyak-nxqs", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:20254891", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:4679520", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:ahsanneural/mexico-cartel-crisis-20232026", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wvxf-dwi5", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.wa.gov:6gjz-cjxr", "reason": "under 100 rows (the portal page figure is 20)"}
+{"type": "not_recorded", "key": "zenodo.org:23299020", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:acoustic-bat-survey-terrestrial-species-stressor-monitoring-ds28251", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:medi-cal-certified-eligibles-data-by-month-with-demographics", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:snev-n7vb", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:riparian-habitats-sierra-nevada-foothills-ds304", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9d9z-vf8f", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:atlantic-marine-energy-test-site-amets-cable-route", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7542774", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:22942803", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:g8m3-pdis", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:parsewave/automationbench-verified-v0-0", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:bbb65698-f8c4-4d0e-b0e4-1fa57043bba1", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:vegetation-fallbrook-naval-weapons-station-ds2958", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:rsk8-spa7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:ashrafkhetran/the-movies-database-tmdb-1950-2025", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2019-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:5122537", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:gqw3-444p", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:e1d9eb0f-5481-4c4b-99a9-7fadfc6dc11b", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "kaggle.com:seyamalam/beijing-hourly-air-quality-audited-measurements", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:21516996", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2013-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ca.gov:i17_delta_levees_centerlines_2017", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:tional-tide-gauge-network-intgn-17-inishmore-kilronan-pier-tide-gauge-co-galway-ireland-2007-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-16-dingle-harbour-tide-gauge-co-kerry-ireland-2016-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21413746", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: PART-00, PART-01, PART-02, PART-03, SHA256, TAR, TXT, ZST)"}
+{"type": "not_recorded", "key": "data.ca.gov:i17_delta_levees_anatomy_2007", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:national-non-hodgkin-lymphoma-audit-state-of-the-nation-report-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:thinkdatasci/project-cchain", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:qb86-fg8z", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21271031", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:22718024", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:hmz2-vwda", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:selfishgene/synthetic-faces-high-quality-sfhq-part-2", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:54ys-qyzm", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:xtu7-vn3r", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:8339691", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7413650", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: MAT, PDF, TXT, ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:8gr8-ngjc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:k3fc-45qw", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:jbtw-tj3x", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:986w-8kut", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24705000", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.gov.ie:onal-tide-gauge-network-intgn-13-malin-head-portmore-pier-tide-gauge-co-donegal-ireland-2008-present", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:mental-health-services-monthly-statistics", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: CSV, XLS)"}
+{"type": "not_recorded", "key": "data.sfgov.org:b6tj-gt35", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23975143", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:5cei-gny5", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:accessible_parking_spaces_fcc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:couponswift/student-software-discount-and-pricing-data", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:n322-ce6f", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19129489", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.gov.uk:bnkrdishsct", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:95m5-agj4", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:1824b622-081d-45f8-9f08-6f43ecf0dfb2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:alfrandom/protein-secondary-structure", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:19182242", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:cah8-bpvk", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:ish-national-tide-gauge-network-intgn-15-castletownbere-port-tide-gauge-co-cork-ireland-2006-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23128948", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:kxvg-q6s7", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:24698275", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:5129091", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vquv-pjuh", "reason": "under 100 rows (the portal page figure is 25)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:vajk-p37e", "reason": "under 100 rows (the portal page figure is 4)"}
+{"type": "not_recorded", "key": "data.cdc.gov:8cyw-fici", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:dkyk-v5f5", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:9kjw-3miq", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.texas.gov:s5fz-28rp", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:wh8n-imgd", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:ubjr-y9qw", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:x2iq-5477", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:aac6695e-a8c0-4e0b-ae47-55f3a840ec21", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.ny.gov:c8sd-bzeb", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:7661", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:tdge-ieq8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:17877749", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:BinAlsadiq/validated_common_voice_delta_22_0_en", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.sfgov.org:vi7r-brsi", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23268776", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:24526746", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:qz3x-mf9n", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2025-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:dd1254bf-b6bd-4d23-a93e-f92399386fa0", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:fbd73cfe-e6f3-4ebd-8724-fdf373620702", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:20aa6a7a-37c1-4b79-abe8-d977cb4c8563", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: JSON, PDF)"}
+{"type": "not_recorded", "key": "kaggle.com:willianoliveiragibin/soybean-agricultural", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:bytj-42x7", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:19295636", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:10817772", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:97bc-2r74", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:7a098ea9-cc31-4d79-b326-89f6cd1fbb7d", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:mortcasehsct", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:01725c2d-0bf5-4b9c-bbb4-8a8fb76ddb57", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:irish-national-tide-gauge-network-intgn-13-malin-head-tide-gauge-co-donegal-ireland-2008-present", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:v2zw-2d2v", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:sn5i-xuny", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:42c54491-ed1b-4689-8c36-7f7d624cbeee", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:dttw-5yxu", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:5wdd-3g8t", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:8004460", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, XLSX)"}
+{"type": "not_recorded", "key": "data.ca.gov:covid-19-time-series-metrics-by-county-and-state-archived", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:mrip-2k2a", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:u4ef-3s9d", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:16809569", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "zenodo.org:17007603", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "kaggle.com:kieukieu174/rivf2026-ambiguity-instance-aware-audited-results", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "data.cdc.gov:kw6u-z8u2", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:iuq5-y9ct", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "huggingface.co:PritRai75/youtube-spam-collection-audited", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "open.canada.ca:d82e5388-f241-4c27-875a-941a49ab70c8", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "open.canada.ca:d8616c52-a812-44ad-8754-7bcc0d8de305", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, HTML, XLSX, ZIP)"}
+{"type": "not_recorded", "key": "zenodo.org:3951670", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: DOCX, PDF, XLSX)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2022-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:mqk5-vp9c", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:4654858", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.au:air-quality-monitoring-2020-grouped-by-pollutant", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:xssa-9qw5", "reason": "excluded: already used (title in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:nk42-j6hc", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:d2zt-4m8y", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:cv17017-nephrops-galway-bay-porcupine-underwater-tv-uwtv-survey", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.ie:extractive-industries-registered-sites", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.sfgov.org:dgfp-6ijr", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.gov.uk:road-condition-survey-2024-2025", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:15487019", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cdc.gov:68sm-zh95", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22958539", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: XLSX)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:itfs-ms3e", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:22982507", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:rytv-g5ui", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cityofnewyork.us:c5up-ki6j", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "kaggle.com:alitaqishah/urdu-depression-severity-dataset-2024-2025", "reason": "no direct CSV, TSV, JSON or JSONL file on the dataset page"}
+{"type": "not_recorded", "key": "zenodo.org:14616480", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:23607746", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "zenodo.org:21257993", "reason": "no direct CSV, TSV, JSON or JSONL file listed (formats listed: ZIP)"}
+{"type": "not_recorded", "key": "open.canada.ca:929fe07f-ab8e-4b3c-8ee3-1aa7a9ea0b1a", "reason": "excluded: already used (id in a candidate or draw list)"}
+{"type": "not_recorded", "key": "data.cdc.gov:aspp-bzzu", "reason": "excluded: already used (title in a candidate or draw list)"}

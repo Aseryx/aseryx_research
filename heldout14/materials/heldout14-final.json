@@ -1,0 +1,132 @@
+{
+ "seed": 14,
+ "twin_originals": [],
+ "good": {
+  "files": [
+   {
+    "id": "A-G008",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G007",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G015",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G006",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G003",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G005",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G016",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G013",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G010",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   },
+   {
+    "id": "A-G004",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": null
+   }
+  ]
+ },
+ "dirty": {
+  "files": [
+   {
+    "id": "A-D037",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   },
+   {
+    "id": "A-D064",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   },
+   {
+    "id": "A-D043",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "S"
+   },
+   {
+    "id": "A-D086",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "S"
+   },
+   {
+    "id": "A-D080",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "G"
+   },
+   {
+    "id": "A-D061",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "G"
+   },
+   {
+    "id": "A-D063",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   },
+   {
+    "id": "A-D042",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   },
+   {
+    "id": "A-D089",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   },
+   {
+    "id": "A-D065",
+    "origin": "drawn",
+    "database_style": "unknown",
+    "class": "E"
+   }
+  ]
+ }
+}
