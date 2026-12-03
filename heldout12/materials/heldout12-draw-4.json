@@ -1,0 +1,143 @@
+{
+ "target": 65,
+ "kaggle_token_in_place": false,
+ "standing_from_the_draw": [
+  "A-G012",
+  "A-G028",
+  "A-G021",
+  "A-G050",
+  "A-G053",
+  "A-G020",
+  "A-G023",
+  "A-G059",
+  "A-G019",
+  "A-G016",
+  "A-G054",
+  "A-G065",
+  "A-G009",
+  "A-G048",
+  "A-G044",
+  "A-G058",
+  "A-G062",
+  "A-G046",
+  "A-G032",
+  "A-G056",
+  "A-G057",
+  "A-G003",
+  "A-G017",
+  "A-G051",
+  "A-G055",
+  "A-G027",
+  "A-G002",
+  "A-G006",
+  "A-G026",
+  "A-G049",
+  "A-G005",
+  "A-G013",
+  "A-G037",
+  "A-G004",
+  "A-G022",
+  "A-G060",
+  "A-G063",
+  "A-G066",
+  "A-G015",
+  "A-G064",
+  "A-G030",
+  "A-G052",
+  "A-G042",
+  "A-G018",
+  "A-G031",
+  "A-G025",
+  "A-G010",
+  "A-G061"
+ ],
+ "added_pool_candidates": 0,
+ "taken": [],
+ "skips": [],
+ "twin_originals": [
+  {
+   "id": "A-G012",
+   "publisher": "environment, tourism, science and innovation",
+   "added_pool": false
+  },
+  {
+   "id": "A-G021",
+   "publisher": "anthea, athena",
+   "added_pool": false
+  },
+  {
+   "id": "A-G020",
+   "publisher": "department of education (doe)",
+   "added_pool": false
+  },
+  {
+   "id": "A-G023",
+   "publisher": "unknown",
+   "added_pool": false
+  },
+  {
+   "id": "A-G059",
+   "publisher": "cdc division of healthcare quality promotion (dhqp) surveillance branch, national healthcare safety network (nhsn)",
+   "added_pool": false
+  },
+  {
+   "id": "A-G065",
+   "publisher": "california department of water resources",
+   "added_pool": false
+  },
+  {
+   "id": "A-G062",
+   "publisher": "mara howard-williams, mitigation policy analysis unit, state, tribal, local, and territorial support task force, centers for disease control and prevention",
+   "added_pool": false
+  },
+  {
+   "id": "A-G046",
+   "publisher": "transport canada | transports canada",
+   "added_pool": false
+  },
+  {
+   "id": "A-G003",
+   "publisher": "choi, inhyeok, heo, giseok",
+   "added_pool": false
+  },
+  {
+   "id": "A-G027",
+   "publisher": "sfpuc",
+   "added_pool": false
+  },
+  {
+   "id": "A-G002",
+   "publisher": "fingal county council",
+   "added_pool": false
+  },
+  {
+   "id": "A-G006",
+   "publisher": "committee on information technology",
+   "added_pool": false
+  },
+  {
+   "id": "A-G004",
+   "publisher": "environment and climate change canada | environnement et changement climatique canada",
+   "added_pool": false
+  },
+  {
+   "id": "A-G063",
+   "publisher": "california department of fish and wildlife",
+   "added_pool": false
+  },
+  {
+   "id": "A-G066",
+   "publisher": "california department of health care services",
+   "added_pool": false
+  },
+  {
+   "id": "A-G064",
+   "publisher": "city of clarkston, washington fire department",
+   "added_pool": false
+  }
+ ],
+ "caps": {
+  "family": 3,
+  "cap_group": 10
+ }
+}

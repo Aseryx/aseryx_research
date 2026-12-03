@@ -1,0 +1,1437 @@
+[
+ {
+  "key": "data.gov.uk-ons:organogram-office-for-national-statistics",
+  "source": "data.gov.uk-ons",
+  "id": "organogram-office-for-national-statistics",
+  "title": "Organogram of Staff Roles & Salaries",
+  "url": "https://data.gov.uk/dataset/organogram-office-for-national-statistics",
+  "publisher": "Office for National Statistics",
+  "licence": "UK Open Government Licence (OGL)",
+  "formats": [
+   "CSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "CSV",
+    "url": "https://s3-eu-west-1.amazonaws.com/datagovuk-production-ckan-organogram/legacy/organogram/office-for-national-statistics/31/03/2012/office-for-national-statistics__31-03-2012__statistics_UK-Statistics-Authority-310312v8_1-junior.csv",
+    "size": null
+   },
+   {
+    "format": "CSV",
+    "url": "https://s3-eu-west-1.amazonaws.com/datagovuk-production-ckan-organogram/legacy/organogram/office-for-national-statistics/31/03/2012/office-for-national-statistics__31-03-2012__statistics_UK-Statistics-Authority-310312v8_1-senior.csv",
+    "size": null
+   }
+  ],
+  "tags": [
+   "good"
+  ],
+  "sentences": [
+   "The published data is validated and released in CSV format and OGL-licensed for reuse."
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am1e",
+  "source": "eurostat",
+  "id": "hlth_ehis_am1e",
+  "title": "Self-reported time elapsed since last visit to a medical professional by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am1e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am1e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported time elapsed since last visit to a medical professional by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am1u",
+  "source": "eurostat",
+  "id": "hlth_ehis_am1u",
+  "title": "Self-reported time elapsed since last visit to a medical professional by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am1u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am1u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported time elapsed since last visit to a medical professional by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am2b",
+  "source": "eurostat",
+  "id": "hlth_ehis_am2b",
+  "title": "Self-reported consultations of a medical professional by sex, age and country of birth",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am2b/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am2b?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultations of a medical professional by sex, age and country of birth"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am2c",
+  "source": "eurostat",
+  "id": "hlth_ehis_am2c",
+  "title": "Self-reported consultations of a medical professional by sex, age and country of citizenship",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am2c/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am2c?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultations of a medical professional by sex, age and country of citizenship"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am2d",
+  "source": "eurostat",
+  "id": "hlth_ehis_am2d",
+  "title": "Self-reported consultations of a medical professional by level of disability (activity limitation), sex and age",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am2d/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am2d?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultations of a medical professional by level of disability (activity limitation), sex and age"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am2e",
+  "source": "eurostat",
+  "id": "hlth_ehis_am2e",
+  "title": "Self-reported consultations of a medical professional by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am2e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am2e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultations of a medical professional by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am2u",
+  "source": "eurostat",
+  "id": "hlth_ehis_am2u",
+  "title": "Self-reported consultations of a medical professional by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am2u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am2u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultations of a medical professional by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am6d",
+  "source": "eurostat",
+  "id": "hlth_ehis_am6d",
+  "title": "Self-reported consultation of mental healthcare or rehabilitative care professionals by level of disability (activity limitation), sex and age",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am6d/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am6d?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultation of mental healthcare or rehabilitative care professionals by level of disability (activity limitation), sex and age"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am6e",
+  "source": "eurostat",
+  "id": "hlth_ehis_am6e",
+  "title": "Self-reported consultation of mental healthcare or rehabilitative care professionals by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am6e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am6e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultation of mental healthcare or rehabilitative care professionals by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am6u",
+  "source": "eurostat",
+  "id": "hlth_ehis_am6u",
+  "title": "Self-reported consultation of mental healthcare or rehabilitative care professionals by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am6u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am6u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultation of mental healthcare or rehabilitative care professionals by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_am7u",
+  "source": "eurostat",
+  "id": "hlth_ehis_am7u",
+  "title": "Self-reported use of home care services by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_am7u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_am7u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of home care services by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc1",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc1",
+  "title": "Self-reported vaccination against influenza by sex, age and educational attainment level (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc1/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc1?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported vaccination against influenza by sex, age and educational attainment level (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc10",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc10",
+  "title": "Self-reported use of non-prescribed medicines by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc10/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc10?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of non-prescribed medicines by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc2",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc2",
+  "title": "Self-reported breast examination by X-ray by educational attainment level among women aged 50-69 (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc2/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc2?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported breast examination by X-ray by educational attainment level among women aged 50-69 (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc3",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc3",
+  "title": "Self-reported cervical smear test by educational attainment level among women aged 20-69 (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc3/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc3?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported cervical smear test by educational attainment level among women aged 20-69 (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc4",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc4",
+  "title": "Self-reported colorectal cancer screening test by sex, age and educational attainment level among people aged 50-74 (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc4/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc4?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported colorectal cancer screening test by sex, age and educational attainment level among people aged 50-74 (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc5",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc5",
+  "title": "Self-reported consultation of a medical professional by sex, age and educational attainment level (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc5/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc5?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultation of a medical professional by sex, age and educational attainment level (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc6",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc6",
+  "title": "Self-reported consultation of a psychologist or physiotherapist by sex, age and educational attainment level (%)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc6/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc6?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported consultation of a psychologist or physiotherapist by sex, age and educational attainment level (%)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc7",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc7",
+  "title": "Self-reported use of prescribed medicines for specific diseases by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc7/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc7?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of prescribed medicines for specific diseases by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc8",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc8",
+  "title": "Self-reported hospital in-patient and day-patient admissions by sex, age and educational attainment level (%) - historical data (2008)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc8/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc8?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported hospital in-patient and day-patient admissions by sex, age and educational attainment level (%) - historical data (2008)"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_hc9",
+  "source": "eurostat",
+  "id": "hlth_ehis_hc9",
+  "title": "Self-reported use of prescribed medicines by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_hc9/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_hc9?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of prescribed medicines by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_ho1e",
+  "source": "eurostat",
+  "id": "hlth_ehis_ho1e",
+  "title": "Self-reported hospital in-patient and day-patient admissions by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_ho1e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_ho1e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported hospital in-patient and day-patient admissions by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_ho1u",
+  "source": "eurostat",
+  "id": "hlth_ehis_ho1u",
+  "title": "Self-reported hospital in-patient and day-patient admissions by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_ho1u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_ho1u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported hospital in-patient and day-patient admissions by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_md1b",
+  "source": "eurostat",
+  "id": "hlth_ehis_md1b",
+  "title": "Self-reported use of prescribed medicines by sex, age and country of birth",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_md1b/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_md1b?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of prescribed medicines by sex, age and country of birth"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_md1e",
+  "source": "eurostat",
+  "id": "hlth_ehis_md1e",
+  "title": "Self-reported use of prescribed medicines by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_md1e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_md1e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of prescribed medicines by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_md1u",
+  "source": "eurostat",
+  "id": "hlth_ehis_md1u",
+  "title": "Self-reported use of prescribed medicines by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_md1u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_md1u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of prescribed medicines by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_md2e",
+  "source": "eurostat",
+  "id": "hlth_ehis_md2e",
+  "title": "Self-reported use of non-prescribed medicines by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_md2e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_md2e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of non-prescribed medicines by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_md2u",
+  "source": "eurostat",
+  "id": "hlth_ehis_md2u",
+  "title": "Self-reported use of non-prescribed medicines by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_md2u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_md2u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported use of non-prescribed medicines by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa1e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa1e",
+  "title": "Self-reported vaccination against influenza by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa1e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa1e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported vaccination against influenza by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa1i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa1i",
+  "title": "Self-reported vaccination against influenza by sex, age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa1i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa1i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported vaccination against influenza by sex, age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa1u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa1u",
+  "title": "Self-reported vaccination against influenza by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa1u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa1u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported vaccination against influenza by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa2e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa2e",
+  "title": "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa2e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa2e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa2i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa2i",
+  "title": "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa2i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa2i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa2u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa2u",
+  "title": "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa2u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa2u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported screening of cardiovascular diseases and diabetes risks by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa5e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa5e",
+  "title": "Self-reported last colorectal cancer screening test by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa5e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa5e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colorectal cancer screening test by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa5i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa5i",
+  "title": "Self-reported last colorectal cancer screening test by sex, age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa5i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa5i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colorectal cancer screening test by sex, age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa5u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa5u",
+  "title": "Self-reported last colorectal cancer screening test by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa5u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa5u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colorectal cancer screening test by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa6e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa6e",
+  "title": "Self-reported last colonoscopy by sex, age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa6e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa6e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colonoscopy by sex, age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa6i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa6i",
+  "title": "Self-reported last colonoscopy by sex, age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa6i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa6i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colonoscopy by sex, age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa6u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa6u",
+  "title": "Self-reported last colonoscopy by sex, age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa6u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa6u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last colonoscopy by sex, age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa7e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa7e",
+  "title": "Self-reported last breast examination by X-ray among women by age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa7e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa7e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last breast examination by X-ray among women by age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa7i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa7i",
+  "title": "Self-reported last breast examination by X-ray among women by age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa7i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa7i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last breast examination by X-ray among women by age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa7u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa7u",
+  "title": "Self-reported last breast examination by X-ray among women by age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa7u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa7u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last breast examination by X-ray among women by age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa8e",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa8e",
+  "title": "Self-reported last cervical smear test among women by age and educational attainment level",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa8e/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa8e?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last cervical smear test among women by age and educational attainment level"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa8i",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa8i",
+  "title": "Self-reported last cervical smear test among women by age and income quintile",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa8i/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa8i?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last cervical smear test among women by age and income quintile"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_ehis_pa8u",
+  "source": "eurostat",
+  "id": "hlth_ehis_pa8u",
+  "title": "Self-reported last cervical smear test among women by age and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_ehis_pa8u/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_ehis_pa8u?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported last cervical smear test among women by age and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_silc_08_r",
+  "source": "eurostat",
+  "id": "hlth_silc_08_r",
+  "title": "Self-reported unmet needs for medical examination by main reason declared and NUTS 2 region",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_08_r/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_silc_08_r?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported unmet needs for medical examination by main reason declared and NUTS 2 region"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_silc_08b_r",
+  "source": "eurostat",
+  "id": "hlth_silc_08b_r",
+  "title": "Self-reported unmet needs for medical examination due to financial reasons, long waiting list or distance by NUTS-2-region - % of the persons having the same needs",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_08b_r/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_silc_08b_r?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported unmet needs for medical examination due to financial reasons, long waiting list or distance by NUTS-2-region - % of the persons having the same needs"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_silc_21",
+  "source": "eurostat",
+  "id": "hlth_silc_21",
+  "title": "Self-reported unmet needs for medical examination by sex, age, main reason declared and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_21/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_silc_21?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported unmet needs for medical examination by sex, age, main reason declared and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "eurostat:hlth_silc_22",
+  "source": "eurostat",
+  "id": "hlth_silc_22",
+  "title": "Self-reported unmet needs for dental examination by sex, age, main reason declared and degree of urbanisation",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_22/default/table",
+  "publisher": "Eurostat",
+  "licence": "CC BY 4.0",
+  "formats": [
+   "TSV"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "TSV",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/hlth_silc_22?format=TSV&compressed=true",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "Self-reported unmet needs for dental examination by sex, age, main reason declared and degree of urbanisation"
+  ],
+  "source_rule": false
+ },
+ {
+  "key": "open.canada.ca-statcan:ab80a061-c7d3-40ab-bc4c-5bd3b76029cb",
+  "source": "open.canada.ca-statcan",
+  "id": "ab80a061-c7d3-40ab-bc4c-5bd3b76029cb",
+  "title": "North American Product Classification System (NAPCS) Canada [Provisional Version 0.1]",
+  "url": "https://open.canada.ca/data/dataset/ab80a061-c7d3-40ab-bc4c-5bd3b76029cb",
+  "publisher": "Statistics Canada | Statistique Canada",
+  "licence": "Open Government Licence - Canada",
+  "formats": [
+   "CSV",
+   "HTML"
+  ],
+  "columns": null,
+  "resources": [
+   {
+    "format": "HTML",
+    "url": "https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=131446",
+    "size": null
+   },
+   {
+    "format": "HTML",
+    "url": "https://www23.statcan.gc.ca/imdb/p3VD_f.pl?Function=getVD&TVD=131446",
+    "size": null
+   },
+   {
+    "format": "CSV",
+    "url": "https://www.statcan.gc.ca/eng/statistical-programs/document/NAPCS-SCPAN-P-Structure-eng.csv",
+    "size": null
+   },
+   {
+    "format": "CSV",
+    "url": "https://www.statcan.gc.ca/fra/programmes-statistiques/document/NAPCS-SCPAN-P-Structure-fra.csv",
+    "size": null
+   },
+   {
+    "format": "CSV",
+    "url": "https://www.statcan.gc.ca/eng/statistical-programs/document/NAPCS-SCPAN-P-Element-eng.csv",
+    "size": null
+   },
+   {
+    "format": "CSV",
+    "url": "https://www.statcan.gc.ca/fra/programmes-statistiques/document/NAPCS-SCPAN-P-Element-fra.csv",
+    "size": null
+   }
+  ],
+  "tags": [
+   "S"
+  ],
+  "sentences": [
+   "These classes are considered provisional but are currently being used in the collection of product data in the annual service industry surveys and provide the basis of the commodity dimension of the revised Canadian System of National Accounts (CSNA)."
+  ],
+  "source_rule": false
+ }
+]

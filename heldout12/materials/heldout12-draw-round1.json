@@ -1,0 +1,2413 @@
+{
+ "seed": 12,
+ "kaggle_token_in_place": false,
+ "drawn_per_label": 100,
+ "e_minimum_dirty": 25,
+ "caps": {
+  "family": 3,
+  "cap_group": 10
+ },
+ "good": {
+  "order": [
+   "A-G012",
+   "A-G028",
+   "A-G021",
+   "A-G050",
+   "A-G053",
+   "A-G020",
+   "A-G023",
+   "A-G059",
+   "A-G019",
+   "A-G047",
+   "A-G007",
+   "A-G016",
+   "A-G054",
+   "A-G065",
+   "A-G009",
+   "A-G048",
+   "A-G034",
+   "A-G044",
+   "A-G058",
+   "A-G038",
+   "A-G062",
+   "A-G046",
+   "A-G032",
+   "A-G056",
+   "A-G057",
+   "A-G003",
+   "A-G008",
+   "A-G017",
+   "A-G051",
+   "A-G055",
+   "A-G027",
+   "A-G041",
+   "A-G002",
+   "A-G006",
+   "A-G026",
+   "A-G049",
+   "A-G033",
+   "A-G005",
+   "A-G013",
+   "A-G037",
+   "A-G004",
+   "A-G014",
+   "A-G022",
+   "A-G011",
+   "A-G060",
+   "A-G029",
+   "A-G063",
+   "A-G040",
+   "A-G043",
+   "A-G066",
+   "A-G036",
+   "A-G015",
+   "A-G039",
+   "A-G064",
+   "A-G030",
+   "A-G052",
+   "A-G042",
+   "A-G018",
+   "A-G031",
+   "A-G024",
+   "A-G001",
+   "A-G025",
+   "A-G010",
+   "A-G045",
+   "A-G035",
+   "A-G061"
+  ],
+  "drawn": [
+   {
+    "id": "A-G012",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.au:queensland subterranean aquatic fauna database",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G028",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:curated venom gene models for",
+    "cap_group": "zenodo.org:koludarov, ivan",
+    "publisher_key": "koludarov, ivan",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G021",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:country conditions library an index",
+    "cap_group": "zenodo.org:anthea, athena",
+    "publisher_key": "anthea, athena",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G050",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:i delta levees centerlines",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G053",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation garrapata state park ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G020",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:demographic snapshot school",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G023",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:inventory of web domains managed",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G059",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:weekly hospital respiratory data hrd",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc division of healthcare quality promotion (dhqp) surveillance branch, national healthcare safety network (nhsn)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G019",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.uk:higher education student statistics uk",
+    "cap_group": "data.gov.uk:higher education statistics agency",
+    "publisher_key": "higher education statistics agency",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G047",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.ie:irish national tide gauge network",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G007",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.ie:irish national tide gauge network",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G016",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:supplementary data for eastern australian",
+    "cap_group": "zenodo.org:hague, ben, thran, mandi",
+    "publisher_key": "hague, ben, thran, mandi",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G054",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:i delta levees anatomy",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G065",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:ca urban retail water system",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G009",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:methodological taxonomy systems catalog and",
+    "cap_group": "zenodo.org:ukolov, dominik",
+    "publisher_key": "ukolov, dominik",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G048",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived covid testing over time",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "department of public health - population health division",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G034",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.ie:irish national tide gauge network",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G044",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.ie:cv celtic sea nephrops underwater",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G058",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation napa county update ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G062",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:state-level vaccine mandates",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "mara howard-williams, mitigation policy analysis unit, state, tribal, local, and territorial support task force, centers for disease control and prevention",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G046",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "open.canada.ca:hazardous waste inventory audit",
+    "cap_group": "open.canada.ca:transport canada | transports canada",
+    "publisher_key": "transport canada | transports canada",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G032",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:mpox cases over time",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G056",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:state-level vaccine mandates",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "mara howard-williams, mitigation policy analysis unit, state, tribal, local, and territorial support task force, centers for disease control and prevention",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G057",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:i delta levees centerlines",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G003",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:a curated geotechnical database from",
+    "cap_group": "zenodo.org:choi, inhyeok, heo, giseok",
+    "publisher_key": "choi, inhyeok, heo, giseok",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G017",
+    "pass": 2,
+    "database_style": "unknown",
+    "family": "huggingface.co:projecte aina cv es other",
+    "cap_group": "huggingface.co:projecte-aina",
+    "publisher_key": "projecte-aina",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G051",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:rate of return for fiscal",
+    "cap_group": "data.ca.gov:california state controller's office",
+    "publisher_key": "california state controller's office",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G055",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:vegetation mojave desert national preserve",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G027",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:san francisco municipal energy benchmarking",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfpuc",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G041",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.ie:pay and display fees areas",
+    "cap_group": "data.gov.ie:fingal county council",
+    "publisher_key": "fingal county council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G002",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.ie:accessible parking spaces fcc",
+    "cap_group": "data.gov.ie:fingal county council",
+    "publisher_key": "fingal county council",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G006",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:citywide service inventory",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "committee on information technology",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G026",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:demographic data grades school",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G049",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:respiratory virus test results reported",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G005",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.ie:cv aran grounds celtic sea",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G013",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:dataset from k financial reports",
+    "cap_group": "zenodo.org:szalkowski, gabriel andy",
+    "publisher_key": "szalkowski, gabriel andy",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G037",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.ie:cv aran porcupine nephrops under",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G004",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "open.canada.ca:national air pollution surveillance naps",
+    "cap_group": "open.canada.ca:environment and climate change canada | environnement et changeme",
+    "publisher_key": "environment and climate change canada | environnement et changement climatique canada",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G022",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:qualitas corpus",
+    "cap_group": "zenodo.org:rahul krishna",
+    "publisher_key": "rahul krishna",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G060",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:state-level vaccine mandates",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "mara howard-williams, mitigation policy analysis unit, state, tribal, local, and territorial support task force, centers for disease control and prevention",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G063",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:cdfw facilities ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G043",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived covid cases by geography",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "department of public health - population health division",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G066",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:medi cal providers fee for",
+    "cap_group": "data.ca.gov:california department of health care services",
+    "publisher_key": "california department of health care services",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G015",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:demographic data grades k school",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G064",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.wa.gov:clarkston fire department monthly service",
+    "cap_group": "data.wa.gov:city of clarkston, washington fire department",
+    "publisher_key": "city of clarkston, washington fire department",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G030",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:deprecated san francisco municipal energy",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfpuc",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G052",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:solar footprints in california",
+    "cap_group": "data.ca.gov:california energy commission",
+    "publisher_key": "california energy commission",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G042",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived covid cases by vaccination",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G018",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.sfgov.org:archived tenderloin tent count",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G031",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:ntnu curated dataset",
+    "cap_group": "zenodo.org:lægreid, astrid, thommesen, liv",
+    "publisher_key": "lægreid, astrid, thommesen, liv",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G025",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:co location report",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G010",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.ie:cv nephrops galway bay porcupine",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": null,
+    "status": "eligible"
+   },
+   {
+    "id": "A-G061",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:california fish passage assessment database",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": null,
+    "status": "eligible"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-G038",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G008",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G033",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G014",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G011",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G029",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G040",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G036",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G039",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G024",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G001",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G045",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   },
+   {
+    "id": "A-G035",
+    "pass": 2,
+    "reason": "family cap (3): data.gov.ie:irish national tide gauge network"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.cdc.gov:state-level vaccine mandates": 3,
+    "data.gov.ie:irish national tide gauge network": 3,
+    "data.ca.gov:i delta levees centerlines": 2,
+    "data.ca.gov:ca urban retail water system": 1,
+    "data.ca.gov:california fish passage assessment database": 1,
+    "data.ca.gov:cdfw facilities ds": 1,
+    "data.ca.gov:i delta levees anatomy": 1,
+    "data.ca.gov:medi cal providers fee for": 1,
+    "data.ca.gov:rate of return for fiscal": 1,
+    "data.ca.gov:solar footprints in california": 1,
+    "data.ca.gov:vegetation garrapata state park ds": 1,
+    "data.ca.gov:vegetation mojave desert national preserve": 1,
+    "data.ca.gov:vegetation napa county update ds": 1,
+    "data.cdc.gov:weekly hospital respiratory data hrd": 1,
+    "data.cityofnewyork.us:co location report": 1,
+    "data.cityofnewyork.us:demographic data grades k school": 1,
+    "data.cityofnewyork.us:demographic data grades school": 1,
+    "data.cityofnewyork.us:demographic snapshot school": 1,
+    "data.gov.au:queensland subterranean aquatic fauna database": 1,
+    "data.gov.ie:accessible parking spaces fcc": 1,
+    "data.gov.ie:cv aran grounds celtic sea": 1,
+    "data.gov.ie:cv aran porcupine nephrops under": 1,
+    "data.gov.ie:cv celtic sea nephrops underwater": 1,
+    "data.gov.ie:cv nephrops galway bay porcupine": 1,
+    "data.gov.ie:pay and display fees areas": 1,
+    "data.gov.uk:higher education student statistics uk": 1,
+    "data.sfgov.org:archived covid cases by geography": 1,
+    "data.sfgov.org:archived covid cases by vaccination": 1,
+    "data.sfgov.org:archived covid testing over time": 1,
+    "data.sfgov.org:archived tenderloin tent count": 1,
+    "data.sfgov.org:citywide service inventory": 1,
+    "data.sfgov.org:deprecated san francisco municipal energy": 1,
+    "data.sfgov.org:inventory of web domains managed": 1,
+    "data.sfgov.org:mpox cases over time": 1,
+    "data.sfgov.org:respiratory virus test results reported": 1,
+    "data.sfgov.org:san francisco municipal energy benchmarking": 1,
+    "data.wa.gov:clarkston fire department monthly service": 1,
+    "huggingface.co:projecte aina cv es other": 1,
+    "open.canada.ca:hazardous waste inventory audit": 1,
+    "open.canada.ca:national air pollution surveillance naps": 1,
+    "zenodo.org:a curated geotechnical database from": 1,
+    "zenodo.org:country conditions library an index": 1,
+    "zenodo.org:curated venom gene models for": 1,
+    "zenodo.org:dataset from k financial reports": 1,
+    "zenodo.org:methodological taxonomy systems catalog and": 1,
+    "zenodo.org:ntnu curated dataset": 1,
+    "zenodo.org:qualitas corpus": 1,
+    "zenodo.org:supplementary data for eastern australian": 1
+   },
+   "cap_group": {
+    "data.sfgov.org": 10,
+    "data.gov.ie:marine institute": 7,
+    "data.ca.gov:california department of fish and wildlife": 5,
+    "data.ca.gov:california department of water resources": 4,
+    "data.cdc.gov": 4,
+    "data.cityofnewyork.us": 4,
+    "data.gov.ie:fingal county council": 2,
+    "data.ca.gov:california department of health care services": 1,
+    "data.ca.gov:california energy commission": 1,
+    "data.ca.gov:california state controller's office": 1,
+    "data.gov.au:environment, tourism, science and innovation": 1,
+    "data.gov.uk:higher education statistics agency": 1,
+    "data.wa.gov:city of clarkston, washington fire department": 1,
+    "huggingface.co:projecte-aina": 1,
+    "open.canada.ca:environment and climate change canada | environnement et changeme": 1,
+    "open.canada.ca:transport canada | transports canada": 1,
+    "zenodo.org:anthea, athena": 1,
+    "zenodo.org:choi, inhyeok, heo, giseok": 1,
+    "zenodo.org:hague, ben, thran, mandi": 1,
+    "zenodo.org:koludarov, ivan": 1,
+    "zenodo.org:lægreid, astrid, thommesen, liv": 1,
+    "zenodo.org:rahul krishna": 1,
+    "zenodo.org:szalkowski, gabriel andy": 1,
+    "zenodo.org:ukolov, dominik": 1
+   },
+   "database_style": {
+    "no": 26,
+    "yes": 26,
+    "unknown": 1
+   },
+   "class": {
+    "null": 53
+   },
+   "status": {
+    "eligible": 53
+   }
+  },
+  "twin_originals": [
+   {
+    "id": "A-G012",
+    "publisher": "environment, tourism, science and innovation",
+    "drawn": true
+   },
+   {
+    "id": "A-G021",
+    "publisher": "anthea, athena",
+    "drawn": true
+   },
+   {
+    "id": "A-G020",
+    "publisher": "department of education (doe)",
+    "drawn": true
+   },
+   {
+    "id": "A-G023",
+    "publisher": "unknown",
+    "drawn": true
+   },
+   {
+    "id": "A-G059",
+    "publisher": "cdc division of healthcare quality promotion (dhqp) surveillance branch, national healthcare safety network (nhsn)",
+    "drawn": true
+   },
+   {
+    "id": "A-G047",
+    "publisher": "marine institute",
+    "drawn": true
+   },
+   {
+    "id": "A-G065",
+    "publisher": "california department of water resources",
+    "drawn": true
+   },
+   {
+    "id": "A-G062",
+    "publisher": "mara howard-williams, mitigation policy analysis unit, state, tribal, local, and territorial support task force, centers for disease control and prevention",
+    "drawn": true
+   },
+   {
+    "id": "A-G046",
+    "publisher": "transport canada | transports canada",
+    "drawn": true
+   },
+   {
+    "id": "A-G003",
+    "publisher": "choi, inhyeok, heo, giseok",
+    "drawn": true
+   },
+   {
+    "id": "A-G027",
+    "publisher": "sfpuc",
+    "drawn": true
+   },
+   {
+    "id": "A-G002",
+    "publisher": "fingal county council",
+    "drawn": true
+   },
+   {
+    "id": "A-G006",
+    "publisher": "committee on information technology",
+    "drawn": true
+   },
+   {
+    "id": "A-G004",
+    "publisher": "environment and climate change canada | environnement et changement climatique canada",
+    "drawn": true
+   },
+   {
+    "id": "A-G063",
+    "publisher": "california department of fish and wildlife",
+    "drawn": true
+   },
+   {
+    "id": "A-G066",
+    "publisher": "california department of health care services",
+    "drawn": true
+   },
+   {
+    "id": "A-G064",
+    "publisher": "city of clarkston, washington fire department",
+    "drawn": true
+   }
+  ]
+ },
+ "dirty": {
+  "order": [
+   "A-D072",
+   "A-D172",
+   "A-D180",
+   "A-D030",
+   "A-D076",
+   "A-D041",
+   "A-D182",
+   "A-D057",
+   "A-D173",
+   "A-D019",
+   "A-D138",
+   "A-D032",
+   "A-D161",
+   "A-D181",
+   "A-D120",
+   "A-D084",
+   "A-D017",
+   "A-D129",
+   "A-D028",
+   "A-D163",
+   "A-D168",
+   "A-D092",
+   "A-D026",
+   "A-D091",
+   "A-D137",
+   "A-D119",
+   "A-D051",
+   "A-D009",
+   "A-D155",
+   "A-D127",
+   "A-D077",
+   "A-D075",
+   "A-D086",
+   "A-D080",
+   "A-D147",
+   "A-D053",
+   "A-D021",
+   "A-D002",
+   "A-D125",
+   "A-D107",
+   "A-D140",
+   "A-D068",
+   "A-D008",
+   "A-D112",
+   "A-D128",
+   "A-D174",
+   "A-D110",
+   "A-D158",
+   "A-D156",
+   "A-D063",
+   "A-D102",
+   "A-D146",
+   "A-D018",
+   "A-D170",
+   "A-D039",
+   "A-D116",
+   "A-D073",
+   "A-D177",
+   "A-D013",
+   "A-D012",
+   "A-D145",
+   "A-D079",
+   "A-D088",
+   "A-D060",
+   "A-D133",
+   "A-D141",
+   "A-D062",
+   "A-D061",
+   "A-D151",
+   "A-D176",
+   "A-D135",
+   "A-D115",
+   "A-D106",
+   "A-D167",
+   "A-D105",
+   "A-D007",
+   "A-D045",
+   "A-D064",
+   "A-D082",
+   "A-D153",
+   "A-D097",
+   "A-D036",
+   "A-D010",
+   "A-D134",
+   "A-D094",
+   "A-D178",
+   "A-D179",
+   "A-D078",
+   "A-D027",
+   "A-D166",
+   "A-D006",
+   "A-D055",
+   "A-D162",
+   "A-D142",
+   "A-D100",
+   "A-D067",
+   "A-D149",
+   "A-D056",
+   "A-D049",
+   "A-D126",
+   "A-D150",
+   "A-D065",
+   "A-D175",
+   "A-D074",
+   "A-D066",
+   "A-D048",
+   "A-D117",
+   "A-D043",
+   "A-D031",
+   "A-D033",
+   "A-D015",
+   "A-D040",
+   "A-D152",
+   "A-D050",
+   "A-D089",
+   "A-D111",
+   "A-D047",
+   "A-D046",
+   "A-D034",
+   "A-D085",
+   "A-D101",
+   "A-D025",
+   "A-D011",
+   "A-D093",
+   "A-D083",
+   "A-D004",
+   "A-D070",
+   "A-D099",
+   "A-D123",
+   "A-D121",
+   "A-D108",
+   "A-D103",
+   "A-D022",
+   "A-D130",
+   "A-D044",
+   "A-D014",
+   "A-D164",
+   "A-D081",
+   "A-D139",
+   "A-D035",
+   "A-D144",
+   "A-D029",
+   "A-D114",
+   "A-D109",
+   "A-D024",
+   "A-D058",
+   "A-D131",
+   "A-D157",
+   "A-D005",
+   "A-D023",
+   "A-D104",
+   "A-D159",
+   "A-D132",
+   "A-D020",
+   "A-D052",
+   "A-D148",
+   "A-D016",
+   "A-D054",
+   "A-D087",
+   "A-D042",
+   "A-D095",
+   "A-D113",
+   "A-D038",
+   "A-D160",
+   "A-D001",
+   "A-D143",
+   "A-D059",
+   "A-D154",
+   "A-D118",
+   "A-D165",
+   "A-D071",
+   "A-D124",
+   "A-D096",
+   "A-D003",
+   "A-D098",
+   "A-D037",
+   "A-D090",
+   "A-D171",
+   "A-D136",
+   "A-D169",
+   "A-D069",
+   "A-D122"
+  ],
+  "drawn": [
+   {
+    "id": "A-D017",
+    "pass": 1,
+    "database_style": "no",
+    "family": "zenodo.org:project public services management system",
+    "cap_group": "zenodo.org:gaulė, eglė, petrauskienė, rūta",
+    "publisher_key": "gaulė, eglė, petrauskienė, rūta",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D021",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.sfgov.org:rodent control by citywide contractor",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D145",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.ca.gov:well completion reports",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D133",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.ca.gov:well completion reports",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D100",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.ca.gov:i wellcompletionreports",
+    "cap_group": "data.ca.gov:california department of water resources",
+    "publisher_key": "california department of water resources",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D015",
+    "pass": 1,
+    "database_style": "no",
+    "family": "open.canada.ca:deaths involving covid by fatality",
+    "cap_group": "open.canada.ca:government of ontario | gouvernement de l'ontario",
+    "publisher_key": "government of ontario | gouvernement de l'ontario",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D011",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.gov.au:pedestrian counting system past hour",
+    "cap_group": "data.gov.au:city of melbourne open data",
+    "publisher_key": "city of melbourne open data",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D023",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.sfgov.org:archived street tree list",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "san francisco public works",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D001",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.sfgov.org:planning department project application review",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D003",
+    "pass": 1,
+    "database_style": "yes",
+    "family": "data.gov.au:koala hospital data",
+    "cap_group": "data.gov.au:environment, tourism, science and innovation",
+    "publisher_key": "environment, tourism, science and innovation",
+    "class": "E",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D072",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.wa.gov:washington state crdc data",
+    "cap_group": "data.wa.gov:ospi student information",
+    "publisher_key": "ospi student information",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D172",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:economically significant sites ospr ds",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D180",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily handle and purses",
+    "cap_group": "data.texas.gov:texas racing commission",
+    "publisher_key": "texas racing commission",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D030",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.ie:atlantic marine energy test site",
+    "cap_group": "data.gov.ie:marine institute",
+    "publisher_key": "marine institute",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D076",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cdc.gov:nchs vsrr quarterly provisional estimates",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "nchs/dvs",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D041",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:covid case surveillance public use",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc data, analytics and visualization task force",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D182",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:state and territorial orders (bars and masks)",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "mara howard-williams, public health law program, center for state, tribal, local, and territorial support, centers for disease control and prevention",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D057",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:state and territorial orders (bars and masks)",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "mara howard-williams, public health law program, center for state, tribal, local, and territorial support, centers for disease control and prevention",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D173",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:united states covid community levels",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc covid-19 response",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D019",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cityofnewyork.us:pe report",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D138",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:nndss notifiable disease tables",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "division of health informatics and surveillance (dhis), centers for disease control and prevention",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D032",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:street use permits",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "san francisco public works",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D161",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:weekly united states covid hospitalization",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "cdc division of healthcare quality promotion (dhqp) surveillance branch, national healthcare safety network (nhsn)",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D181",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:nndss notifiable disease tables",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "division of health informatics and surveillance (dhis), centers for disease control and prevention",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D120",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily handle commissions",
+    "cap_group": "data.texas.gov:texas racing commission",
+    "publisher_key": "texas racing commission",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D084",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:local government debt report hb",
+    "cap_group": "data.texas.gov:texas comptroller of public accounts",
+    "publisher_key": "texas comptroller of public accounts",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D129",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.cdc.gov:nndss notifiable disease tables",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "division of health informatics and surveillance (dhis), centers for disease control and prevention",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D028",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:traffic crashes resulting in injury",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfdph/sfpd",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D163",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cdc.gov:ah monthly provisional counts of",
+    "cap_group": "data.cdc.gov",
+    "publisher_key": "nchs/dvs",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D168",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:local hotel occupancy tax hot",
+    "cap_group": "data.texas.gov:texas comptroller of public accounts",
+    "publisher_key": "texas comptroller of public accounts",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D026",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.au:reported retained annual catch from",
+    "cap_group": "data.gov.au:australian fisheries management authority",
+    "publisher_key": "australian fisheries management authority",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D009",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:supplementary material for a cross",
+    "cap_group": "zenodo.org:iqbal maulana, fairuz, nagata, audric",
+    "publisher_key": "iqbal maulana, fairuz, nagata, audric",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D086",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:local government debt report hb",
+    "cap_group": "data.texas.gov:texas comptroller of public accounts",
+    "publisher_key": "texas comptroller of public accounts",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D002",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:diversity report",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "B",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D140",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.wa.gov:washington state crdc data",
+    "cap_group": "data.wa.gov:ospi student information",
+    "publisher_key": "ospi student information",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D008",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:traffic crashes resulting in fatality",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D128",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:death profiles by county",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D156",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:local government debt report hb",
+    "cap_group": "data.texas.gov:texas comptroller of public accounts",
+    "publisher_key": "texas comptroller of public accounts",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D018",
+    "pass": 2,
+    "database_style": "no",
+    "family": "zenodo.org:us department of energy funded",
+    "cap_group": "zenodo.org:guillette, jeremy, erdmann, christopher",
+    "publisher_key": "guillette, jeremy, erdmann, christopher",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D177",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily handle and purses",
+    "cap_group": "data.texas.gov:texas racing commission",
+    "publisher_key": "texas racing commission",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D013",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:street signs",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfmta",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D012",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:recurrent and influential values in",
+    "cap_group": "zenodo.org:patel, snehal",
+    "publisher_key": "patel, snehal",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D062",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily purses paid",
+    "cap_group": "data.texas.gov:texas racing commission",
+    "publisher_key": "texas racing commission",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D151",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.wa.gov:washington state crdc data",
+    "cap_group": "data.wa.gov:ospi student information",
+    "publisher_key": "ospi student information",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D176",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily handle and purses",
+    "cap_group": "data.texas.gov:texas racing commission",
+    "publisher_key": "texas racing commission",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D167",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:california land ownership public",
+    "cap_group": "data.ca.gov:cal fire",
+    "publisher_key": "cal fire",
+    "class": "G",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D007",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:diversity report pre kindergarten k",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "B",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D036",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:traffic crashes resulting in injury",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "sfdph/sfpd",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D010",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:demographic snapshot district",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D134",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:public hospital redesign and incentives",
+    "cap_group": "data.ca.gov:california department of health care services",
+    "publisher_key": "california department of health care services",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D094",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:drinking water public water system",
+    "cap_group": "data.ca.gov:california state water resources control board",
+    "publisher_key": "california state water resources control board",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D027",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:wow be personal weather station",
+    "cap_group": "zenodo.org:reyniers, maarten",
+    "publisher_key": "reyniers, maarten",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D166",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:statewide death profiles",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D006",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:archive registered business with archived",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "unknown",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D126",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:respondents indicating at least type",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D043",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.texas.gov:txrc daily handle commission",
+    "cap_group": "data.texas.gov:texas racing commisstion",
+    "publisher_key": "texas racing commisstion",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D031",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.sfgov.org:language access ordinance compliance",
+    "cap_group": "data.sfgov.org",
+    "publisher_key": "office of civic engagement and immigrant affairs",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D033",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.uk:reported number of people slightly",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D111",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.ca.gov:river otters high mountain lakes",
+    "cap_group": "data.ca.gov:california department of fish and wildlife",
+    "publisher_key": "california department of fish and wildlife",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D047",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:licensed bed classification and designations",
+    "cap_group": "data.ca.gov:department of health care access and information",
+    "publisher_key": "department of health care access and information",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D025",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "data.gov.au:reported annual fishing effort from",
+    "cap_group": "data.gov.au:australian fisheries management authority",
+    "publisher_key": "australian fisheries management authority",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D099",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:monthly summary reports of selected",
+    "cap_group": "data.ca.gov:california department of public health",
+    "publisher_key": "california department of public health",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D022",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.uk:reported number of children killed",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D014",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "open.canada.ca:canada landsat burned severity product",
+    "cap_group": "open.canada.ca:natural resources canada | ressources naturelles canada",
+    "publisher_key": "natural resources canada | ressources naturelles canada",
+    "class": "B",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D029",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:city council september attendance report",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of education (doe)",
+    "class": "B",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D024",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.cityofnewyork.us:nyc wetlands",
+    "cap_group": "data.cityofnewyork.us",
+    "publisher_key": "department of parks and recreation (dpr)",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D058",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.ca.gov:medi cal certified eligibles data",
+    "cap_group": "data.ca.gov:california department of health care services",
+    "publisher_key": "california department of health care services",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D005",
+    "pass": 2,
+    "database_style": "no",
+    "family": "data.gov.uk:reported number of people killed",
+    "cap_group": "data.gov.uk:city of york council",
+    "publisher_key": "city of york council",
+    "class": "S",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D020",
+    "pass": 2,
+    "database_style": "yes",
+    "family": "zenodo.org:agricultural lime application across the",
+    "cap_group": "zenodo.org:tsao, samuel shou-en, surhoff, tim jesper",
+    "publisher_key": "tsao, samuel shou-en, surhoff, tim jesper",
+    "class": "B",
+    "status": "eligible"
+   },
+   {
+    "id": "A-D016",
+    "pass": 2,
+    "database_style": "no",
+    "family": "open.canada.ca:historical statistics on fur trapping",
+    "cap_group": "open.canada.ca:government and municipalities of québec | gouvernement et municip",
+    "publisher_key": "government and municipalities of québec | gouvernement et municipalités du québec",
+    "class": "S",
+    "status": "eligible"
+   }
+  ],
+  "replacements": [],
+  "skips": [
+   {
+    "id": "A-D092",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D091",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D137",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D119",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D051",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D155",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D127",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D077",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D075",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D080",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D147",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D053",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D125",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D107",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D068",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D112",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D174",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D110",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D158",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D063",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D102",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D146",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D170",
+    "pass": 2,
+    "reason": "family cap (3): data.texas.gov:local government debt report hb"
+   },
+   {
+    "id": "A-D039",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D116",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D073",
+    "pass": 2,
+    "reason": "family cap (3): data.texas.gov:local government debt report hb"
+   },
+   {
+    "id": "A-D079",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D088",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D060",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D141",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D061",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D135",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D115",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D106",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D105",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D045",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D064",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D082",
+    "pass": 2,
+    "reason": "family cap (3): data.wa.gov:washington state crdc data"
+   },
+   {
+    "id": "A-D153",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D097",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D178",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D179",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D078",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D055",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D162",
+    "pass": 2,
+    "reason": "family cap (3): data.texas.gov:local government debt report hb"
+   },
+   {
+    "id": "A-D142",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D067",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D149",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D056",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D049",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D150",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D065",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D175",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D074",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D066",
+    "pass": 2,
+    "reason": "family cap (3): data.texas.gov:local government debt report hb"
+   },
+   {
+    "id": "A-D048",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D117",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D040",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D152",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D050",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D089",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D046",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D034",
+    "pass": 2,
+    "reason": "publisher cap (10): data.sfgov.org"
+   },
+   {
+    "id": "A-D085",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D101",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D093",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D083",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D004",
+    "pass": 2,
+    "reason": "publisher cap (10): data.sfgov.org"
+   },
+   {
+    "id": "A-D070",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D123",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D121",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D108",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D103",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D130",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D044",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D164",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D081",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D139",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D035",
+    "pass": 2,
+    "reason": "publisher cap (10): data.sfgov.org"
+   },
+   {
+    "id": "A-D144",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D114",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D109",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D131",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D157",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D104",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D159",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D132",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D052",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D148",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D054",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D087",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D042",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D095",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D113",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D038",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D160",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D143",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D059",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D154",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D118",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D165",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D071",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D124",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D096",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D098",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D037",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D090",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D171",
+    "pass": 2,
+    "reason": "family cap (3): data.texas.gov:txrc daily handle and purses"
+   },
+   {
+    "id": "A-D136",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D169",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   },
+   {
+    "id": "A-D069",
+    "pass": 2,
+    "reason": "family cap (3): data.cdc.gov:nndss notifiable disease tables"
+   },
+   {
+    "id": "A-D122",
+    "pass": 2,
+    "reason": "publisher cap (10): data.cdc.gov"
+   }
+  ],
+  "counts": {
+   "family": {
+    "data.cdc.gov:nndss notifiable disease tables": 3,
+    "data.texas.gov:local government debt report hb": 3,
+    "data.texas.gov:txrc daily handle and purses": 3,
+    "data.wa.gov:washington state crdc data": 3,
+    "data.ca.gov:well completion reports": 2,
+    "data.cdc.gov:state and territorial orders (bars and masks)": 2,
+    "data.sfgov.org:traffic crashes resulting in injury": 2,
+    "data.ca.gov:california land ownership public": 1,
+    "data.ca.gov:death profiles by county": 1,
+    "data.ca.gov:drinking water public water system": 1,
+    "data.ca.gov:economically significant sites ospr ds": 1,
+    "data.ca.gov:i wellcompletionreports": 1,
+    "data.ca.gov:licensed bed classification and designations": 1,
+    "data.ca.gov:medi cal certified eligibles data": 1,
+    "data.ca.gov:monthly summary reports of selected": 1,
+    "data.ca.gov:public hospital redesign and incentives": 1,
+    "data.ca.gov:respondents indicating at least type": 1,
+    "data.ca.gov:river otters high mountain lakes": 1,
+    "data.ca.gov:statewide death profiles": 1,
+    "data.cdc.gov:ah monthly provisional counts of": 1,
+    "data.cdc.gov:covid case surveillance public use": 1,
+    "data.cdc.gov:nchs vsrr quarterly provisional estimates": 1,
+    "data.cdc.gov:united states covid community levels": 1,
+    "data.cdc.gov:weekly united states covid hospitalization": 1,
+    "data.cityofnewyork.us:city council september attendance report": 1,
+    "data.cityofnewyork.us:demographic snapshot district": 1,
+    "data.cityofnewyork.us:diversity report": 1,
+    "data.cityofnewyork.us:diversity report pre kindergarten k": 1,
+    "data.cityofnewyork.us:nyc wetlands": 1,
+    "data.cityofnewyork.us:pe report": 1,
+    "data.gov.au:koala hospital data": 1,
+    "data.gov.au:pedestrian counting system past hour": 1,
+    "data.gov.au:reported annual fishing effort from": 1,
+    "data.gov.au:reported retained annual catch from": 1,
+    "data.gov.ie:atlantic marine energy test site": 1,
+    "data.gov.uk:reported number of children killed": 1,
+    "data.gov.uk:reported number of people killed": 1,
+    "data.gov.uk:reported number of people slightly": 1,
+    "data.sfgov.org:archive registered business with archived": 1,
+    "data.sfgov.org:archived street tree list": 1,
+    "data.sfgov.org:language access ordinance compliance": 1,
+    "data.sfgov.org:planning department project application review": 1,
+    "data.sfgov.org:rodent control by citywide contractor": 1,
+    "data.sfgov.org:street signs": 1,
+    "data.sfgov.org:street use permits": 1,
+    "data.sfgov.org:traffic crashes resulting in fatality": 1,
+    "data.texas.gov:local hotel occupancy tax hot": 1,
+    "data.texas.gov:txrc daily handle commission": 1,
+    "data.texas.gov:txrc daily handle commissions": 1,
+    "data.texas.gov:txrc daily purses paid": 1,
+    "open.canada.ca:canada landsat burned severity product": 1,
+    "open.canada.ca:deaths involving covid by fatality": 1,
+    "open.canada.ca:historical statistics on fur trapping": 1,
+    "zenodo.org:agricultural lime application across the": 1,
+    "zenodo.org:project public services management system": 1,
+    "zenodo.org:recurrent and influential values in": 1,
+    "zenodo.org:supplementary material for a cross": 1,
+    "zenodo.org:us department of energy funded": 1,
+    "zenodo.org:wow be personal weather station": 1
+   },
+   "cap_group": {
+    "data.cdc.gov": 10,
+    "data.sfgov.org": 10,
+    "data.cityofnewyork.us": 6,
+    "data.texas.gov:texas racing commission": 5,
+    "data.ca.gov:california department of public health": 4,
+    "data.texas.gov:texas comptroller of public accounts": 4,
+    "data.ca.gov:california department of water resources": 3,
+    "data.gov.uk:city of york council": 3,
+    "data.wa.gov:ospi student information": 3,
+    "data.ca.gov:california department of fish and wildlife": 2,
+    "data.ca.gov:california department of health care services": 2,
+    "data.gov.au:australian fisheries management authority": 2,
+    "data.ca.gov:cal fire": 1,
+    "data.ca.gov:california state water resources control board": 1,
+    "data.ca.gov:department of health care access and information": 1,
+    "data.gov.au:city of melbourne open data": 1,
+    "data.gov.au:environment, tourism, science and innovation": 1,
+    "data.gov.ie:marine institute": 1,
+    "data.texas.gov:texas racing commisstion": 1,
+    "open.canada.ca:government and municipalities of québec | gouvernement et municip": 1,
+    "open.canada.ca:government of ontario | gouvernement de l'ontario": 1,
+    "open.canada.ca:natural resources canada | ressources naturelles canada": 1,
+    "zenodo.org:gaulė, eglė, petrauskienė, rūta": 1,
+    "zenodo.org:guillette, jeremy, erdmann, christopher": 1,
+    "zenodo.org:iqbal maulana, fairuz, nagata, audric": 1,
+    "zenodo.org:patel, snehal": 1,
+    "zenodo.org:reyniers, maarten": 1,
+    "zenodo.org:tsao, samuel shou-en, surhoff, tim jesper": 1
+   },
+   "database_style": {
+    "yes": 48,
+    "no": 22
+   },
+   "class": {
+    "S": 49,
+    "E": 10,
+    "G": 6,
+    "B": 5
+   },
+   "status": {
+    "eligible": 70
+   }
+  }
+ }
+}

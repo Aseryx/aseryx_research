@@ -1,0 +1,501 @@
+{"source": "data.cityofnewyork.us", "query": "validated", "read": 35, "with_hit": 0, "time": "2026-12-02T18:44:59+00:00"}
+{"source": "data.cityofnewyork.us", "query": "verified", "read": 32, "with_hit": 20, "time": "2026-12-02T18:45:01+00:00"}
+{"source": "data.cityofnewyork.us", "query": "quality assured", "read": 4, "with_hit": 2, "time": "2026-12-02T18:45:03+00:00"}
+{"source": "data.cityofnewyork.us", "query": "audited", "read": 28, "with_hit": 21, "time": "2026-12-02T18:45:06+00:00"}
+{"source": "data.cityofnewyork.us", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:45:09+00:00"}
+{"source": "data.cityofnewyork.us", "query": "reviewed", "read": 50, "with_hit": 6, "time": "2026-12-02T18:45:11+00:00"}
+{"source": "data.cityofnewyork.us", "query": "known errors", "read": 2, "with_hit": 0, "time": "2026-12-02T18:45:15+00:00"}
+{"source": "data.cityofnewyork.us", "query": "duplicate records", "read": 4, "with_hit": 1, "time": "2026-12-02T18:45:18+00:00"}
+{"source": "data.cityofnewyork.us", "query": "data entry errors", "read": 9, "with_hit": 8, "time": "2026-12-02T18:45:27+00:00"}
+{"source": "data.cityofnewyork.us", "query": "missing values", "read": 12, "with_hit": 0, "time": "2026-12-02T18:45:29+00:00"}
+{"source": "data.cityofnewyork.us", "query": "suppressed", "read": 20, "with_hit": 0, "time": "2026-12-02T18:45:31+00:00"}
+{"source": "data.cityofnewyork.us", "query": "redacted", "read": 8, "with_hit": 0, "time": "2026-12-02T18:45:33+00:00"}
+{"source": "data.cityofnewyork.us", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:45:34+00:00"}
+{"source": "data.cityofnewyork.us", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T18:45:37+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"suppressed\"", "read": 20, "with_hit": 0, "time": "2026-12-02T18:45:39+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"redacted\"", "read": 8, "with_hit": 0, "time": "2026-12-02T18:45:43+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:45:49+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"data quality issues\"", "read": 15, "with_hit": 1, "time": "2026-12-02T18:45:51+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"known errors\"", "read": 2, "with_hit": 0, "time": "2026-12-02T18:45:55+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:45:58+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"duplicate records\"", "read": 4, "with_hit": 1, "time": "2026-12-02T18:46:03+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"missing values\"", "read": 12, "with_hit": 0, "time": "2026-12-02T18:46:08+00:00"}
+{"source": "data.cityofnewyork.us", "query": "\"incomplete records\"", "read": 5, "with_hit": 0, "time": "2026-12-02T18:46:12+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T18:46:16+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Centers for Disease Control", "read": 3, "with_hit": 0, "time": "2026-12-02T18:46:17+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:46:19+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Census Bureau", "read": 33, "with_hit": 2, "time": "2026-12-02T18:46:22+00:00"}
+{"source": "data.cityofnewyork.us", "query": "National Center for Education Statistics", "read": 50, "with_hit": 2, "time": "2026-12-02T18:46:24+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Health and Human Services", "read": 22, "with_hit": 9, "time": "2026-12-02T18:46:26+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Department of Health", "read": 50, "with_hit": 3, "time": "2026-12-02T18:46:28+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Office for National Statistics", "read": 1, "with_hit": 0, "time": "2026-12-02T18:46:30+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:46:31+00:00"}
+{"source": "data.cityofnewyork.us", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T18:46:33+00:00"}
+{"source": "data.ny.gov", "query": "validated", "read": 38, "with_hit": 0, "time": "2026-12-02T18:46:42+00:00"}
+{"source": "data.ny.gov", "query": "verified", "read": 32, "with_hit": 0, "time": "2026-12-02T18:46:44+00:00"}
+{"source": "data.ny.gov", "query": "quality assured", "read": 7, "with_hit": 0, "time": "2026-12-02T18:46:46+00:00"}
+{"source": "data.ny.gov", "query": "audited", "read": 41, "with_hit": 0, "time": "2026-12-02T18:46:55+00:00"}
+{"source": "data.ny.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:47:01+00:00"}
+{"source": "data.ny.gov", "query": "reviewed", "read": 47, "with_hit": 1, "time": "2026-12-02T18:47:09+00:00"}
+{"source": "data.ny.gov", "query": "known errors", "read": 11, "with_hit": 0, "time": "2026-12-02T18:47:11+00:00"}
+{"source": "data.ny.gov", "query": "duplicate records", "read": 2, "with_hit": 0, "time": "2026-12-02T18:47:13+00:00"}
+{"source": "data.ny.gov", "query": "data entry errors", "read": 4, "with_hit": 0, "time": "2026-12-02T18:47:18+00:00"}
+{"source": "data.ny.gov", "query": "missing values", "read": 19, "with_hit": 0, "time": "2026-12-02T18:47:20+00:00"}
+{"source": "data.ny.gov", "query": "suppressed", "read": 7, "with_hit": 0, "time": "2026-12-02T18:47:22+00:00"}
+{"source": "data.ny.gov", "query": "redacted", "read": 4, "with_hit": 0, "time": "2026-12-02T18:47:24+00:00"}
+{"source": "data.ny.gov", "query": "placeholder", "read": 3, "with_hit": 0, "time": "2026-12-02T18:47:25+00:00"}
+{"source": "data.ny.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T18:47:27+00:00"}
+{"source": "data.ny.gov", "query": "\"suppressed\"", "read": 7, "with_hit": 0, "time": "2026-12-02T18:47:29+00:00"}
+{"source": "data.ny.gov", "query": "\"redacted\"", "read": 4, "with_hit": 0, "time": "2026-12-02T18:47:38+00:00"}
+{"source": "data.ny.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:47:44+00:00"}
+{"source": "data.ny.gov", "query": "\"data quality issues\"", "read": 18, "with_hit": 0, "time": "2026-12-02T18:47:46+00:00"}
+{"source": "data.ny.gov", "query": "\"known errors\"", "read": 11, "with_hit": 0, "time": "2026-12-02T18:47:48+00:00"}
+{"source": "data.ny.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:47:56+00:00"}
+{"source": "data.ny.gov", "query": "\"duplicate records\"", "read": 2, "with_hit": 0, "time": "2026-12-02T18:47:58+00:00"}
+{"source": "data.ny.gov", "query": "\"missing values\"", "read": 19, "with_hit": 0, "time": "2026-12-02T18:47:59+00:00"}
+{"source": "data.ny.gov", "query": "\"incomplete records\"", "read": 5, "with_hit": 0, "time": "2026-12-02T18:48:02+00:00"}
+{"source": "data.ny.gov", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:03+00:00"}
+{"source": "data.ny.gov", "query": "Centers for Disease Control", "read": 1, "with_hit": 0, "time": "2026-12-02T18:48:05+00:00"}
+{"source": "data.ny.gov", "query": "Bureau of Labor Statistics", "read": 11, "with_hit": 0, "time": "2026-12-02T18:48:07+00:00"}
+{"source": "data.ny.gov", "query": "Census Bureau", "read": 17, "with_hit": 0, "time": "2026-12-02T18:48:09+00:00"}
+{"source": "data.ny.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 3, "time": "2026-12-02T18:48:11+00:00"}
+{"source": "data.ny.gov", "query": "Health and Human Services", "read": 37, "with_hit": 0, "time": "2026-12-02T18:48:13+00:00"}
+{"source": "data.ny.gov", "query": "Department of Health", "read": 45, "with_hit": 2, "time": "2026-12-02T18:48:15+00:00"}
+{"source": "data.ny.gov", "query": "Office for National Statistics", "read": 5, "with_hit": 0, "time": "2026-12-02T18:48:16+00:00"}
+{"source": "data.ny.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:26+00:00"}
+{"source": "data.ny.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:28+00:00"}
+{"source": "catalog.data.gov", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:31+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:33+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:35+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:36+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:38+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:41+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:42+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:44+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:45+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:47+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:49+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:52+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:53+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:55+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:56+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:48:57+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:00+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:01+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:03+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:04+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:05+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:07+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:08+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:10+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:12+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:13+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:15+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:16+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:18+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:21+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:23+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:24+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "catalog.data.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T18:49:26+00:00", "error": "HTTPError: HTTP Error 404: Not Found"}
+{"source": "open.canada.ca", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-02T18:49:29+00:00"}
+{"source": "open.canada.ca", "query": "verified", "read": 50, "with_hit": 1, "time": "2026-12-02T18:49:30+00:00"}
+{"source": "open.canada.ca", "query": "quality assured", "read": 50, "with_hit": 31, "time": "2026-12-02T18:49:33+00:00"}
+{"source": "open.canada.ca", "query": "audited", "read": 50, "with_hit": 1, "time": "2026-12-02T18:49:34+00:00"}
+{"source": "open.canada.ca", "query": "curated", "read": 24, "with_hit": 16, "time": "2026-12-02T18:49:36+00:00"}
+{"source": "open.canada.ca", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-02T18:49:38+00:00"}
+{"source": "open.canada.ca", "query": "known errors", "read": 15, "with_hit": 13, "time": "2026-12-02T18:49:40+00:00"}
+{"source": "open.canada.ca", "query": "duplicate records", "read": 3, "with_hit": 2, "time": "2026-12-02T18:49:42+00:00"}
+{"source": "open.canada.ca", "query": "data entry errors", "read": 50, "with_hit": 11, "time": "2026-12-02T18:49:44+00:00"}
+{"source": "open.canada.ca", "query": "missing values", "read": 25, "with_hit": 1, "time": "2026-12-02T18:49:47+00:00"}
+{"source": "open.canada.ca", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-02T18:49:49+00:00"}
+{"source": "open.canada.ca", "query": "redacted", "read": 18, "with_hit": 0, "time": "2026-12-02T18:49:51+00:00"}
+{"source": "open.canada.ca", "query": "placeholder", "read": 1, "with_hit": 1, "time": "2026-12-02T18:49:52+00:00"}
+{"source": "open.canada.ca", "query": "sentinel", "read": 50, "with_hit": 19, "time": "2026-12-02T18:49:55+00:00"}
+{"source": "open.canada.ca", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:49:57+00:00"}
+{"source": "open.canada.ca", "query": "\"redacted\"", "read": 18, "with_hit": 0, "time": "2026-12-02T18:49:59+00:00"}
+{"source": "open.canada.ca", "query": "\"not reported\"", "read": 13, "with_hit": 0, "time": "2026-12-02T18:50:01+00:00"}
+{"source": "open.canada.ca", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:50:02+00:00"}
+{"source": "open.canada.ca", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:50:04+00:00"}
+{"source": "open.canada.ca", "query": "\"errata\"", "read": 3, "with_hit": 0, "time": "2026-12-02T18:50:05+00:00"}
+{"source": "open.canada.ca", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:50:07+00:00"}
+{"source": "open.canada.ca", "query": "\"missing values\"", "read": 4, "with_hit": 0, "time": "2026-12-02T18:50:09+00:00"}
+{"source": "open.canada.ca", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:50:11+00:00"}
+{"source": "open.canada.ca", "query": "Centers for Medicare", "read": 50, "with_hit": 2, "time": "2026-12-02T18:50:13+00:00"}
+{"source": "open.canada.ca", "query": "Centers for Disease Control", "read": 50, "with_hit": 31, "time": "2026-12-02T18:50:16+00:00"}
+{"source": "open.canada.ca", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 17, "time": "2026-12-02T18:50:19+00:00"}
+{"source": "open.canada.ca", "query": "Census Bureau", "read": 18, "with_hit": 0, "time": "2026-12-02T18:50:21+00:00"}
+{"source": "open.canada.ca", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:50:22+00:00"}
+{"source": "open.canada.ca", "query": "Health and Human Services", "read": 50, "with_hit": 1, "time": "2026-12-02T18:50:24+00:00"}
+{"source": "open.canada.ca", "query": "Department of Health", "read": 50, "with_hit": 2, "time": "2026-12-02T18:50:26+00:00"}
+{"source": "open.canada.ca", "query": "Office for National Statistics", "read": 50, "with_hit": 3, "time": "2026-12-02T18:50:28+00:00"}
+{"source": "open.canada.ca", "query": "Statistics Canada", "read": 50, "with_hit": 2, "time": "2026-12-02T18:50:31+00:00"}
+{"source": "open.canada.ca", "query": "Eurostat", "read": 1, "with_hit": 0, "time": "2026-12-02T18:50:32+00:00"}
+{"source": "data.gov.uk", "query": "validated", "read": 50, "with_hit": 9, "time": "2026-12-02T18:50:36+00:00"}
+{"source": "data.gov.uk", "query": "verified", "read": 50, "with_hit": 35, "time": "2026-12-02T18:50:39+00:00"}
+{"source": "data.gov.uk", "query": "quality assured", "read": 50, "with_hit": 41, "time": "2026-12-02T18:50:41+00:00"}
+{"source": "data.gov.uk", "query": "audited", "read": 50, "with_hit": 0, "time": "2026-12-02T18:50:45+00:00"}
+{"source": "data.gov.uk", "query": "curated", "read": 50, "with_hit": 7, "time": "2026-12-02T18:50:48+00:00"}
+{"source": "data.gov.uk", "query": "reviewed", "read": 50, "with_hit": 4, "time": "2026-12-02T18:50:51+00:00"}
+{"source": "data.gov.uk", "query": "known errors", "read": 27, "with_hit": 16, "time": "2026-12-02T18:50:55+00:00"}
+{"source": "data.gov.uk", "query": "duplicate records", "read": 50, "with_hit": 45, "time": "2026-12-02T18:50:58+00:00"}
+{"source": "data.gov.uk", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:01+00:00"}
+{"source": "data.gov.uk", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:04+00:00"}
+{"source": "data.gov.uk", "query": "suppressed", "read": 50, "with_hit": 1, "time": "2026-12-02T18:51:07+00:00"}
+{"source": "data.gov.uk", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:10+00:00"}
+{"source": "data.gov.uk", "query": "placeholder", "read": 4, "with_hit": 3, "time": "2026-12-02T18:51:12+00:00"}
+{"source": "data.gov.uk", "query": "sentinel", "read": 50, "with_hit": 18, "time": "2026-12-02T18:51:15+00:00"}
+{"source": "data.gov.uk", "query": "\"suppressed\"", "read": 50, "with_hit": 1, "time": "2026-12-02T18:51:18+00:00"}
+{"source": "data.gov.uk", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:21+00:00"}
+{"source": "data.gov.uk", "query": "\"not reported\"", "read": 12, "with_hit": 0, "time": "2026-12-02T18:51:23+00:00"}
+{"source": "data.gov.uk", "query": "\"data quality issues\"", "read": 5, "with_hit": 0, "time": "2026-12-02T18:51:26+00:00"}
+{"source": "data.gov.uk", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:51:28+00:00"}
+{"source": "data.gov.uk", "query": "\"errata\"", "read": 3, "with_hit": 0, "time": "2026-12-02T18:51:31+00:00"}
+{"source": "data.gov.uk", "query": "\"duplicate records\"", "read": 3, "with_hit": 3, "time": "2026-12-02T18:51:34+00:00"}
+{"source": "data.gov.uk", "query": "\"missing values\"", "read": 28, "with_hit": 0, "time": "2026-12-02T18:51:37+00:00"}
+{"source": "data.gov.uk", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:51:40+00:00"}
+{"source": "data.gov.uk", "query": "Centers for Medicare", "read": 50, "with_hit": 4, "time": "2026-12-02T18:51:43+00:00"}
+{"source": "data.gov.uk", "query": "Centers for Disease Control", "read": 50, "with_hit": 2, "time": "2026-12-02T18:51:46+00:00"}
+{"source": "data.gov.uk", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-02T18:51:49+00:00"}
+{"source": "data.gov.uk", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T18:51:51+00:00"}
+{"source": "data.gov.uk", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:55+00:00"}
+{"source": "data.gov.uk", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-02T18:51:58+00:00"}
+{"source": "data.gov.uk", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:02+00:00"}
+{"source": "data.gov.uk", "query": "Office for National Statistics", "read": 50, "with_hit": 2, "time": "2026-12-02T18:52:05+00:00"}
+{"source": "data.gov.uk", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:52:08+00:00"}
+{"source": "data.gov.uk", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:11+00:00"}
+{"source": "data.gov.ie", "query": "validated", "read": 50, "with_hit": 3, "time": "2026-12-02T18:52:14+00:00"}
+{"source": "data.gov.ie", "query": "verified", "read": 50, "with_hit": 4, "time": "2026-12-02T18:52:18+00:00"}
+{"source": "data.gov.ie", "query": "quality assured", "read": 16, "with_hit": 8, "time": "2026-12-02T18:52:20+00:00"}
+{"source": "data.gov.ie", "query": "audited", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:22+00:00"}
+{"source": "data.gov.ie", "query": "curated", "read": 22, "with_hit": 0, "time": "2026-12-02T18:52:25+00:00"}
+{"source": "data.gov.ie", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:27+00:00"}
+{"source": "data.gov.ie", "query": "known errors", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:30+00:00"}
+{"source": "data.gov.ie", "query": "duplicate records", "read": 6, "with_hit": 4, "time": "2026-12-02T18:52:32+00:00"}
+{"source": "data.gov.ie", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-02T18:52:35+00:00"}
+{"source": "data.gov.ie", "query": "missing values", "read": 27, "with_hit": 0, "time": "2026-12-02T18:52:37+00:00"}
+{"source": "data.gov.ie", "query": "suppressed", "read": 11, "with_hit": 0, "time": "2026-12-02T18:52:39+00:00"}
+{"source": "data.gov.ie", "query": "redacted", "read": 1, "with_hit": 0, "time": "2026-12-02T18:52:41+00:00"}
+{"source": "data.gov.ie", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:52:43+00:00"}
+{"source": "data.gov.ie", "query": "sentinel", "read": 22, "with_hit": 10, "time": "2026-12-02T18:52:45+00:00"}
+{"source": "data.gov.ie", "query": "\"suppressed\"", "read": 11, "with_hit": 0, "time": "2026-12-02T18:52:47+00:00"}
+{"source": "data.gov.ie", "query": "\"redacted\"", "read": 1, "with_hit": 0, "time": "2026-12-02T18:52:49+00:00"}
+{"source": "data.gov.ie", "query": "\"not reported\"", "read": 15, "with_hit": 0, "time": "2026-12-02T18:52:51+00:00"}
+{"source": "data.gov.ie", "query": "\"data quality issues\"", "read": 2, "with_hit": 0, "time": "2026-12-02T18:52:53+00:00"}
+{"source": "data.gov.ie", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:52:55+00:00"}
+{"source": "data.gov.ie", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:52:57+00:00"}
+{"source": "data.gov.ie", "query": "\"duplicate records\"", "read": 3, "with_hit": 2, "time": "2026-12-02T18:52:59+00:00"}
+{"source": "data.gov.ie", "query": "\"missing values\"", "read": 1, "with_hit": 0, "time": "2026-12-02T18:53:01+00:00"}
+{"source": "data.gov.ie", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:03+00:00"}
+{"source": "data.gov.ie", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:05+00:00"}
+{"source": "data.gov.ie", "query": "Centers for Disease Control", "read": 6, "with_hit": 0, "time": "2026-12-02T18:53:07+00:00"}
+{"source": "data.gov.ie", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:09+00:00"}
+{"source": "data.gov.ie", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:10+00:00"}
+{"source": "data.gov.ie", "query": "National Center for Education Statistics", "read": 3, "with_hit": 0, "time": "2026-12-02T18:53:13+00:00"}
+{"source": "data.gov.ie", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:15+00:00"}
+{"source": "data.gov.ie", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:17+00:00"}
+{"source": "data.gov.ie", "query": "Office for National Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:20+00:00"}
+{"source": "data.gov.ie", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:22+00:00"}
+{"source": "data.gov.ie", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:25+00:00"}
+{"source": "data.virginia.gov", "query": "validated", "read": 50, "with_hit": 15, "time": "2026-12-02T18:53:27+00:00"}
+{"source": "data.virginia.gov", "query": "verified", "read": 50, "with_hit": 18, "time": "2026-12-02T18:53:28+00:00"}
+{"source": "data.virginia.gov", "query": "quality assured", "read": 50, "with_hit": 43, "time": "2026-12-02T18:53:30+00:00"}
+{"source": "data.virginia.gov", "query": "audited", "read": 50, "with_hit": 3, "time": "2026-12-02T18:53:32+00:00"}
+{"source": "data.virginia.gov", "query": "curated", "read": 28, "with_hit": 11, "time": "2026-12-02T18:53:34+00:00"}
+{"source": "data.virginia.gov", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:35+00:00"}
+{"source": "data.virginia.gov", "query": "known errors", "read": 12, "with_hit": 9, "time": "2026-12-02T18:53:37+00:00"}
+{"source": "data.virginia.gov", "query": "duplicate records", "read": 5, "with_hit": 4, "time": "2026-12-02T18:53:38+00:00"}
+{"source": "data.virginia.gov", "query": "data entry errors", "read": 50, "with_hit": 1, "time": "2026-12-02T18:53:40+00:00"}
+{"source": "data.virginia.gov", "query": "missing values", "read": 20, "with_hit": 0, "time": "2026-12-02T18:53:42+00:00"}
+{"source": "data.virginia.gov", "query": "suppressed", "read": 50, "with_hit": 1, "time": "2026-12-02T18:53:44+00:00"}
+{"source": "data.virginia.gov", "query": "redacted", "read": 6, "with_hit": 0, "time": "2026-12-02T18:53:45+00:00"}
+{"source": "data.virginia.gov", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:47+00:00"}
+{"source": "data.virginia.gov", "query": "sentinel", "read": 4, "with_hit": 2, "time": "2026-12-02T18:53:48+00:00"}
+{"source": "data.virginia.gov", "query": "\"suppressed\"", "read": 50, "with_hit": 1, "time": "2026-12-02T18:53:50+00:00"}
+{"source": "data.virginia.gov", "query": "\"redacted\"", "read": 6, "with_hit": 0, "time": "2026-12-02T18:53:51+00:00"}
+{"source": "data.virginia.gov", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:53:53+00:00"}
+{"source": "data.virginia.gov", "query": "\"data quality issues\"", "read": 5, "with_hit": 0, "time": "2026-12-02T18:53:55+00:00"}
+{"source": "data.virginia.gov", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:53:56+00:00"}
+{"source": "data.virginia.gov", "query": "\"errata\"", "read": 46, "with_hit": 0, "time": "2026-12-02T18:53:58+00:00"}
+{"source": "data.virginia.gov", "query": "\"duplicate records\"", "read": 1, "with_hit": 1, "time": "2026-12-02T18:54:00+00:00"}
+{"source": "data.virginia.gov", "query": "\"missing values\"", "read": 5, "with_hit": 0, "time": "2026-12-02T18:54:01+00:00"}
+{"source": "data.virginia.gov", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:03+00:00"}
+{"source": "data.virginia.gov", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:04+00:00"}
+{"source": "data.virginia.gov", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:06+00:00"}
+{"source": "data.virginia.gov", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 1, "time": "2026-12-02T18:54:07+00:00"}
+{"source": "data.virginia.gov", "query": "Census Bureau", "read": 50, "with_hit": 4, "time": "2026-12-02T18:54:09+00:00"}
+{"source": "data.virginia.gov", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:11+00:00"}
+{"source": "data.virginia.gov", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:12+00:00"}
+{"source": "data.virginia.gov", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:14+00:00"}
+{"source": "data.virginia.gov", "query": "Office for National Statistics", "read": 50, "with_hit": 1, "time": "2026-12-02T18:54:16+00:00"}
+{"source": "data.virginia.gov", "query": "Statistics Canada", "read": 12, "with_hit": 1, "time": "2026-12-02T18:54:17+00:00"}
+{"source": "data.virginia.gov", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:18+00:00"}
+{"source": "data.gouv.fr", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:20+00:00"}
+{"source": "data.gouv.fr", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:22+00:00"}
+{"source": "data.gouv.fr", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:24+00:00"}
+{"source": "data.gouv.fr", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:25+00:00"}
+{"source": "data.gouv.fr", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:27+00:00"}
+{"source": "data.gouv.fr", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:29+00:00"}
+{"source": "data.gouv.fr", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:30+00:00"}
+{"source": "data.gouv.fr", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:32+00:00"}
+{"source": "data.gouv.fr", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:34+00:00"}
+{"source": "data.gouv.fr", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:35+00:00"}
+{"source": "data.gouv.fr", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:37+00:00"}
+{"source": "data.gouv.fr", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:39+00:00"}
+{"source": "data.gouv.fr", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:40+00:00"}
+{"source": "data.gouv.fr", "query": "sentinel", "read": 1, "with_hit": 1, "time": "2026-12-02T18:54:42+00:00"}
+{"source": "data.gouv.fr", "query": "\"suppressed\"", "read": 1, "with_hit": 0, "time": "2026-12-02T18:54:44+00:00"}
+{"source": "data.gouv.fr", "query": "\"redacted\"", "read": 1, "with_hit": 0, "time": "2026-12-02T18:54:45+00:00"}
+{"source": "data.gouv.fr", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:48+00:00"}
+{"source": "data.gouv.fr", "query": "\"data quality issues\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:54:51+00:00"}
+{"source": "data.gouv.fr", "query": "\"known errors\"", "read": 1, "with_hit": 0, "time": "2026-12-02T18:54:53+00:00"}
+{"source": "data.gouv.fr", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:54+00:00"}
+{"source": "data.gouv.fr", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:56+00:00"}
+{"source": "data.gouv.fr", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:54:58+00:00"}
+{"source": "data.gouv.fr", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:00+00:00"}
+{"source": "data.gouv.fr", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:01+00:00"}
+{"source": "data.gouv.fr", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:03+00:00"}
+{"source": "data.gouv.fr", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:05+00:00"}
+{"source": "data.gouv.fr", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:06+00:00"}
+{"source": "data.gouv.fr", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:08+00:00"}
+{"source": "data.gouv.fr", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:10+00:00"}
+{"source": "data.gouv.fr", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:11+00:00"}
+{"source": "data.gouv.fr", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:13+00:00"}
+{"source": "data.gouv.fr", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:15+00:00"}
+{"source": "data.gouv.fr", "query": "Eurostat", "read": 2, "with_hit": 0, "time": "2026-12-02T18:55:17+00:00"}
+{"source": "opendata.dk", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:19+00:00"}
+{"source": "opendata.dk", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:21+00:00"}
+{"source": "opendata.dk", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:23+00:00"}
+{"source": "opendata.dk", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:25+00:00"}
+{"source": "opendata.dk", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:27+00:00"}
+{"source": "opendata.dk", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:29+00:00"}
+{"source": "opendata.dk", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:31+00:00"}
+{"source": "opendata.dk", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:33+00:00"}
+{"source": "opendata.dk", "query": "data entry errors", "read": 1, "with_hit": 0, "time": "2026-12-02T18:55:35+00:00"}
+{"source": "opendata.dk", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:37+00:00"}
+{"source": "opendata.dk", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:39+00:00"}
+{"source": "opendata.dk", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:41+00:00"}
+{"source": "opendata.dk", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:43+00:00"}
+{"source": "opendata.dk", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:45+00:00"}
+{"source": "opendata.dk", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:47+00:00"}
+{"source": "opendata.dk", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:49+00:00"}
+{"source": "opendata.dk", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:52+00:00"}
+{"source": "opendata.dk", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:53+00:00"}
+{"source": "opendata.dk", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:56+00:00"}
+{"source": "opendata.dk", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:55:58+00:00"}
+{"source": "opendata.dk", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:00+00:00"}
+{"source": "opendata.dk", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:02+00:00"}
+{"source": "opendata.dk", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:05+00:00"}
+{"source": "opendata.dk", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:07+00:00"}
+{"source": "opendata.dk", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:09+00:00"}
+{"source": "opendata.dk", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:11+00:00"}
+{"source": "opendata.dk", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:13+00:00"}
+{"source": "opendata.dk", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:15+00:00"}
+{"source": "opendata.dk", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:17+00:00"}
+{"source": "opendata.dk", "query": "Department of Health", "read": 15, "with_hit": 0, "time": "2026-12-02T18:56:19+00:00"}
+{"source": "opendata.dk", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:21+00:00"}
+{"source": "opendata.dk", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:24+00:00"}
+{"source": "opendata.dk", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T18:56:26+00:00"}
+{"source": "zenodo.org", "query": "validated", "read": 50, "with_hit": 19, "time": "2026-12-02T18:56:31+00:00"}
+{"source": "zenodo.org", "query": "verified", "read": 50, "with_hit": 15, "time": "2026-12-02T18:56:36+00:00"}
+{"source": "zenodo.org", "query": "quality assured", "read": 50, "with_hit": 15, "time": "2026-12-02T18:56:40+00:00"}
+{"source": "zenodo.org", "query": "audited", "read": 50, "with_hit": 40, "time": "2026-12-02T18:56:44+00:00"}
+{"source": "zenodo.org", "query": "curated", "read": 50, "with_hit": 30, "time": "2026-12-02T18:56:49+00:00"}
+{"source": "zenodo.org", "query": "reviewed", "read": 50, "with_hit": 11, "time": "2026-12-02T18:56:53+00:00"}
+{"source": "zenodo.org", "query": "known errors", "read": 50, "with_hit": 27, "time": "2026-12-02T18:56:58+00:00"}
+{"source": "zenodo.org", "query": "duplicate records", "read": 50, "with_hit": 37, "time": "2026-12-02T18:57:03+00:00"}
+{"source": "zenodo.org", "query": "data entry errors", "read": 50, "with_hit": 8, "time": "2026-12-02T18:57:08+00:00"}
+{"source": "zenodo.org", "query": "missing values", "read": 50, "with_hit": 1, "time": "2026-12-02T18:57:12+00:00"}
+{"source": "zenodo.org", "query": "suppressed", "read": 50, "with_hit": 2, "time": "2026-12-02T18:57:17+00:00"}
+{"source": "zenodo.org", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-02T18:57:21+00:00"}
+{"source": "zenodo.org", "query": "placeholder", "read": 50, "with_hit": 39, "time": "2026-12-02T18:57:26+00:00"}
+{"source": "zenodo.org", "query": "sentinel", "read": 50, "with_hit": 32, "time": "2026-12-02T18:57:29+00:00"}
+{"source": "zenodo.org", "query": "\"suppressed\"", "read": 50, "with_hit": 2, "time": "2026-12-02T18:57:34+00:00"}
+{"source": "zenodo.org", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:57:38+00:00"}
+{"source": "zenodo.org", "query": "\"not reported\"", "read": 50, "with_hit": 1, "time": "2026-12-02T18:57:42+00:00"}
+{"source": "zenodo.org", "query": "\"data quality issues\"", "read": 41, "with_hit": 12, "time": "2026-12-02T18:57:47+00:00"}
+{"source": "zenodo.org", "query": "\"known errors\"", "read": 6, "with_hit": 6, "time": "2026-12-02T18:57:51+00:00"}
+{"source": "zenodo.org", "query": "\"errata\"", "read": 50, "with_hit": 4, "time": "2026-12-02T18:57:58+00:00"}
+{"source": "zenodo.org", "query": "\"duplicate records\"", "read": 50, "with_hit": 49, "time": "2026-12-02T18:58:02+00:00"}
+{"source": "zenodo.org", "query": "\"missing values\"", "read": 50, "with_hit": 1, "time": "2026-12-02T18:58:06+00:00"}
+{"source": "zenodo.org", "query": "\"incomplete records\"", "read": 21, "with_hit": 5, "time": "2026-12-02T18:58:09+00:00"}
+{"source": "zenodo.org", "query": "Centers for Medicare", "read": 50, "with_hit": 8, "time": "2026-12-02T18:58:14+00:00"}
+{"source": "zenodo.org", "query": "Centers for Disease Control", "read": 50, "with_hit": 11, "time": "2026-12-02T18:58:20+00:00"}
+{"source": "zenodo.org", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 5, "time": "2026-12-02T18:58:24+00:00"}
+{"source": "zenodo.org", "query": "Census Bureau", "read": 50, "with_hit": 5, "time": "2026-12-02T18:58:29+00:00"}
+{"source": "zenodo.org", "query": "National Center for Education Statistics", "read": 50, "with_hit": 9, "time": "2026-12-02T18:58:33+00:00"}
+{"source": "zenodo.org", "query": "Health and Human Services", "read": 50, "with_hit": 7, "time": "2026-12-02T18:58:38+00:00"}
+{"source": "zenodo.org", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T18:58:42+00:00"}
+{"source": "zenodo.org", "query": "Office for National Statistics", "read": 50, "with_hit": 3, "time": "2026-12-02T18:58:47+00:00"}
+{"source": "zenodo.org", "query": "Statistics Canada", "read": 50, "with_hit": 33, "time": "2026-12-02T18:58:52+00:00"}
+{"source": "zenodo.org", "query": "Eurostat", "read": 50, "with_hit": 6, "time": "2026-12-02T18:58:56+00:00"}
+{"source": "kaggle.com", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-02T18:58:59+00:00"}
+{"source": "kaggle.com", "query": "verified", "read": 50, "with_hit": 29, "time": "2026-12-02T18:59:01+00:00"}
+{"source": "kaggle.com", "query": "quality assured", "read": 12, "with_hit": 0, "time": "2026-12-02T18:59:03+00:00"}
+{"source": "kaggle.com", "query": "audited", "read": 50, "with_hit": 11, "time": "2026-12-02T18:59:05+00:00"}
+{"source": "kaggle.com", "query": "curated", "read": 50, "with_hit": 39, "time": "2026-12-02T18:59:08+00:00"}
+{"source": "kaggle.com", "query": "reviewed", "read": 50, "with_hit": 2, "time": "2026-12-02T18:59:10+00:00"}
+{"source": "kaggle.com", "query": "known errors", "read": 50, "with_hit": 2, "time": "2026-12-02T18:59:12+00:00"}
+{"source": "kaggle.com", "query": "duplicate records", "read": 50, "with_hit": 2, "time": "2026-12-02T18:59:14+00:00"}
+{"source": "kaggle.com", "query": "data entry errors", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:17+00:00"}
+{"source": "kaggle.com", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:19+00:00"}
+{"source": "kaggle.com", "query": "suppressed", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:21+00:00"}
+{"source": "kaggle.com", "query": "redacted", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:23+00:00"}
+{"source": "kaggle.com", "query": "placeholder", "read": 50, "with_hit": 1, "time": "2026-12-02T18:59:26+00:00"}
+{"source": "kaggle.com", "query": "sentinel", "read": 50, "with_hit": 7, "time": "2026-12-02T18:59:28+00:00"}
+{"source": "kaggle.com", "query": "\"suppressed\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:30+00:00"}
+{"source": "kaggle.com", "query": "\"redacted\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:32+00:00"}
+{"source": "kaggle.com", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:35+00:00"}
+{"source": "kaggle.com", "query": "\"data quality issues\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:37+00:00"}
+{"source": "kaggle.com", "query": "\"known errors\"", "read": 2, "with_hit": 0, "time": "2026-12-02T18:59:39+00:00"}
+{"source": "kaggle.com", "query": "\"errata\"", "read": 10, "with_hit": 0, "time": "2026-12-02T18:59:41+00:00"}
+{"source": "kaggle.com", "query": "\"duplicate records\"", "read": 50, "with_hit": 1, "time": "2026-12-02T18:59:43+00:00"}
+{"source": "kaggle.com", "query": "\"missing values\"", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:45+00:00"}
+{"source": "kaggle.com", "query": "\"incomplete records\"", "read": 33, "with_hit": 0, "time": "2026-12-02T18:59:47+00:00"}
+{"source": "kaggle.com", "query": "Centers for Medicare", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:49+00:00"}
+{"source": "kaggle.com", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:52+00:00"}
+{"source": "kaggle.com", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:54+00:00"}
+{"source": "kaggle.com", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:56+00:00"}
+{"source": "kaggle.com", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T18:59:58+00:00"}
+{"source": "kaggle.com", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-02T19:00:01+00:00"}
+{"source": "kaggle.com", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T19:00:03+00:00"}
+{"source": "kaggle.com", "query": "Office for National Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T19:00:05+00:00"}
+{"source": "kaggle.com", "query": "Statistics Canada", "read": 50, "with_hit": 0, "time": "2026-12-02T19:00:08+00:00"}
+{"source": "kaggle.com", "query": "Eurostat", "read": 50, "with_hit": 0, "time": "2026-12-02T19:00:10+00:00"}
+{"source": "huggingface.co", "query": "validated", "read": 50, "with_hit": 10, "time": "2026-12-02T19:00:11+00:00"}
+{"source": "huggingface.co", "query": "verified", "read": 50, "with_hit": 22, "time": "2026-12-02T19:00:13+00:00"}
+{"source": "huggingface.co", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:14+00:00"}
+{"source": "huggingface.co", "query": "audited", "read": 45, "with_hit": 41, "time": "2026-12-02T19:00:16+00:00"}
+{"source": "huggingface.co", "query": "curated", "read": 50, "with_hit": 27, "time": "2026-12-02T19:00:17+00:00"}
+{"source": "huggingface.co", "query": "reviewed", "read": 50, "with_hit": 6, "time": "2026-12-02T19:00:18+00:00"}
+{"source": "huggingface.co", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:20+00:00"}
+{"source": "huggingface.co", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:21+00:00"}
+{"source": "huggingface.co", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:23+00:00"}
+{"source": "huggingface.co", "query": "missing values", "read": 1, "with_hit": 0, "time": "2026-12-02T19:00:24+00:00"}
+{"source": "huggingface.co", "query": "suppressed", "read": 3, "with_hit": 0, "time": "2026-12-02T19:00:25+00:00"}
+{"source": "huggingface.co", "query": "redacted", "read": 9, "with_hit": 0, "time": "2026-12-02T19:00:27+00:00"}
+{"source": "huggingface.co", "query": "placeholder", "read": 50, "with_hit": 32, "time": "2026-12-02T19:00:28+00:00"}
+{"source": "huggingface.co", "query": "sentinel", "read": 50, "with_hit": 19, "time": "2026-12-02T19:00:30+00:00"}
+{"source": "huggingface.co", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:31+00:00"}
+{"source": "huggingface.co", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:33+00:00"}
+{"source": "huggingface.co", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:34+00:00"}
+{"source": "huggingface.co", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:35+00:00"}
+{"source": "huggingface.co", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:37+00:00"}
+{"source": "huggingface.co", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:38+00:00"}
+{"source": "huggingface.co", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:39+00:00"}
+{"source": "huggingface.co", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:41+00:00"}
+{"source": "huggingface.co", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:42+00:00"}
+{"source": "huggingface.co", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:44+00:00"}
+{"source": "huggingface.co", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:45+00:00"}
+{"source": "huggingface.co", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:46+00:00"}
+{"source": "huggingface.co", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:48+00:00"}
+{"source": "huggingface.co", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:49+00:00"}
+{"source": "huggingface.co", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:50+00:00"}
+{"source": "huggingface.co", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:52+00:00"}
+{"source": "huggingface.co", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:53+00:00"}
+{"source": "huggingface.co", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T19:00:54+00:00"}
+{"source": "huggingface.co", "query": "Eurostat", "read": 8, "with_hit": 0, "time": "2026-12-02T19:00:56+00:00"}
+{"source": "data.gov.au", "query": "validated", "read": 50, "with_hit": 3, "time": "2026-12-02T19:00:58+00:00"}
+{"source": "data.gov.au", "query": "verified", "read": 50, "with_hit": 29, "time": "2026-12-02T19:01:00+00:00"}
+{"source": "data.gov.au", "query": "quality assured", "read": 50, "with_hit": 37, "time": "2026-12-02T19:01:02+00:00"}
+{"source": "data.gov.au", "query": "audited", "read": 50, "with_hit": 3, "time": "2026-12-02T19:01:04+00:00"}
+{"source": "data.gov.au", "query": "curated", "read": 50, "with_hit": 29, "time": "2026-12-02T19:01:06+00:00"}
+{"source": "data.gov.au", "query": "reviewed", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:08+00:00"}
+{"source": "data.gov.au", "query": "known errors", "read": 50, "with_hit": 23, "time": "2026-12-02T19:01:09+00:00"}
+{"source": "data.gov.au", "query": "duplicate records", "read": 50, "with_hit": 32, "time": "2026-12-02T19:01:11+00:00"}
+{"source": "data.gov.au", "query": "data entry errors", "read": 50, "with_hit": 49, "time": "2026-12-02T19:01:13+00:00"}
+{"source": "data.gov.au", "query": "missing values", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:15+00:00"}
+{"source": "data.gov.au", "query": "suppressed", "read": 50, "with_hit": 17, "time": "2026-12-02T19:01:16+00:00"}
+{"source": "data.gov.au", "query": "redacted", "read": 29, "with_hit": 0, "time": "2026-12-02T19:01:18+00:00"}
+{"source": "data.gov.au", "query": "placeholder", "read": 23, "with_hit": 3, "time": "2026-12-02T19:01:20+00:00"}
+{"source": "data.gov.au", "query": "sentinel", "read": 50, "with_hit": 3, "time": "2026-12-02T19:01:22+00:00"}
+{"source": "data.gov.au", "query": "\"suppressed\"", "read": 50, "with_hit": 17, "time": "2026-12-02T19:01:23+00:00"}
+{"source": "data.gov.au", "query": "\"redacted\"", "read": 29, "with_hit": 0, "time": "2026-12-02T19:01:25+00:00"}
+{"source": "data.gov.au", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:27+00:00"}
+{"source": "data.gov.au", "query": "\"data quality issues\"", "read": 38, "with_hit": 14, "time": "2026-12-02T19:01:29+00:00"}
+{"source": "data.gov.au", "query": "\"known errors\"", "read": 50, "with_hit": 8, "time": "2026-12-02T19:01:31+00:00"}
+{"source": "data.gov.au", "query": "\"errata\"", "read": 50, "with_hit": 3, "time": "2026-12-02T19:01:32+00:00"}
+{"source": "data.gov.au", "query": "\"duplicate records\"", "read": 22, "with_hit": 13, "time": "2026-12-02T19:01:34+00:00"}
+{"source": "data.gov.au", "query": "\"missing values\"", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:36+00:00"}
+{"source": "data.gov.au", "query": "\"incomplete records\"", "read": 6, "with_hit": 0, "time": "2026-12-02T19:01:38+00:00"}
+{"source": "data.gov.au", "query": "Centers for Medicare", "read": 21, "with_hit": 0, "time": "2026-12-02T19:01:40+00:00"}
+{"source": "data.gov.au", "query": "Centers for Disease Control", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:42+00:00"}
+{"source": "data.gov.au", "query": "Bureau of Labor Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:45+00:00"}
+{"source": "data.gov.au", "query": "Census Bureau", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:47+00:00"}
+{"source": "data.gov.au", "query": "National Center for Education Statistics", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:49+00:00"}
+{"source": "data.gov.au", "query": "Health and Human Services", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:51+00:00"}
+{"source": "data.gov.au", "query": "Department of Health", "read": 50, "with_hit": 0, "time": "2026-12-02T19:01:53+00:00"}
+{"source": "data.gov.au", "query": "Office for National Statistics", "read": 50, "with_hit": 5, "time": "2026-12-02T19:01:55+00:00"}
+{"source": "data.gov.au", "query": "Statistics Canada", "read": 50, "with_hit": 4, "time": "2026-12-02T19:01:57+00:00"}
+{"source": "data.gov.au", "query": "Eurostat", "read": 4, "with_hit": 1, "time": "2026-12-02T19:01:59+00:00"}
+{"source": "data.govt.nz", "query": "validated", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:00+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "verified", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:01+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "quality assured", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:03+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "audited", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:04+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:05+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "reviewed", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:06+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "known errors", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:08+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "duplicate records", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:09+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "data entry errors", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:10+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "missing values", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:12+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "suppressed", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:13+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "redacted", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:14+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:16+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:17+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"suppressed\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:18+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"redacted\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:20+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"not reported\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:21+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"data quality issues\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:22+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"known errors\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:24+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:25+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"duplicate records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:26+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"missing values\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:28+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "\"incomplete records\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:29+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:30+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Centers for Disease Control", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:32+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Bureau of Labor Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:33+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Census Bureau", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:34+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "National Center for Education Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:35+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Health and Human Services", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:37+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Department of Health", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:38+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:39+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:40+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.govt.nz", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:42+00:00", "error": "ValueError: the answer is not JSON (a challenge or error page): <!DOCTYPE html> <html> <head> <noscript> <title>Pardon Our Inter"}
+{"source": "data.sfgov.org", "query": "validated", "read": 30, "with_hit": 4, "time": "2026-12-02T19:02:44+00:00"}
+{"source": "data.sfgov.org", "query": "verified", "read": 11, "with_hit": 6, "time": "2026-12-02T19:02:45+00:00"}
+{"source": "data.sfgov.org", "query": "quality assured", "read": 13, "with_hit": 13, "time": "2026-12-02T19:02:47+00:00"}
+{"source": "data.sfgov.org", "query": "audited", "read": 5, "with_hit": 1, "time": "2026-12-02T19:02:49+00:00"}
+{"source": "data.sfgov.org", "query": "curated", "read": 0, "with_hit": 0, "time": "2026-12-02T19:02:50+00:00"}
+{"source": "data.sfgov.org", "query": "reviewed", "read": 50, "with_hit": 5, "time": "2026-12-02T19:02:52+00:00"}
+{"source": "data.sfgov.org", "query": "known errors", "read": 4, "with_hit": 3, "time": "2026-12-02T19:02:54+00:00"}
+{"source": "data.sfgov.org", "query": "duplicate records", "read": 6, "with_hit": 5, "time": "2026-12-02T19:02:56+00:00"}
+{"source": "data.sfgov.org", "query": "data entry errors", "read": 3, "with_hit": 2, "time": "2026-12-02T19:02:58+00:00"}
+{"source": "data.sfgov.org", "query": "missing values", "read": 3, "with_hit": 0, "time": "2026-12-02T19:03:00+00:00"}
+{"source": "data.sfgov.org", "query": "suppressed", "read": 7, "with_hit": 0, "time": "2026-12-02T19:03:01+00:00"}
+{"source": "data.sfgov.org", "query": "redacted", "read": 12, "with_hit": 0, "time": "2026-12-02T19:03:03+00:00"}
+{"source": "data.sfgov.org", "query": "placeholder", "read": 0, "with_hit": 0, "time": "2026-12-02T19:03:05+00:00"}
+{"source": "data.sfgov.org", "query": "sentinel", "read": 0, "with_hit": 0, "time": "2026-12-02T19:03:06+00:00"}
+{"source": "data.sfgov.org", "query": "\"suppressed\"", "read": 7, "with_hit": 0, "time": "2026-12-02T19:03:08+00:00"}
+{"source": "data.sfgov.org", "query": "\"redacted\"", "read": 12, "with_hit": 0, "time": "2026-12-02T19:03:10+00:00"}
+{"source": "data.sfgov.org", "query": "\"not reported\"", "read": 50, "with_hit": 0, "time": "2026-12-02T19:03:12+00:00"}
+{"source": "data.sfgov.org", "query": "\"data quality issues\"", "read": 6, "with_hit": 1, "time": "2026-12-02T19:03:18+00:00"}
+{"source": "data.sfgov.org", "query": "\"known errors\"", "read": 4, "with_hit": 3, "time": "2026-12-02T19:03:24+00:00"}
+{"source": "data.sfgov.org", "query": "\"errata\"", "read": 0, "with_hit": 0, "time": "2026-12-02T19:03:31+00:00"}
+{"source": "data.sfgov.org", "query": "\"duplicate records\"", "read": 6, "with_hit": 5, "time": "2026-12-02T19:03:34+00:00"}
+{"source": "data.sfgov.org", "query": "\"missing values\"", "read": 3, "with_hit": 0, "time": "2026-12-02T19:03:39+00:00"}
+{"source": "data.sfgov.org", "query": "\"incomplete records\"", "read": 7, "with_hit": 0, "time": "2026-12-02T19:03:43+00:00"}
+{"source": "data.sfgov.org", "query": "Centers for Medicare", "read": 0, "with_hit": 0, "time": "2026-12-02T19:03:46+00:00"}
+{"source": "data.sfgov.org", "query": "Centers for Disease Control", "read": 1, "with_hit": 0, "time": "2026-12-02T19:03:50+00:00"}
+{"source": "data.sfgov.org", "query": "Bureau of Labor Statistics", "read": 1, "with_hit": 0, "time": "2026-12-02T19:03:53+00:00"}
+{"source": "data.sfgov.org", "query": "Census Bureau", "read": 10, "with_hit": 0, "time": "2026-12-02T19:03:55+00:00"}
+{"source": "data.sfgov.org", "query": "National Center for Education Statistics", "read": 14, "with_hit": 1, "time": "2026-12-02T19:04:01+00:00"}
+{"source": "data.sfgov.org", "query": "Health and Human Services", "read": 2, "with_hit": 0, "time": "2026-12-02T19:04:04+00:00"}
+{"source": "data.sfgov.org", "query": "Department of Health", "read": 50, "with_hit": 10, "time": "2026-12-02T19:04:07+00:00"}
+{"source": "data.sfgov.org", "query": "Office for National Statistics", "read": 0, "with_hit": 0, "time": "2026-12-02T19:04:08+00:00"}
+{"source": "data.sfgov.org", "query": "Statistics Canada", "read": 0, "with_hit": 0, "time": "2026-12-02T19:04:10+00:00"}
+{"source": "data.sfgov.org", "query": "Eurostat", "read": 0, "with_hit": 0, "time": "2026-12-02T19:04:12+00:00"}
+{"source": "web search (step 10)", "query": "Centers for Medicare \"suppressed\" data file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}
+{"source": "web search (step 10)", "query": "Centers for Medicare \"data quality\" known errors file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}
+{"source": "web search (step 10)", "query": "Centers for Medicare validated data file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}
+{"source": "web search (step 10)", "query": "Centers for Disease Control \"suppressed\" data file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}
+{"source": "web search (step 10)", "query": "Centers for Disease Control \"data quality\" known errors file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}
+{"source": "web search (step 10)", "query": "Centers for Disease Control validated data file", "read": 10, "with_hit": 0, "time": "2026-12-02T19:10:00+00:00", "note": "agency and publisher pages, not catalog records: no licence or file list in a source's metadata, so none enters the pool"}

@@ -1,0 +1,501 @@
+{
+ "seed": 12,
+ "drawn": [
+  {
+   "id": "B-U264",
+   "pass": 1,
+   "kind": 4,
+   "family": "eeg eye state",
+   "publisher_key": "oliver roesler",
+   "time_ordered": true,
+   "source": "uci"
+  },
+  {
+   "id": "B-U270",
+   "pass": 1,
+   "kind": 4,
+   "family": "gas sensor array drift at different concentrations",
+   "publisher_key": "alexander vergara",
+   "time_ordered": true,
+   "source": "uci"
+  },
+  {
+   "id": "B-O46888",
+   "pass": 2,
+   "kind": 4,
+   "family": "physionet sepsis",
+   "publisher_key": "physionet.org",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O1509",
+   "pass": 2,
+   "kind": 4,
+   "family": "walking activity",
+   "publisher_key": "archive.ics.uci.edu",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O43920",
+   "pass": 2,
+   "kind": 4,
+   "family": "kdd internet usage",
+   "publisher_key": "kdd.ics.uci.edu",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-U158",
+   "pass": 2,
+   "kind": 4,
+   "family": "poker hand",
+   "publisher_key": "robert cattral",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-P05",
+   "pass": 2,
+   "kind": 4,
+   "family": "rsbs mom multifamily on site survey measure level new york state residential statewide baseline study",
+   "publisher_key": "new york state energy research and development authority",
+   "time_ordered": false,
+   "source": "data.ny.gov"
+  },
+  {
+   "id": "B-O351",
+   "pass": 2,
+   "kind": 4,
+   "family": "codrna",
+   "publisher_key": "csie.ntu.edu.tw",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46969",
+   "pass": 2,
+   "kind": 4,
+   "family": "naticusdroid",
+   "publisher_key": "doi.org",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46298",
+   "pass": 2,
+   "kind": 4,
+   "family": "electrical grid stability simulated classification",
+   "publisher_key": "archive.ics.uci.edu",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46911",
+   "pass": 2,
+   "kind": 4,
+   "family": "bank customer churn",
+   "publisher_key": "kaggle.com/gauravtopre",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-U1013",
+   "pass": 2,
+   "kind": 4,
+   "family": "synthetic circle data set",
+   "publisher_key": "uci 1013",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-U367",
+   "pass": 2,
+   "kind": 4,
+   "family": "dota2 games results",
+   "publisher_key": "stephen tridgell",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-O42468",
+   "pass": 2,
+   "kind": 4,
+   "family": "hls4ml lhc jets hlf",
+   "publisher_key": "zenodo.org",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O47039",
+   "pass": 2,
+   "kind": 4,
+   "family": "criteo uplift balanced",
+   "publisher_key": "ailab.criteo.com",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-U827",
+   "pass": 2,
+   "kind": 4,
+   "family": "sepsis survival minimal clinical records",
+   "publisher_key": "davide chicco",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-O45579",
+   "pass": 2,
+   "kind": 4,
+   "family": "microsoft",
+   "publisher_key": "microsoft.com",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-P04",
+   "pass": 2,
+   "kind": 4,
+   "family": "rsbs single family on site inspections measure level new york state residential statewide baseline study",
+   "publisher_key": "new york state energy research and development authority",
+   "time_ordered": false,
+   "source": "data.ny.gov"
+  },
+  {
+   "id": "B-O1483",
+   "pass": 2,
+   "kind": 4,
+   "family": "ldpa",
+   "publisher_key": "archive.ics.uci.edu",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O47588",
+   "pass": 2,
+   "kind": 4,
+   "family": "marketing income",
+   "publisher_key": "sci2s.ugr.es",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46868",
+   "pass": 2,
+   "kind": 4,
+   "family": "phishing legitimate full",
+   "publisher_key": "kaggle.com/shashwatwork",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O1046",
+   "pass": 2,
+   "kind": 4,
+   "family": "mozilla4",
+   "publisher_key": "promisedata.org",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O381",
+   "pass": 2,
+   "kind": 4,
+   "family": "ipums la small",
+   "publisher_key": "archive.ics.uci.edu",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O45577",
+   "pass": 2,
+   "kind": 4,
+   "family": "give me some credit",
+   "publisher_key": "kaggle.com/givemesomecredit",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-P01",
+   "pass": 2,
+   "kind": 4,
+   "family": "2008 09 class size school level detail",
+   "publisher_key": "department of education doe",
+   "time_ordered": false,
+   "source": "data.cityofnewyork.us"
+  },
+  {
+   "id": "B-U372",
+   "pass": 2,
+   "kind": 4,
+   "family": "htru2",
+   "publisher_key": "robert lyon",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-O46670",
+   "pass": 2,
+   "kind": 4,
+   "family": "ott",
+   "publisher_key": "kaggle.com/otto-group-product-classification-challenge",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-U942",
+   "pass": 2,
+   "kind": 4,
+   "family": "rt iot2022",
+   "publisher_key": "b s",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-O46924",
+   "pass": 2,
+   "kind": 4,
+   "family": "e commereshippingdata",
+   "publisher_key": "kaggle.com/prachi13",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O1040",
+   "pass": 2,
+   "kind": 4,
+   "family": "sylva prior",
+   "publisher_key": "agnostic.inf.ethz.ch",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46955",
+   "pass": 2,
+   "kind": 4,
+   "family": "sdss17",
+   "publisher_key": "kaggle.com/fedesoriano",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O45567",
+   "pass": 2,
+   "kind": 4,
+   "family": "hcdr main",
+   "publisher_key": "kaggle.com/home-credit-default-risk",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-O46920",
+   "pass": 2,
+   "kind": 4,
+   "family": "customer satisfaction in airline",
+   "publisher_key": "kaggle.com/yakhyojon",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-U887",
+   "pass": 2,
+   "kind": 4,
+   "family": "national health and nutrition health survey 2013 2014 nhanes age prediction subset",
+   "publisher_key": "na na",
+   "time_ordered": false,
+   "source": "uci"
+  },
+  {
+   "id": "B-O46859",
+   "pass": 2,
+   "kind": 4,
+   "family": "santander customer satisfaction",
+   "publisher_key": "kaggle.com/santander-customer-satisfaction",
+   "time_ordered": false,
+   "source": "openml"
+  },
+  {
+   "id": "B-P03",
+   "pass": 2,
+   "kind": 4,
+   "family": "housing maintenance code violations",
+   "publisher_key": "department of housing preservation and development hpd",
+   "time_ordered": false,
+   "source": "data.cityofnewyork.us"
+  }
+ ],
+ "time_ordered_minimum": 15,
+ "caps": {
+  "family": 1,
+  "publisher_or_suite": 10
+ },
+ "order": [
+  "B-O46888",
+  "B-O1509",
+  "B-O43920",
+  "B-U148",
+  "B-U158",
+  "B-P05",
+  "B-O351",
+  "B-U146",
+  "B-O46969",
+  "B-O46298",
+  "B-O46911",
+  "B-U1013",
+  "B-O46841",
+  "B-U367",
+  "B-U722",
+  "B-O42468",
+  "B-O47039",
+  "B-U827",
+  "B-U264",
+  "B-O45579",
+  "B-P04",
+  "B-O46919",
+  "B-O46853",
+  "B-O1483",
+  "B-O47588",
+  "B-O46868",
+  "B-O1046",
+  "B-O381",
+  "B-O45577",
+  "B-O354",
+  "B-O45578",
+  "B-P01",
+  "B-U372",
+  "B-U270",
+  "B-O46670",
+  "B-P02",
+  "B-U891",
+  "B-U942",
+  "B-O46924",
+  "B-O1040",
+  "B-O46955",
+  "B-O45567",
+  "B-O46920",
+  "B-U887",
+  "B-P06",
+  "B-U59",
+  "B-O46859",
+  "B-P03"
+ ],
+ "replacements": [],
+ "skips": [
+  {
+   "id": "B-U148",
+   "pass": 1,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-U148",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-U146",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-O46841",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-U722",
+   "pass": 2,
+   "reason": "family already taken: naticusdroid"
+  },
+  {
+   "id": "B-O46919",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-O46853",
+   "pass": 2,
+   "reason": "family already taken: sepsis survival minimal clinical records"
+  },
+  {
+   "id": "B-O354",
+   "pass": 2,
+   "reason": "family already taken: poker hand"
+  },
+  {
+   "id": "B-O45578",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-P02",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-U891",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-P06",
+   "pass": 2,
+   "reason": "not eligible"
+  },
+  {
+   "id": "B-U59",
+   "pass": 2,
+   "reason": "not eligible"
+  }
+ ],
+ "counts": {
+  "kind": {
+   "4": 36
+  },
+  "source": {
+   "openml": 23,
+   "uci": 9,
+   "data.cityofnewyork.us": 2,
+   "data.ny.gov": 2
+  },
+  "publisher_key": {
+   "archive.ics.uci.edu": 4,
+   "new york state energy research and development authority": 2,
+   "agnostic.inf.ethz.ch": 1,
+   "ailab.criteo.com": 1,
+   "alexander vergara": 1,
+   "b s": 1,
+   "csie.ntu.edu.tw": 1,
+   "davide chicco": 1,
+   "department of education doe": 1,
+   "department of housing preservation and development hpd": 1,
+   "doi.org": 1,
+   "kaggle.com/fedesoriano": 1,
+   "kaggle.com/gauravtopre": 1,
+   "kaggle.com/givemesomecredit": 1,
+   "kaggle.com/home-credit-default-risk": 1,
+   "kaggle.com/otto-group-product-classification-challenge": 1,
+   "kaggle.com/prachi13": 1,
+   "kaggle.com/santander-customer-satisfaction": 1,
+   "kaggle.com/shashwatwork": 1,
+   "kaggle.com/yakhyojon": 1,
+   "kdd.ics.uci.edu": 1,
+   "microsoft.com": 1,
+   "na na": 1,
+   "oliver roesler": 1,
+   "physionet.org": 1,
+   "promisedata.org": 1,
+   "robert cattral": 1,
+   "robert lyon": 1,
+   "sci2s.ugr.es": 1,
+   "stephen tridgell": 1,
+   "uci 1013": 1,
+   "zenodo.org": 1
+  },
+  "time_ordered": {
+   "false": 34,
+   "true": 2
+  }
+ }
+}
