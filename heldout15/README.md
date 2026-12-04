@@ -1,0 +1,1 @@
+This folder holds the registration of held-out set 15, which includes its acceptance, and the material it publishes before any catalogue read or download (`materials/`). Results will follow beside it.

@@ -1,0 +1,14 @@
+{
+ "recorded": "2026-12-04",
+ "what": "The twin generator at the commit named here, with its tests. Twins are generated with this file and no other.",
+ "repository": "aseryx_benchmarks",
+ "commit": "c954185448156dcac86e4bbe0b44a592791b588f",
+ "files": {
+  "formula/tabular/corpus/heldout15-tools/twins.py": {
+   "sha256": "641da49b278f944fef31cb083d82c25d14407457916ddb5ccc5ec95710dddda2"
+  },
+  "formula/tabular/corpus/heldout15-tools/test_twins.py": {
+   "sha256": "14aba0f1fe30807185ffc1719f3326a36d6da11dc569f4ecc3b2786dd4674af8"
+  }
+ }
+}

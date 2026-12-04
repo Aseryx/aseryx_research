@@ -1,0 +1,22 @@
+{
+ "recorded": "2026-12-04",
+ "what": "SHA-256 of the scoring tool of each version, recorded before any set 15 catalogue read or download. Each version scores the frozen copies once with the tool named here.",
+ "tools": {
+  "0.11": {
+   "rules": "v11.0",
+   "sha256": "7aecce250d2284d8e4b2735a1682e3b74dbb302051e3a08ce4eb995e2bea80d3"
+  },
+  "0.12": {
+   "rules": "v12.0",
+   "sha256": "0d173bd59818d78ab24f5866a12d538b5af92897681c14236cd011443a446795"
+  },
+  "0.13.1": {
+   "rules": "v13.1",
+   "sha256": "595b4b39d763bc185caac3b903b661c05729676bd4718056199dd2e129e016f6"
+  },
+  "0.13.2": {
+   "rules": "v13.2",
+   "sha256": "32dacfffb0208205dd947e5232dc0ae6469108f305df660ce564e6a1fd1ed65c"
+  }
+ }
+}

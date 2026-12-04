@@ -1,0 +1,39 @@
+{
+  "catalogue_hosts": [
+    "dataverse.harvard.edu",
+    "datadryad.org",
+    "api.figshare.com",
+    "figshare.com",
+    "www.pangaea.de",
+    "ws.pangaea.de",
+    "doi.pangaea.de",
+    "zenodo.org",
+    "ec.europa.eu",
+    "data.ssb.no",
+    "statistikdatabasen.scb.se",
+    "api.scb.se",
+    "api.statbank.dk"
+  ],
+  "file_hosts": [
+    "dataverse.harvard.edu",
+    "datadryad.org",
+    "ndownloader.figshare.com",
+    "figshare.com",
+    "s3.amazonaws.com",
+    "s3-eu-west-1.amazonaws.com",
+    "download.pangaea.de",
+    "doi.pangaea.de",
+    "zenodo.org",
+    "ec.europa.eu",
+    "data.ssb.no",
+    "statistikdatabasen.scb.se",
+    "api.scb.se",
+    "api.statbank.dk"
+  ],
+  "file_host_patterns": [
+    "*.s3.amazonaws.com",
+    "*.s3.*.amazonaws.com",
+    "*.s3-eu-west-1.amazonaws.com",
+    "*.cern.ch"
+  ]
+}
