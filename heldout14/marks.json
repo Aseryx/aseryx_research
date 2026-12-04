@@ -1,0 +1,1116 @@
+{
+ "readings": {
+  "all": {
+   "all": {
+    "units": 13,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.4125,
+       "low": 0.09090909090909091,
+       "high": 0.7857142857142857,
+       "resamples": 9984
+      },
+      "dirty70": {
+       "point": 0.25,
+       "low": 0,
+       "high": 0.6,
+       "resamples": 10000
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 1,
+       "resamples": 9984
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9984
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": 0.425,
+       "low": 0.09523809523809523,
+       "high": 0.7875,
+       "resamples": 9984
+      },
+      "dirty70": {
+       "point": 0.25,
+       "low": 0,
+       "high": 0.6,
+       "resamples": 10000
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 1,
+       "resamples": 9984
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9984
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.012500000000000011,
+       "low": 0,
+       "high": 0.0714285714285714,
+       "resamples": 9984,
+       "laterAhead": 0.4052483974358974,
+       "level": 0.5947516025641025,
+       "includesZero": true
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 10000,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good90": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9984,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9984,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      }
+     }
+    }
+   },
+   "databaseStyle": {
+    "units": 0,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {}
+    }
+   },
+   "by": {
+    "defectType": {
+     "none": {
+      "files": 8,
+      "v13.1": {
+       "read": 8,
+       "dirtyBelow70": "2 of 8",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 8,
+       "dirtyBelow70": "2 of 8",
+       "goodAt90": null
+      }
+     }
+    },
+    "portal": {
+     "zenodo.org": {
+      "files": 4,
+      "v13.1": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      }
+     },
+     "data.cityofnewyork.us": {
+      "files": 3,
+      "v13.1": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      },
+      "v13.2": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      }
+     },
+     "data.ca.gov": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "1 of 1",
+       "goodAt90": "0 of 1"
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "1 of 1",
+       "goodAt90": "0 of 1"
+      }
+     },
+     "data.cms.gov": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      }
+     },
+     "data.cdc.gov": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": "0 of 1",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": "0 of 1",
+       "goodAt90": null
+      }
+     },
+     "data.gov.au": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      }
+     }
+    },
+    "format": {
+     "csv": {
+      "files": 13,
+      "v13.1": {
+       "read": 13,
+       "dirtyBelow70": "2 of 8",
+       "goodAt90": "2 of 5"
+      },
+      "v13.2": {
+       "read": 13,
+       "dirtyBelow70": "2 of 8",
+       "goodAt90": "2 of 5"
+      }
+     }
+    }
+   }
+  },
+  "E": {
+   "all": {
+    "units": 9,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.475,
+       "low": 0,
+       "high": 1,
+       "resamples": 9941
+      },
+      "dirty70": {
+       "point": 0.25,
+       "low": 0,
+       "high": 0.8,
+       "resamples": 9951
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8571428571428571,
+       "resamples": 9990
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9990
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": 0.475,
+       "low": 0,
+       "high": 1,
+       "resamples": 9941
+      },
+      "dirty70": {
+       "point": 0.25,
+       "low": 0,
+       "high": 0.8,
+       "resamples": 9951
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8571428571428571,
+       "resamples": 9990
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9990
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9941,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9951,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good90": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9990,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9990,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      }
+     }
+    }
+   },
+   "databaseStyle": {
+    "units": 0,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {}
+    }
+   },
+   "by": {
+    "defectType": {
+     "none": {
+      "files": 4,
+      "v13.1": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      }
+     }
+    },
+    "portal": {
+     "zenodo.org": {
+      "files": 4,
+      "v13.1": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 4,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": null
+      }
+     },
+     "data.cityofnewyork.us": {
+      "files": 3,
+      "v13.1": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      },
+      "v13.2": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      }
+     },
+     "data.ca.gov": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "0 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "0 of 1"
+      }
+     },
+     "data.gov.au": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      }
+     }
+    },
+    "format": {
+     "csv": {
+      "files": 9,
+      "v13.1": {
+       "read": 9,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": "2 of 5"
+      },
+      "v13.2": {
+       "read": 9,
+       "dirtyBelow70": "1 of 4",
+       "goodAt90": "2 of 5"
+      }
+     }
+    }
+   }
+  },
+  "M": {
+   "files": 0
+  },
+  "S": {
+   "all": {
+    "units": 7,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.6,
+       "low": 0.16666666666666666,
+       "high": 1,
+       "resamples": 9049
+      },
+      "dirty70": {
+       "point": 0.5,
+       "low": 0,
+       "high": 1,
+       "resamples": 9050
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8333333333333334,
+       "resamples": 9999
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": 0.65,
+       "low": 0.16666666666666666,
+       "high": 1,
+       "resamples": 9049
+      },
+      "dirty70": {
+       "point": 0.5,
+       "low": 0,
+       "high": 1,
+       "resamples": 9050
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8333333333333334,
+       "resamples": 9999
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.050000000000000044,
+       "low": 0,
+       "high": 0.25,
+       "resamples": 9049,
+       "laterAhead": 0.45087855011603495,
+       "level": 0.549121449883965,
+       "includesZero": true
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9050,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good90": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      }
+     }
+    }
+   },
+   "databaseStyle": {
+    "units": 0,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {}
+    }
+   },
+   "by": {
+    "defectType": {
+     "none": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "1 of 2",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "1 of 2",
+       "goodAt90": null
+      }
+     }
+    },
+    "portal": {
+     "data.cityofnewyork.us": {
+      "files": 3,
+      "v13.1": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      },
+      "v13.2": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      }
+     },
+     "data.ca.gov": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "1 of 1",
+       "goodAt90": "0 of 1"
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "1 of 1",
+       "goodAt90": "0 of 1"
+      }
+     },
+     "data.cdc.gov": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": "0 of 1",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": "0 of 1",
+       "goodAt90": null
+      }
+     },
+     "data.gov.au": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      }
+     }
+    },
+    "format": {
+     "csv": {
+      "files": 7,
+      "v13.1": {
+       "read": 7,
+       "dirtyBelow70": "1 of 2",
+       "goodAt90": "2 of 5"
+      },
+      "v13.2": {
+       "read": 7,
+       "dirtyBelow70": "1 of 2",
+       "goodAt90": "2 of 5"
+      }
+     }
+    }
+   }
+  },
+  "G": {
+   "all": {
+    "units": 7,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0.1,
+       "low": 0,
+       "high": 0.3333333333333333,
+       "resamples": 9049
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9050
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8333333333333334,
+       "resamples": 9999
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": 0.1,
+       "low": 0,
+       "high": 0.3333333333333333,
+       "resamples": 9049
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9050
+      },
+      "good90": {
+       "point": 0.4,
+       "low": 0,
+       "high": 0.8333333333333334,
+       "resamples": 9999
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9049,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "dirty70": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9050,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good90": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      },
+      "good50": {
+       "point": 0,
+       "low": 0,
+       "high": 0,
+       "resamples": 9999,
+       "laterAhead": 0,
+       "level": 1,
+       "includesZero": true
+      }
+     }
+    }
+   },
+   "databaseStyle": {
+    "units": 0,
+    "resamples": 10000,
+    "seed": 14,
+    "base": "v13.1",
+    "later": "v13.2",
+    "perVersion": {
+     "v13.1": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     },
+     "v13.2": {
+      "goodAboveDirty": {
+       "point": null
+      },
+      "dirty70": {
+       "point": null
+      },
+      "good90": {
+       "point": null
+      },
+      "good50": {
+       "point": null
+      },
+      "twins": {
+       "point": null
+      }
+     }
+    },
+    "differences": {
+     "v13.1": {}
+    }
+   },
+   "by": {
+    "defectType": {
+     "none": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      }
+     }
+    },
+    "portal": {
+     "data.cityofnewyork.us": {
+      "files": 3,
+      "v13.1": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      },
+      "v13.2": {
+       "read": 3,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 3"
+      }
+     },
+     "data.cms.gov": {
+      "files": 2,
+      "v13.1": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      },
+      "v13.2": {
+       "read": 2,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": null
+      }
+     },
+     "data.ca.gov": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "0 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "0 of 1"
+      }
+     },
+     "data.gov.au": {
+      "files": 1,
+      "v13.1": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      },
+      "v13.2": {
+       "read": 1,
+       "dirtyBelow70": null,
+       "goodAt90": "1 of 1"
+      }
+     }
+    },
+    "format": {
+     "csv": {
+      "files": 7,
+      "v13.1": {
+       "read": 7,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": "2 of 5"
+      },
+      "v13.2": {
+       "read": 7,
+       "dirtyBelow70": "0 of 2",
+       "goodAt90": "2 of 5"
+      }
+     }
+    }
+   }
+  },
+  "B": {
+   "files": 0
+  }
+ },
+ "decision": {
+  "decided": false,
+  "counts": {
+   "v13.1": {
+    "good": 5,
+    "dirty": 8
+   },
+   "v13.2": {
+    "good": 5,
+    "dirty": 8
+   }
+  },
+  "min_files_each": 50,
+  "all": {
+   "A1": {
+    "holds": true,
+    "mark_4_difference": {
+     "point": 0,
+     "low": 0,
+     "high": 0,
+     "resamples": 9984,
+     "laterAhead": 0,
+     "level": 1,
+     "includesZero": true
+    }
+   },
+   "A2": {
+    "holds": true,
+    "A2_plus": false,
+    "mark_1_difference": {
+     "point": 0.012500000000000011,
+     "low": 0,
+     "high": 0.0714285714285714,
+     "resamples": 9984,
+     "laterAhead": 0.4052483974358974,
+     "level": 0.5947516025641025,
+     "includesZero": true
+    },
+    "bound": -0.05
+   },
+   "A3": {
+    "holds": true,
+    "worse": []
+   },
+   "claim_rule": "not decided"
+  },
+  "databaseStyle": {
+   "A1": {
+    "holds": false,
+    "mark_4_difference": null
+   },
+   "A2": {
+    "holds": false,
+    "A2_plus": false,
+    "mark_1_difference": null,
+    "bound": -0.05
+   },
+   "A3": {
+    "holds": true,
+    "worse": []
+   },
+   "claim_rule": "not decided"
+  },
+  "A4": {
+   "share": 0.4,
+   "interval": [
+    0,
+    1
+   ],
+   "good_scored": 5,
+   "good_at_90_or_more": 2,
+   "met": false
+  }
+ },
+ "balanced_mark_1": {
+  "good_scored": 5,
+  "dirty_scored": 8,
+  "set_size": 5,
+  "draws": 1000,
+  "registered_mark_on_all_files": {
+   "v13.1": 0.4125,
+   "v13.2": 0.425
+  },
+  "versions": {
+   "v13.1": {
+    "median": 0.4,
+    "middle_95": [
+     0.22,
+     0.54
+    ]
+   },
+   "v13.2": {
+    "median": 0.4,
+    "middle_95": [
+     0.22,
+     0.56
+    ]
+   }
+  },
+  "differences": {
+   "v13.2 minus v13.1": {
+    "median": 0.020000000000000018,
+    "middle_95": [
+     0,
+     0.020000000000000018
+    ],
+    "registered_difference_on_all_files": 0.012500000000000011
+   }
+  }
+ },
+ "resamples": 10000,
+ "seed": 14,
+ "versions": [
+  "v13.1",
+  "v13.2"
+ ]
+}
