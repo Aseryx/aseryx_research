@@ -8,14 +8,19 @@ The quality score rates one dataset from 0 to 100 on how clean and well-formed i
 
 ## What is here
 
-| Folder | What it holds |
-|---|---|
-| [heldout12/](heldout12/results.md) | Held-out set 12: registered and stamped before download, scored once by 0.13.1, 0.12 and 0.13.0, with the results beside the registration. |
-| [v13-1/](v13-1/README.md) | Version 0.13.1, the version live in the product: the test plans it was chosen under, registered before their runs, and the release. |
-| [heldout11/](heldout11/README.md) | Held-out set 11: registered and stamped before download, scored once by 0.13 and 0.12, with the results beside the registration. |
-| [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download, scored once by v11 and v12. v12 matches v11. |
-| [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download, scored once by every version of the score from v6 to v11. No version passed. |
-| [METHODS.md](METHODS.md) | A short methods note: how set 9 was designed and run, what it found, and what it cannot show |
+| Folder | What it holds | Verdict |
+|---|---|---|
+| [heldout15/](heldout15/results.md) | Held-out set 15: matched pairs (each fresh good table and copies of it with defects injected at known rates), registered and stamped before any catalogue read; scored once by 0.13.2, 0.13.1, 0.12 and 0.11 | Not decided: 19 counted tables of 30 needed |
+| [heldout14/](heldout14/results.md) | Held-out set 14: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 5 good and 8 dirty of 50 and 50 needed |
+| [heldout13/](heldout13/results.md) | Held-out set 13: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 20 good and 15 dirty of 50 and 50 needed |
+| [heldout12/](heldout12/results.md) | Held-out set 12: registered and stamped before download; scored once by 0.13.1, 0.12 and 0.13.0 | Not decided: too few files in every part |
+| [v13-1/](v13-1/README.md) | Version 0.13.1, the version live in the product: the test plans it was chosen under, registered before their runs, and the release | Release record |
+| [heldout11/](heldout11/README.md) | Held-out set 11: registered and stamped before download; scored once by 0.13 and 0.12 | Not decided: too few files |
+| [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download; scored once by v11 and v12 | Decided: v12 matches v11 |
+| [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download; scored once by every version of the score from v6 to v11 | Decided: no version passed |
+| [METHODS.md](METHODS.md) | A short methods note: how set 9 was designed and run, what it found, and what it cannot show | |
+
+Why sets 11 to 15 did not decide: each registration fixes, before any download, how many files a claim needs, and every one of these sets kept fewer after its download rules than that floor. The sets drew on public portals, and later sets found the portals spent by earlier ones. The registrations held: no floor was lowered and no file was added after a result was seen. Set 15 changed the design to matched pairs, so that only good tables are needed.
 
 Each test folder has the registration as it was accepted, every file with its publisher, licence and link, what was left out and why, each file's score under each version, and the intervals on every comparison. Its `SHA256SUMS` lists every file in the folder, and `SHA256SUMS.ots` is an OpenTimestamps proof of that list.
 
