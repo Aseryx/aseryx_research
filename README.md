@@ -14,7 +14,8 @@ The quality score rates one dataset from 0 to 100 on how clean and well-formed i
 | [heldout14/](heldout14/results.md) | Held-out set 14: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 5 good and 8 dirty of 50 and 50 needed |
 | [heldout13/](heldout13/results.md) | Held-out set 13: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 20 good and 15 dirty of 50 and 50 needed |
 | [heldout12/](heldout12/results.md) | Held-out set 12: registered and stamped before download; scored once by 0.13.1, 0.12 and 0.13.0 | Not decided: too few files in every part |
-| [v13-1/](v13-1/README.md) | Version 0.13.1, the version live in the product: the test plans it was chosen under, registered before their runs, and the release | Release record |
+| [v13-2/](v13-2/release.md) | Version 0.13.2, the version live in the product since 2026-12-04: the release, its circuit and enclave, the shared tests against 0.13.1, and its known issues | Release record |
+| [v13-1/](v13-1/README.md) | Version 0.13.1, in the product from 2026-12-02 to 2026-12-04: the test plans it was chosen under, registered before their runs, and the release | Release record |
 | [heldout11/](heldout11/README.md) | Held-out set 11: registered and stamped before download; scored once by 0.13 and 0.12 | Not decided: too few files |
 | [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download; scored once by v11 and v12 | Decided: v12 matches v11 |
 | [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download; scored once by every version of the score from v6 to v11 | Decided: no version passed |
