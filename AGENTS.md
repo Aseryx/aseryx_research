@@ -17,6 +17,8 @@ To change a number or a sentence in a test folder, change the record or the gene
 ## Rules
 
 - Never publish the scoring rules, the engines, prototypes, attack cases or check-case recipes. A registration that contains them is published with the passage withheld and marked.
+- Never publish a signed download link: a web address whose query carries a signature or credential (`X-Amz-Signature`, `X-Amz-Credential`, `sig=`, `token=`) is published without its query. Files already stamped keep their bytes.
+- The RFC 3161 stamp of a folder comes from FreeTSA. When FreeTSA refuses, it comes from DigiCert's public timestamp service, and the folder's `rfc3161/README.md` names the service, its certificates and the verify command.
 - A registration is never edited after it is stamped. A correction is a new dated file.
 - From set 10 on, follow `REGISTERING.md`: freeze the versions, publish and stamp the registration before any download, and publish the results beside it.
 - After regenerating a folder, rewrite its `SHA256SUMS`, stamp it again, and run `node heldout<N>/verify.mjs` (and `--onchain`) before pushing.
