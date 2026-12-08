@@ -5,11 +5,11 @@ Released on 2026-12-04, the version live in the product. Rules version v13.2 (mo
 ## What changed
 
 - A blank that answers a question the row was never asked is excused, and an excused cell no longer offsets a charged cell in another column.
-- In small tables, a rare category is allowed for by sample size before it counts as an error, and a spelling variant counts only when its parent form is at least five times as common.
+- In small tables, a rare category is allowed for by sample size before it counts as an error, and a spelling variant counts only when its parent form is much more common [Withheld: the ratio].
 - A row copied from another with one column edited is counted as a near duplicate, guarded by a work budget and a test against chance matches.
 - Comparison and sign characters survive the normalisation of labels, so values such as <=50K and >50K stay distinct.
 
-## Layer 1, the proven score
+## Layer 1, readiness: the proven score
 
 Five factors, multiplied: structure, cell errors, completeness, duplicates, label conflicts. Each appraisal is proved with Groth16 on the circuit `tabular_appraisal_r8` (13 public signals), unchanged since 0.13.1, and the proof is checked by the verifier contract `0x58ce274d3c178837a96198317ee49475e81dc67d` on Avalanche Fuji.
 
@@ -17,9 +17,9 @@ Five factors, multiplied: structure, cell errors, completeness, duplicates, labe
 - Verification key SHA-256: `3430a45238b2c8eb3d2afa4fadfe24cb51c11c9f6c8d378fa4e063b0a8cda06d`
 - Corpus proofs on the production circuit: 439 of 439 valid.
 
-## Layer 2, attested fitness
+## Layer 2, signal: attested
 
-Fitness version 1, computed inside an attested enclave whose workload identity is `78120249e38357cc97a3202d035a7fd2da3077ffdb264c75545f434e1b47cb48`. Items: label signal and consistency. Bands: label signal strong at 960,000 ppm or more, moderate at 860,000 ppm or more, otherwise weak; consistency shifts at 10,000 ppm or more, steady below, sorted by the label when undefined.
+What a model can learn from the table. Fitness version 1, computed inside an attested enclave whose workload identity is `78120249e38357cc97a3202d035a7fd2da3077ffdb264c75545f434e1b47cb48`. Items: label signal and consistency. Bands: label signal strong at 960,000 ppm or more, moderate at 860,000 ppm or more, otherwise weak; consistency shifts at 10,000 ppm or more, steady below, sorted by the label when undefined.
 
 ## Evidence and its limits
 
@@ -36,7 +36,7 @@ These tests were seen while the version was developed: they screen it and carry 
 
 ## Known issues
 
-- A spelling variant stops being charged once it grows past a fifth of its parent form, so a table where many rows were edited the same way can score higher at a higher error rate.
+- [Withheld: one issue in how spelling variants are charged, by which a table can score higher than its errors warrant. It is recorded privately and is a fix target.]
 - Two names that differ by one letter but mean different things, such as two currencies, can be charged as spelling variants.
 - Ordinal levels written as text in a number column, such as '5more', are counted as blanks.
 - A long table whose value column holds a number or a text answer depending on the row's type counts the text answers as invalid cells.
