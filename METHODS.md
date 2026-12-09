@@ -10,7 +10,7 @@ The Aseryx quality score rates one dataset from 0 to 100 on how clean and well-f
 
 ## 1. The score and its versions
 
-The score combines four checks: structure (broken records), cell quality (empty, invalid or placeholder cells), duplicates, and labels (rows whose features match but whose labels disagree). Each check falls to zero at a set share of problems, and the score sits in one of four bands: ready (90 and up), usable (70 to 89), needs cleaning (50 to 69) and serious (under 50). The scoring rules and the engines that run them are not published.
+The score combines four checks: structure (broken records), cell quality (empty, invalid or placeholder cells), duplicates, and labels (rows whose features match but whose labels disagree). Each check charges for one kind of problem up to a set limit, and the score sits in one of four bands: ready (90 and up), usable (70 to 89), needs cleaning (50 to 69) and serious (under 50). The scoring rules and the engines that run them are not published.
 
 | Version | Status |
 |---|---|
