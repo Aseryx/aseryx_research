@@ -1,0 +1,16 @@
+pair,error_type,counted,work_share,clean_score_0_13_2,dirty_score_0_13_2,clean_score_0_14_0,dirty_score_0_14_0,clean_label_signal_ppm_0_13_2,dirty_label_signal_ppm_0_13_2,clean_label_signal_ppm_0_14_0,dirty_label_signal_ppm_0_14_0
+inconsistency_Company,inconsistency,no,4.444e-5,93,93,93,93,724832,723095,723244,725175
+inconsistency_Movie,inconsistency,yes,6.403e-2,98,0,98,87,724891,719090,720515,722712
+inconsistency_Restaurant,inconsistency,yes,4.873e-3,100,99,100,99,693941,691426,694083,691958
+inconsistency_University,inconsistency,no,2.646e-4,0,0,0,0,897574,895335,869763,861559
+mislabel_Credit_major,mislabel,yes,4.464e-3,99,99,99,99,835275,675667,835275,675667
+mislabel_EEG_major,mislabel,yes,1.833e-3,100,100,100,100,898669,869254,898669,869254
+mislabel_Titanic_major,mislabel,no,2.732e-3,11,11,11,11,834440,820593,834440,820593
+mislabel_USCensus_major,mislabel,yes,2.607e-3,100,100,100,100,906662,847454,904893,847582
+mv_Airbnb,mv,yes,1.762e-2,92,90,92,90,660780,656399,645158,642206
+mv_Credit,mv,yes,1.985e-2,99,97,99,97,848791,853455,847277,847186
+mv_Marketing,mv,yes,2.130e-1,99,71,99,73,859894,859725,824022,842542
+mv_Titanic,mv,yes,8.109e-2,16,15,16,15,857969,840246,847885,843929
+mv_USCensus,mv,yes,8.480e-3,99,99,99,99,909267,911814,909882,911550
+outlier_EEG,outlier,no,1.007e-3,100,100,100,100,913264,910530,913264,910530
+outlier_Sensor,outlier,no,7.778e-5,100,100,100,100,978451,978654,978451,978654
