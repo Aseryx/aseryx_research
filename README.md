@@ -8,19 +8,27 @@ The readiness score rates one dataset from 0 to 100 on how clean and well-formed
 
 ## What is here
 
+### Results and release records
+
+| Folder | What it holds | Verdict |
+|---|---|---|
+| [training-value/](training-value/README.md) | The training-value study: whether the readiness score and label signal track what a model learns from a training set, and whether choosing training data by them helps; the results and tables, with no table rows or training data | Results record |
+| [0-14/](0-14/release.md) | Version 0.14.0, the version live in the product since 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.2, the damaged-copy and paired-table readings, and its known issues | Release record |
+| [v13-2/](v13-2/release.md) | Version 0.13.2, in the product from 2026-12-04 to 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.1, and its known issues | Release record |
+| [v13-1/](v13-1/README.md) | Version 0.13.1, in the product from 2026-12-02 to 2026-12-04: the test plans it was chosen under, registered before their runs, and the release | Release record |
+| [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download; scored once by v11 and v12 | Decided: v12 matches v11 |
+| [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download; scored once by every version of the score from v6 to v11 | Decided: no version passed |
+| [METHODS.md](METHODS.md) | A short methods note: how set 9 was designed and run, what it found, and what it cannot show | |
+
+### Held-out sets that did not decide
+
 | Folder | What it holds | Verdict |
 |---|---|---|
 | [heldout15/](heldout15/results.md) | Held-out set 15: matched pairs (each fresh good table and copies of it with defects injected at known rates), registered and stamped before any catalogue read; scored once by 0.13.2, 0.13.1, 0.12 and 0.11 | Not decided: 19 counted tables of 30 needed |
 | [heldout14/](heldout14/results.md) | Held-out set 14: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 5 good and 8 dirty of 50 and 50 needed |
 | [heldout13/](heldout13/results.md) | Held-out set 13: good and dirty files, registered and stamped before download; scored once by 0.13.2 and 0.13.1 | Not decided: 20 good and 15 dirty of 50 and 50 needed |
 | [heldout12/](heldout12/results.md) | Held-out set 12: registered and stamped before download; scored once by 0.13.1, 0.12 and 0.13.0 | Not decided: too few files in every part |
-| [0-14/](0-14/release.md) | Version 0.14.0, the version live in the product since 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.2, the damaged-copy and paired-table readings, and its known issues | Release record |
-| [v13-2/](v13-2/release.md) | Version 0.13.2, in the product from 2026-12-04 to 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.1, and its known issues | Release record |
-| [v13-1/](v13-1/README.md) | Version 0.13.1, in the product from 2026-12-02 to 2026-12-04: the test plans it was chosen under, registered before their runs, and the release | Release record |
 | [heldout11/](heldout11/README.md) | Held-out set 11: registered and stamped before download; scored once by 0.13 and 0.12 | Not decided: too few files |
-| [heldout10/](heldout10/README.md) | Held-out set 10: files registered and stamped before download; scored once by v11 and v12 | Decided: v12 matches v11 |
-| [heldout9/](heldout9/README.md) | Held-out set 9: 160 files registered before download; scored once by every version of the score from v6 to v11 | Decided: no version passed |
-| [METHODS.md](METHODS.md) | A short methods note: how set 9 was designed and run, what it found, and what it cannot show | |
 
 Why sets 11 to 15 did not decide: each registration fixes, before any download, how many files a claim needs, and every one of these sets kept fewer after its download rules than that floor. The sets drew on public portals, and later sets found the portals spent by earlier ones. The registrations held: no floor was lowered and no file was added after a result was seen. Set 15 changed the design to matched pairs, so that only good tables are needed.
 
