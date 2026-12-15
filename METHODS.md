@@ -4,6 +4,8 @@
 
 Austin Faulkner-Pearce, Aseryx. November 2026. Part of the record [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307).
 
+> **Note on names, 2026-12-15.** This note was written in November 2026 and calls the score the quality score. The score is now called the readiness score: layer 1 of an Aseryx quality certificate, whose second layer is the label signal. The findings below are unchanged.
+
 ## Summary
 
 The Aseryx quality score rates one dataset from 0 to 100 on how clean and well-formed it is. Six versions of it, v6 to v11, were tuned in turn on a 439-file corpus. On that corpus, the share of good and dirty pairs ranked with the good file higher rose from 55.9% (v6) to 96.5% (v11). We then tested all six frozen versions on held-out set 9. The set has 160 public files, picked and labelled from their publishers' own documentation and registered before any file was downloaded; 144 were kept, and each version scored them once. No version met all its pass marks. On 66 known-good and 37 known-dirty real exports, every version ranked the good file higher in 54.4% to 65.2% of pairs, against 90% needed, and no later version is clearly ahead of v6 on that mark. The climb on the corpus was fit to the corpus. The later versions did improve in other ways: v7 to v11 place good files at 90 or more where v6 places none, and v11 keeps more dirty files under 70 than v7, v9 or v10. This note sets out how the test was designed and run, what it found, and what it cannot show.

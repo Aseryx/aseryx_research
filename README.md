@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24117307.svg)](https://doi.org/10.5281/zenodo.24117307)
 
-The test record behind the Aseryx quality score: how each test was set up, what was scored, and what came out, including the results that went against us.
+The test record behind the Aseryx readiness score: how each test was set up, what was scored, and what came out, including the results that went against us.
 
-The quality score rates one dataset from 0 to 100 on how clean and well-formed it is. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
+The readiness score rates one dataset from 0 to 100 on how clean and well-formed it is. It is the first layer of an Aseryx quality certificate; the second layer is the label signal. Releases heldout9-v1.1 to heldout10-v1, and the test folders stamped before this release, call the readiness score the quality score and keep that wording, because their files are stamped. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
 
 ## What is here
 
@@ -58,9 +58,7 @@ ots verify SHA256SUMS.ots
 
 ## How to cite
 
-Faulkner-Pearce, A., & Diallo, T. (2026). *Aseryx research: held-out tests of the Aseryx quality score* (Version heldout9-v1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24120831
-
-Version heldout9-v1 was archived as "held-out tests of the Aseryx readiness score" ([10.5281/zenodo.24117308](https://doi.org/10.5281/zenodo.24117308)). heldout9-v1.1 holds the same set 9 files and results, with the completed OpenTimestamps proof, the [methods note](METHODS.md), a note on the licences of derived files, and the approved name, quality score.
+Faulkner-Pearce, A., & Diallo, T. (2026). *Aseryx research: held-out tests of the Aseryx readiness score* (Version research-2026-12-v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24117307
 
 Each release is archived on Zenodo with its own DOI. [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307) always points to the latest. GitHub's "Cite this repository" button gives the same citation from `CITATION.cff`.
 
