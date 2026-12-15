@@ -1,0 +1,33 @@
+table,source_set,rows,training_rows,classes,feature_columns,licence,sha256_prefix
+adult_census,dev,10000,7000,2,14,unknown,0ed02250ae539a66
+bank_marketing,dev,10000,7000,2,20,unknown,555f0e9a89a07616
+diabetes_readmission,dev,10000,7000,2,150,CC BY 4.0,337a89da1f4d14ff
+online_shoppers_intention,dev,10000,7000,2,17,unknown,b3055ee355f59134
+yeast,heldout3,1484,1038,10,8,unknown,bea9f4cf4b1d6afa
+diabetes_indicators,heldout4,10000,7000,2,21,unknown,19f367e3e3350768
+hotel_reservations,heldout4,10000,7000,2,18,unknown,d25e1d4680b2b91b
+magic_telescope,heldout4,10000,7000,2,10,unknown,752d2b8d4cc6b7e0
+students_dropout,heldout4,4424,3096,3,36,unknown,11d98915ed5b6036
+vertebral_column,heldout4,310,217,2,6,unknown,f1a32ab3239335fd
+haberman,heldout5,306,214,2,3,unknown,057e40e8a2229094
+hill,heldout5,606,424,2,100,unknown,ae561f86c2119054
+lung_cancer,heldout5,3000,2100,2,15,unknown,417052af60ea9da9
+musk,heldout5,476,333,2,166,unknown,db7e553ce90ff7b9
+nursery,heldout5,10000,7000,6,8,unknown,d5101fa87968705e
+obesity,heldout5,2111,1477,7,16,unknown,96bfffc9e16feab4
+shuttle,heldout5,10000,7000,7,9,unknown,3a7d9724f9154f15
+twonorm,heldout5,7400,5180,2,20,unknown,c54d1db0044efe1f
+waveform,heldout5,5000,3500,3,40,unknown,7386bfce994eb4a9
+australian_credit,heldout6,690,483,2,14,unknown,3fca0ca3d6dde54d
+corporate_rating,heldout6,2029,1421,10,30,unknown,ba6bdd88a6399694
+house16,heldout6,10000,7000,2,16,unknown,a74a76ae0ab60e1b
+pol,heldout6,10000,7000,2,48,unknown,2f1a12505f5c55fd
+student_performance_math,heldout6,1000,700,2,7,unknown,5d9e86e865d28410
+1486_nomao,heldout7,10000,7000,2,118,Public (OpenML),a61c48a5d3a238ee
+18_mfeat-morphological,heldout7,2000,1400,10,6,Public (OpenML),10a141e6386996c2
+23517_numerai28.6,heldout7,10000,7000,2,21,Public (OpenML),e5743c88b2f7acfb
+32_pendigits,heldout7,10000,7000,10,16,Public (OpenML),4e8182c00211bf10
+40668_connect-4,heldout7,10000,7000,3,42,Public (OpenML),2d9bb1c95b705e14
+41027_jungle_chess_2pcs_raw_endgame_complete,heldout7,10000,7000,3,6,Public (OpenML),d4ef6c8ea3177560
+4538_GesturePhaseSegmentationProcessed,heldout7,9873,6911,5,32,Public (OpenML),a308a46eb40f941b
+penguins,heldout7,344,240,3,6,CC0,e07636bd8af74260
