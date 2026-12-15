@@ -1,0 +1,148 @@
+test,table_or_task,pool,damage,blocks,dirty_blocks_label_signal_pick,dirty_blocks_random_pick,dirty_blocks_all_ten,dirty_blocks_clean_pick
+CleanML tasks,inconsistency_Company,1,Inconsistent values,10,3,2,5,0
+CleanML tasks,inconsistency_Company,2,Inconsistent values,10,4,3,5,0
+CleanML tasks,inconsistency_Company,3,Inconsistent values,10,2,2,5,0
+CleanML tasks,inconsistency_Company,4,Inconsistent values,10,3,3,5,0
+CleanML tasks,inconsistency_Company,5,Inconsistent values,10,2,4,5,0
+CleanML tasks,inconsistency_Movie,1,Inconsistent values,10,3,2,5,0
+CleanML tasks,inconsistency_Movie,2,Inconsistent values,10,2,2,5,0
+CleanML tasks,inconsistency_Movie,3,Inconsistent values,10,2,4,5,0
+CleanML tasks,inconsistency_Movie,4,Inconsistent values,10,3,2,5,0
+CleanML tasks,inconsistency_Movie,5,Inconsistent values,10,3,2,5,0
+CleanML tasks,inconsistency_Restaurant,1,Inconsistent values,10,3,3,5,0
+CleanML tasks,inconsistency_Restaurant,2,Inconsistent values,10,3,3,5,0
+CleanML tasks,inconsistency_Restaurant,3,Inconsistent values,10,2,2,5,0
+CleanML tasks,inconsistency_Restaurant,4,Inconsistent values,10,3,2,5,0
+CleanML tasks,inconsistency_Restaurant,5,Inconsistent values,10,2,2,5,0
+CleanML tasks,mislabel_Credit_major,1,Wrong labels,10,0,2,5,0
+CleanML tasks,mislabel_Credit_major,2,Wrong labels,10,0,2,5,0
+CleanML tasks,mislabel_Credit_major,3,Wrong labels,10,0,3,5,0
+CleanML tasks,mislabel_Credit_major,4,Wrong labels,10,0,2,5,0
+CleanML tasks,mislabel_Credit_major,5,Wrong labels,10,0,2,5,0
+CleanML tasks,mislabel_EEG_major,1,Wrong labels,10,2,3,5,0
+CleanML tasks,mislabel_EEG_major,2,Wrong labels,10,2,3,5,0
+CleanML tasks,mislabel_EEG_major,3,Wrong labels,10,2,3,5,0
+CleanML tasks,mislabel_EEG_major,4,Wrong labels,10,2,2,5,0
+CleanML tasks,mislabel_EEG_major,5,Wrong labels,10,1,2,5,0
+CleanML tasks,mislabel_USCensus_major,1,Wrong labels,10,0,3,5,0
+CleanML tasks,mislabel_USCensus_major,2,Wrong labels,10,1,4,5,0
+CleanML tasks,mislabel_USCensus_major,3,Wrong labels,10,0,3,5,0
+CleanML tasks,mislabel_USCensus_major,4,Wrong labels,10,1,1,5,0
+CleanML tasks,mislabel_USCensus_major,5,Wrong labels,10,0,3,5,0
+CleanML tasks,mv_Airbnb,1,Missing values,10,4,3,5,0
+CleanML tasks,mv_Airbnb,2,Missing values,10,3,3,5,0
+CleanML tasks,mv_Airbnb,3,Missing values,10,3,3,5,0
+CleanML tasks,mv_Airbnb,4,Missing values,10,3,4,5,0
+CleanML tasks,mv_Airbnb,5,Missing values,10,2,2,5,0
+CleanML tasks,mv_Credit,1,Missing values,10,3,1,5,0
+CleanML tasks,mv_Credit,2,Missing values,10,2,2,5,0
+CleanML tasks,mv_Credit,3,Missing values,10,2,3,5,0
+CleanML tasks,mv_Credit,4,Missing values,10,2,2,5,0
+CleanML tasks,mv_Credit,5,Missing values,10,2,4,5,0
+CleanML tasks,mv_Marketing,1,Missing values,10,3,1,5,0
+CleanML tasks,mv_Marketing,2,Missing values,10,2,2,5,0
+CleanML tasks,mv_Marketing,3,Missing values,10,2,3,5,0
+CleanML tasks,mv_Marketing,4,Missing values,10,2,4,5,0
+CleanML tasks,mv_Marketing,5,Missing values,10,2,3,5,0
+CleanML tasks,mv_USCensus,1,Missing values,10,3,3,5,0
+CleanML tasks,mv_USCensus,2,Missing values,10,0,2,5,0
+CleanML tasks,mv_USCensus,3,Missing values,10,3,2,5,0
+CleanML tasks,mv_USCensus,4,Missing values,10,2,2,5,0
+CleanML tasks,mv_USCensus,5,Missing values,10,2,2,5,0
+CleanML tasks,outlier_Airbnb,1,Outliers,10,2,3,5,0
+CleanML tasks,outlier_Airbnb,2,Outliers,10,4,3,5,0
+CleanML tasks,outlier_Airbnb,3,Outliers,10,2,4,5,0
+CleanML tasks,outlier_Airbnb,4,Outliers,10,2,2,5,0
+CleanML tasks,outlier_Airbnb,5,Outliers,10,4,2,5,0
+CleanML tasks,outlier_Credit,1,Outliers,10,2,2,5,0
+CleanML tasks,outlier_Credit,2,Outliers,10,4,2,5,0
+CleanML tasks,outlier_Credit,3,Outliers,10,3,2,5,0
+CleanML tasks,outlier_Credit,4,Outliers,10,1,3,5,0
+CleanML tasks,outlier_Credit,5,Outliers,10,4,3,5,0
+Track T tables,1486_nomao@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,1486_nomao@30,2,Wrong labels at 30%,10,0,2,5,0
+Track T tables,1486_nomao@30,3,Wrong labels at 30%,10,0,3,5,0
+Track T tables,1486_nomao@30,4,Wrong labels at 30%,10,0,2,5,0
+Track T tables,1486_nomao@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,adult_census@30,1,Wrong labels at 30%,10,0,2,5,0
+Track T tables,adult_census@30,2,Wrong labels at 30%,10,0,2,5,0
+Track T tables,adult_census@30,3,Wrong labels at 30%,10,0,2,5,0
+Track T tables,adult_census@30,4,Wrong labels at 30%,10,0,3,5,0
+Track T tables,adult_census@30,5,Wrong labels at 30%,10,0,1,5,0
+Track T tables,bank_marketing@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,bank_marketing@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,bank_marketing@30,3,Wrong labels at 30%,10,0,4,5,0
+Track T tables,bank_marketing@30,4,Wrong labels at 30%,10,0,1,5,0
+Track T tables,bank_marketing@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,hotel_reservations@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,hotel_reservations@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,hotel_reservations@30,3,Wrong labels at 30%,10,0,1,5,0
+Track T tables,hotel_reservations@30,4,Wrong labels at 30%,10,0,2,5,0
+Track T tables,hotel_reservations@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,40668_connect-4@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,40668_connect-4@30,2,Wrong labels at 30%,10,0,4,5,0
+Track T tables,40668_connect-4@30,3,Wrong labels at 30%,10,0,2,5,0
+Track T tables,40668_connect-4@30,4,Wrong labels at 30%,10,0,3,5,0
+Track T tables,40668_connect-4@30,5,Wrong labels at 30%,10,0,2,5,0
+Track T tables,41027_jungle_chess_2pcs_raw_endgame_complete@30,1,Wrong labels at 30%,10,0,2,5,0
+Track T tables,41027_jungle_chess_2pcs_raw_endgame_complete@30,2,Wrong labels at 30%,10,0,2,5,0
+Track T tables,41027_jungle_chess_2pcs_raw_endgame_complete@30,3,Wrong labels at 30%,10,0,3,5,0
+Track T tables,41027_jungle_chess_2pcs_raw_endgame_complete@30,4,Wrong labels at 30%,10,0,3,5,0
+Track T tables,41027_jungle_chess_2pcs_raw_endgame_complete@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,diabetes_indicators@30,1,Wrong labels at 30%,10,0,2,5,0
+Track T tables,diabetes_indicators@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,diabetes_indicators@30,3,Wrong labels at 30%,10,0,3,5,0
+Track T tables,diabetes_indicators@30,4,Wrong labels at 30%,10,0,2,5,0
+Track T tables,diabetes_indicators@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,house16@30,1,Wrong labels at 30%,10,0,4,5,0
+Track T tables,house16@30,2,Wrong labels at 30%,10,0,1,5,0
+Track T tables,house16@30,3,Wrong labels at 30%,10,0,5,5,0
+Track T tables,house16@30,4,Wrong labels at 30%,10,0,3,5,0
+Track T tables,house16@30,5,Wrong labels at 30%,10,0,1,5,0
+Track T tables,magic_telescope@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,magic_telescope@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,magic_telescope@30,3,Wrong labels at 30%,10,0,3,5,0
+Track T tables,magic_telescope@30,4,Wrong labels at 30%,10,0,1,5,0
+Track T tables,magic_telescope@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,online_shoppers_intention@30,1,Wrong labels at 30%,10,0,3,5,0
+Track T tables,online_shoppers_intention@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,online_shoppers_intention@30,3,Wrong labels at 30%,10,0,2,5,0
+Track T tables,online_shoppers_intention@30,4,Wrong labels at 30%,10,0,4,5,0
+Track T tables,online_shoppers_intention@30,5,Wrong labels at 30%,10,0,2,5,0
+Track T tables,pol@30,1,Wrong labels at 30%,10,0,2,5,0
+Track T tables,pol@30,2,Wrong labels at 30%,10,0,3,5,0
+Track T tables,pol@30,3,Wrong labels at 30%,10,0,2,5,0
+Track T tables,pol@30,4,Wrong labels at 30%,10,0,3,5,0
+Track T tables,pol@30,5,Wrong labels at 30%,10,0,3,5,0
+Track T tables,1486_nomao@15,1,Wrong labels at 15%,10,0,2,5,0
+Track T tables,1486_nomao@15,2,Wrong labels at 15%,10,0,3,5,0
+Track T tables,1486_nomao@15,3,Wrong labels at 15%,10,0,3,5,0
+Track T tables,1486_nomao@15,4,Wrong labels at 15%,10,0,2,5,0
+Track T tables,1486_nomao@15,5,Wrong labels at 15%,10,0,2,5,0
+Track T tables,adult_census@15,1,Wrong labels at 15%,10,0,2,5,0
+Track T tables,adult_census@15,2,Wrong labels at 15%,10,0,3,5,0
+Track T tables,adult_census@15,3,Wrong labels at 15%,10,0,3,5,0
+Track T tables,adult_census@15,4,Wrong labels at 15%,10,0,3,5,0
+Track T tables,adult_census@15,5,Wrong labels at 15%,10,0,3,5,0
+Track T tables,bank_marketing@15,1,Wrong labels at 15%,10,0,2,5,0
+Track T tables,bank_marketing@15,2,Wrong labels at 15%,10,0,3,5,0
+Track T tables,bank_marketing@15,3,Wrong labels at 15%,10,0,4,5,0
+Track T tables,bank_marketing@15,4,Wrong labels at 15%,10,0,3,5,0
+Track T tables,bank_marketing@15,5,Wrong labels at 15%,10,0,3,5,0
+Track T tables,hotel_reservations@15,1,Wrong labels at 15%,10,0,3,5,0
+Track T tables,hotel_reservations@15,2,Wrong labels at 15%,10,0,2,5,0
+Track T tables,hotel_reservations@15,3,Wrong labels at 15%,10,0,3,5,0
+Track T tables,hotel_reservations@15,4,Wrong labels at 15%,10,0,4,5,0
+Track T tables,hotel_reservations@15,5,Wrong labels at 15%,10,0,3,5,0
+"Language model, first test",hotel_reservations,1,flipped labels at 30%,10,0,,,0
+"Language model, first test",hotel_reservations,2,flipped labels at 30%,10,0,,,0
+"Language model, first test",hotel_reservations,3,flipped labels at 30%,10,0,,,0
+"Language model, first test",house16,1,flipped labels at 30%,10,0,,,0
+"Language model, first test",house16,2,flipped labels at 30%,10,0,,,0
+"Language model, first test",house16,3,flipped labels at 30%,10,0,,,0
+"Language model, second test",hotel_reservations,4,flipped labels at 30%,10,0,3,5,
+"Language model, second test",hotel_reservations,5,flipped labels at 30%,10,0,2,5,
+"Language model, second test",hotel_reservations,6,flipped labels at 30%,10,0,3,5,
+"Language model, second test",house16,4,flipped labels at 30%,10,0,3,5,
+"Language model, second test",house16,5,flipped labels at 30%,10,0,3,5,
+"Language model, second test",house16,6,flipped labels at 30%,10,0,3,5,

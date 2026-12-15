@@ -1,0 +1,96 @@
+test,stage,model,arm,against,difference,low,high,reading,unit
+Track T tables,Primary: 30% flipped labels,tree,readiness score,five random blocks,0.0037,-0.0096,0.0169,includes 0,AUC
+Track T tables,Primary: 30% flipped labels,linear,readiness score,five random blocks,-0.0025,-0.0062,0.0041,includes 0,AUC
+Track T tables,Primary: 30% flipped labels,tree,label signal,five random blocks,0.0422,0.0240,0.0672,above,AUC
+Track T tables,Primary: 30% flipped labels,linear,label signal,five random blocks,0.0126,0.0080,0.0153,above,AUC
+Track T tables,Primary: 30% flipped labels,tree,readiness score and label signal combined,five random blocks,0.0213,0.0092,0.0333,above,AUC
+Track T tables,Primary: 30% flipped labels,linear,readiness score and label signal combined,five random blocks,0.0050,0.0022,0.0071,above,AUC
+Track T tables,Primary: 30% flipped labels,tree,readiness score,all ten blocks,-0.0191,-0.0391,0.0010,includes 0,AUC
+Track T tables,Primary: 30% flipped labels,linear,readiness score,all ten blocks,-0.0078,-0.0151,-0.0005,below,AUC
+Track T tables,Primary: 30% flipped labels,tree,label signal,all ten blocks,0.0194,0.0117,0.0272,above,AUC
+Track T tables,Primary: 30% flipped labels,linear,label signal,all ten blocks,0.0038,0.0011,0.0079,above,AUC
+Track T tables,Primary: 30% flipped labels,tree,readiness score and label signal combined,all ten blocks,-0.0015,-0.0118,0.0088,includes 0,AUC
+Track T tables,Primary: 30% flipped labels,linear,readiness score and label signal combined,all ten blocks,-0.0018,-0.0045,0.0009,includes 0,AUC
+Track T tables,Primary: 30% flipped labels,tree,five random blocks,all ten blocks,-0.0228,-0.0382,-0.0114,below,AUC
+Track T tables,Primary: 30% flipped labels,linear,five random blocks,all ten blocks,-0.0067,-0.0108,-0.0039,below,AUC
+Track T tables,Primary: 30% flipped labels,tree,"five clean blocks, chosen from the answer key",all ten blocks,0.0194,0.0117,0.0272,above,AUC
+Track T tables,Primary: 30% flipped labels,linear,"five clean blocks, chosen from the answer key",all ten blocks,0.0038,0.0011,0.0079,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,readiness score,five random blocks,0.0035,-0.0052,0.0121,includes 0,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,readiness score,five random blocks,-0.0016,-0.0059,0.0028,includes 0,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,label signal,five random blocks,0.0467,0.0348,0.0599,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,label signal,five random blocks,0.0106,0.0079,0.0135,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,readiness score and label signal combined,five random blocks,0.0223,0.0150,0.0296,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,readiness score and label signal combined,five random blocks,0.0048,0.0035,0.0062,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,readiness score,all ten blocks,-0.0238,-0.0366,-0.0117,below,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,readiness score,all ten blocks,-0.0061,-0.0103,-0.0025,below,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,label signal,all ten blocks,0.0195,0.0128,0.0271,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,label signal,all ten blocks,0.0019,-0.0008,0.0044,includes 0,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,readiness score and label signal combined,all ten blocks,-0.0050,-0.0122,0.0020,includes 0,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,readiness score and label signal combined,all ten blocks,-0.0011,-0.0029,0.0004,includes 0,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,five random blocks,all ten blocks,-0.0273,-0.0349,-0.0199,below,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,five random blocks,all ten blocks,-0.0063,-0.0088,-0.0041,below,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",tree,"five clean blocks, chosen from the answer key",all ten blocks,0.0195,0.0128,0.0271,above,AUC
+Track T tables,"Secondary: 30% flipped labels, tree only",linear,"five clean blocks, chosen from the answer key",all ten blocks,0.0019,-0.0008,0.0044,includes 0,AUC
+Track T tables,Second stage: 15% flipped labels,tree,readiness score,five random blocks,0.0028,0.0011,0.0053,above,AUC
+Track T tables,Second stage: 15% flipped labels,linear,readiness score,five random blocks,0.0017,0.0014,0.0020,above,AUC
+Track T tables,Second stage: 15% flipped labels,tree,label signal,five random blocks,0.0216,0.0121,0.0331,above,AUC
+Track T tables,Second stage: 15% flipped labels,linear,label signal,five random blocks,0.0057,0.0035,0.0078,above,AUC
+Track T tables,Second stage: 15% flipped labels,tree,readiness score and label signal combined,five random blocks,0.0121,0.0071,0.0168,above,AUC
+Track T tables,Second stage: 15% flipped labels,linear,readiness score and label signal combined,five random blocks,0.0033,0.0029,0.0037,above,AUC
+Track T tables,Second stage: 15% flipped labels,tree,readiness score,all ten blocks,-0.0140,-0.0220,-0.0061,below,AUC
+Track T tables,Second stage: 15% flipped labels,linear,readiness score,all ten blocks,-0.0036,-0.0054,-0.0020,below,AUC
+Track T tables,Second stage: 15% flipped labels,tree,label signal,all ten blocks,0.0048,0.0012,0.0095,above,AUC
+Track T tables,Second stage: 15% flipped labels,linear,label signal,all ten blocks,-0.0002,-0.0014,0.0011,includes 0,AUC
+Track T tables,Second stage: 15% flipped labels,tree,readiness score and label signal combined,all ten blocks,-0.0047,-0.0089,-0.0006,below,AUC
+Track T tables,Second stage: 15% flipped labels,linear,readiness score and label signal combined,all ten blocks,-0.0020,-0.0034,-0.0008,below,AUC
+Track T tables,Second stage: 15% flipped labels,tree,five random blocks,all ten blocks,-0.0168,-0.0237,-0.0085,below,AUC
+Track T tables,Second stage: 15% flipped labels,linear,five random blocks,all ten blocks,-0.0047,-0.0064,-0.0031,below,AUC
+Track T tables,Second stage: 15% flipped labels,tree,"five clean blocks, chosen from the answer key",all ten blocks,0.0048,0.0012,0.0095,above,AUC
+Track T tables,Second stage: 15% flipped labels,linear,"five clean blocks, chosen from the answer key",all ten blocks,-0.0002,-0.0014,0.0011,includes 0,AUC
+CleanML tasks,"CleanML, wrong labels",tree,readiness score,all ten blocks,-0.0148,-0.0236,-0.0102,below,AUC
+CleanML tasks,"CleanML, wrong labels",linear,readiness score,all ten blocks,-0.0022,-0.0033,-0.0012,below,AUC
+CleanML tasks,"CleanML, wrong labels",tree,label signal,all ten blocks,-0.0013,-0.0109,0.0115,includes 0,AUC
+CleanML tasks,"CleanML, wrong labels",linear,label signal,all ten blocks,-0.0003,-0.0029,0.0035,includes 0,AUC
+CleanML tasks,"CleanML, wrong labels",tree,readiness score and label signal combined,all ten blocks,-0.0091,-0.0095,-0.0089,below,AUC
+CleanML tasks,"CleanML, wrong labels",linear,readiness score and label signal combined,all ten blocks,-0.0009,-0.0013,-0.0001,below,AUC
+CleanML tasks,"CleanML, wrong labels",tree,five random blocks,all ten blocks,-0.0149,-0.0264,-0.0087,below,AUC
+CleanML tasks,"CleanML, wrong labels",linear,five random blocks,all ten blocks,-0.0040,-0.0074,-0.0019,below,AUC
+CleanML tasks,"CleanML, wrong labels",tree,"five clean blocks, chosen from the answer key",all ten blocks,-0.0003,-0.0080,0.0115,includes 0,AUC
+CleanML tasks,"CleanML, wrong labels",linear,"five clean blocks, chosen from the answer key",all ten blocks,-0.0028,-0.0042,-0.0014,below,AUC
+CleanML tasks,"CleanML, missing values",tree,readiness score,all ten blocks,-0.0139,-0.0178,-0.0100,below,AUC
+CleanML tasks,"CleanML, missing values",linear,readiness score,all ten blocks,-0.0052,-0.0084,-0.0020,below,AUC
+CleanML tasks,"CleanML, missing values",tree,label signal,all ten blocks,-0.0125,-0.0153,-0.0096,below,AUC
+CleanML tasks,"CleanML, missing values",linear,label signal,all ten blocks,-0.0043,-0.0083,-0.0019,below,AUC
+CleanML tasks,"CleanML, missing values",tree,readiness score and label signal combined,all ten blocks,-0.0138,-0.0187,-0.0096,below,AUC
+CleanML tasks,"CleanML, missing values",linear,readiness score and label signal combined,all ten blocks,-0.0052,-0.0085,-0.0019,below,AUC
+CleanML tasks,"CleanML, missing values",tree,five random blocks,all ten blocks,-0.0136,-0.0184,-0.0098,below,AUC
+CleanML tasks,"CleanML, missing values",linear,five random blocks,all ten blocks,-0.0046,-0.0079,-0.0019,below,AUC
+CleanML tasks,"CleanML, missing values",tree,"five clean blocks, chosen from the answer key",all ten blocks,-0.0148,-0.0201,-0.0095,below,AUC
+CleanML tasks,"CleanML, missing values",linear,"five clean blocks, chosen from the answer key",all ten blocks,-0.0052,-0.0093,-0.0011,below,AUC
+CleanML tasks,"CleanML, inconsistent values",tree,readiness score,all ten blocks,-0.0172,-0.0288,-0.0062,below,AUC
+CleanML tasks,"CleanML, inconsistent values",linear,readiness score,all ten blocks,-0.0439,-0.0867,-0.0085,below,AUC
+CleanML tasks,"CleanML, inconsistent values",tree,label signal,all ten blocks,-0.0179,-0.0253,-0.0101,below,AUC
+CleanML tasks,"CleanML, inconsistent values",linear,label signal,all ten blocks,-0.0469,-0.0948,-0.0081,below,AUC
+CleanML tasks,"CleanML, inconsistent values",tree,readiness score and label signal combined,all ten blocks,-0.0178,-0.0252,-0.0119,below,AUC
+CleanML tasks,"CleanML, inconsistent values",linear,readiness score and label signal combined,all ten blocks,-0.0451,-0.0888,-0.0062,below,AUC
+CleanML tasks,"CleanML, inconsistent values",tree,five random blocks,all ten blocks,-0.0240,-0.0321,-0.0190,below,AUC
+CleanML tasks,"CleanML, inconsistent values",linear,five random blocks,all ten blocks,-0.0442,-0.0851,-0.0102,below,AUC
+CleanML tasks,"CleanML, inconsistent values",tree,"five clean blocks, chosen from the answer key",all ten blocks,-0.0204,-0.0288,-0.0160,below,AUC
+CleanML tasks,"CleanML, inconsistent values",linear,"five clean blocks, chosen from the answer key",all ten blocks,-0.0417,-0.0867,-0.0066,below,AUC
+CleanML tasks,"CleanML, outliers",linear,readiness score,five random blocks,0.0923,0.0923,0.0923,above,AUC
+CleanML tasks,"CleanML, outliers",linear,label signal,five random blocks,0.0229,0.0229,0.0229,above,AUC
+CleanML tasks,"CleanML, outliers",linear,readiness score and label signal combined,five random blocks,0.0173,0.0173,0.0173,above,AUC
+CleanML tasks,"CleanML, outliers",tree,readiness score,all ten blocks,-0.0279,-0.0292,-0.0266,below,AUC
+CleanML tasks,"CleanML, outliers",linear,readiness score,all ten blocks,0.0382,-0.0090,0.0853,includes 0,AUC
+CleanML tasks,"CleanML, outliers",tree,label signal,all ten blocks,-0.0087,-0.0144,-0.0030,below,AUC
+CleanML tasks,"CleanML, outliers",linear,label signal,all ten blocks,0.0056,-0.0047,0.0159,includes 0,AUC
+CleanML tasks,"CleanML, outliers",tree,readiness score and label signal combined,all ten blocks,-0.0194,-0.0231,-0.0156,below,AUC
+CleanML tasks,"CleanML, outliers",linear,readiness score and label signal combined,all ten blocks,0.0028,-0.0046,0.0103,includes 0,AUC
+CleanML tasks,"CleanML, outliers",tree,five random blocks,all ten blocks,-0.0165,-0.0172,-0.0159,below,AUC
+CleanML tasks,"CleanML, outliers",linear,five random blocks,all ten blocks,-0.0060,-0.0071,-0.0049,below,AUC
+CleanML tasks,"CleanML, outliers",tree,"five clean blocks, chosen from the answer key",all ten blocks,-0.0280,-0.0295,-0.0266,below,AUC
+CleanML tasks,"CleanML, outliers",linear,"five clean blocks, chosen from the answer key",all ten blocks,0.0382,-0.0088,0.0853,includes 0,AUC
+"Language model, second test",Pooled over 600 questions,Qwen3.5-2B,label signal,five random blocks,0.0339,0.0172,0.0500,above,accuracy
+"Language model, second test",Pooled over 600 questions,Qwen3.5-2B,label signal,all ten blocks,0.0067,-0.0061,0.0189,includes 0,accuracy
+"Language model, second test",Pooled over 600 questions,Qwen3.5-2B,five random blocks,all ten blocks,-0.0272,-0.0433,-0.0117,below,accuracy
+"Language model, first test",Pooled over 600 questions,Qwen3.5-2B,label signal,five random blocks,0.0608,0.0422,0.0806,above,accuracy
