@@ -4,7 +4,7 @@
 
 Austin Faulkner-Pearce, Aseryx. November 2026. Part of the record [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307).
 
-> **Note on names, 2026-12-15.** This note was written in November 2026 and calls the score the quality score. The score is now called the readiness score: layer 1 of an Aseryx quality certificate, whose second layer is the label signal. The findings below are unchanged.
+> **Note on names, 2026-12-15.** This document was written in November 2026 and calls the score the quality score. The score is now called the readiness score: layer 1 of an Aseryx quality certificate, whose second layer is the label signal. The findings below are unchanged.
 
 ## Summary
 
