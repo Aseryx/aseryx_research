@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24117307.svg)](https://doi.org/10.5281/zenodo.24117307)
 
-The test record behind the Aseryx readiness score: how each test was set up, what was scored, and what came out, including the results that went against us.
+The test record behind Aseryx readiness: how each test was set up, what was scored, and what came out, including the results that went against us.
 
-The readiness score rates one dataset from 0 to 100 on how clean and well-formed it is. It is the first layer of an Aseryx quality certificate; the second layer is the label signal. Releases heldout9-v1.1 to heldout10-v1, and the test folders stamped before this release, call the readiness score the quality score and keep that wording, because their files are stamped. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
+Readiness rates one dataset from 0 to 100 on how clean and well-formed it is. It is the first layer of an Aseryx quality certificate; the second layer is the predictive signal. Releases heldout9-v1.1 to heldout10-v1, and the test folders stamped before this release, call readiness the quality score and keep that wording, because their files are stamped. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
 
 ## What is here
 
@@ -12,7 +12,7 @@ The readiness score rates one dataset from 0 to 100 on how clean and well-formed
 
 | Folder | What it holds | Verdict |
 |---|---|---|
-| [training-value/](training-value/README.md) | The training-value study: whether the readiness score and label signal track what a model learns from a training set, and whether choosing training data by them helps; the results and tables, with no table rows or training data | Results record |
+| [training-value/](training-value/README.md) | The training-value study: whether readiness and predictive signal track what a model learns from a training set, and whether choosing training data by them helps; the results and tables, with no table rows or training data | Results record |
 | [0-14/](0-14/release.md) | Version 0.14.0, the version live in the product since 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.2, the damaged-copy and paired-table readings, and its known issues | Release record |
 | [v13-2/](v13-2/release.md) | Version 0.13.2, in the product from 2026-12-04 to 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.1, and its known issues | Release record |
 | [v13-1/](v13-1/README.md) | Version 0.13.1, in the product from 2026-12-02 to 2026-12-04: the test plans it was chosen under, registered before their runs, and the release | Release record |
