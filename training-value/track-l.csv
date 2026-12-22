@@ -1,4 +1,4 @@
-model,training_set,damage,seeds,mean_accuracy_percent,mean_readiness_score,mean_label_signal_percent,training_set_sha256_prefix
+model,training_set,damage,seeds,mean_accuracy_percent,mean_readiness,mean_predictive_signal_percent,training_set_sha256_prefix
 Qwen3 1.7B,clean,none,2,53.2,95.66,87.27,4e706cfc6ffd
 Qwen3 1.7B,tv3-r05,flipped labels at 5%,1,51.2,95.48,81.89,2041e5086535
 Qwen3 1.7B,tv3-r30,flipped labels at 30%,2,45.5,95.31,64.46,e925c5477544

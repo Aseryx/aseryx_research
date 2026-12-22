@@ -1,4 +1,4 @@
-test,table_or_task,pool,damage,blocks,dirty_blocks_label_signal_pick,dirty_blocks_random_pick,dirty_blocks_all_ten,dirty_blocks_clean_pick
+test,table_or_task,pool,damage,blocks,dirty_blocks_predictive_signal_pick,dirty_blocks_random_pick,dirty_blocks_all_ten,dirty_blocks_clean_pick
 CleanML tasks,inconsistency_Company,1,Inconsistent values,10,3,2,5,0
 CleanML tasks,inconsistency_Company,2,Inconsistent values,10,4,3,5,0
 CleanML tasks,inconsistency_Company,3,Inconsistent values,10,2,2,5,0

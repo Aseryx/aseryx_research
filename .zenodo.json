@@ -1,7 +1,7 @@
 {
-  "title": "Aseryx research: training value of readiness and predictive signal",
+  "title": "Aseryx research: MedCalc training value of the predictive signal, layer 2 of the Aseryx quality certificate",
   "upload_type": "dataset",
-  "description": "<p>Adds the training-value test record to the Aseryx research archive (alongside held-out sets 9 to 15 and the 0.13.1, 0.13.2 and 0.14.0 release records), testing whether the two readings of an Aseryx quality certificate, readiness and predictive signal, track what a model learns from a training set and whether choosing training data by them helps. On two fine-tuned language models (Qwen3 1.7B and Qwen3.5 9B) trained on clean and damaged copies of 29 tables, predictive signal ranked the training sets close to the models' accuracy (Spearman rank agreement 0.9 and 0.975), while readiness tracked it less closely (0.7 and 0.2). Picking five of ten training blocks by predictive signal took no damaged block in 87 of 87 pools with randomly flipped labels (75 classic-model pools and 12 language-model pools). Qwen3.5-2B trained on predictive signal's picks beat five random blocks by 3.4 points (95% interval 1.7 to 5.0) and matched all ten blocks on half the rows. On the 12 public CleanML tasks the damage barely hurt the models, no way of picking met a registered bar, and predictive signal matched random; where wrong labels followed a pattern (majority-class flips), predictive signal let some damaged blocks through. Every figure is generated from our record; no table rows or training data are published. The scoring rules and engines are not published.</p>",
+  "description": "<p>This release adds a MedCalc test to the training-value record: whether readiness, layer 1 of the Aseryx quality certificate, and the predictive signal, layer 2, say what a model learns from a training set.</p><p>This record is one version of the Aseryx research series. The concept DOI 10.5281/zenodo.24117307 always resolves to the latest version. Earlier versions are heldout9-v1 (10.5281/zenodo.24117308), heldout9-v1.1 (10.5281/zenodo.24120831), heldout10-v1 (10.5281/zenodo.24517971), research-2026-12-v1 (10.5281/zenodo.25254526) and research-2026-12-v2 (10.5281/zenodo.25257427). Earlier releases called readiness, layer 1 of the Aseryx quality certificate, the \"quality score\", and called the predictive signal, layer 2, the \"label signal\". Their titles and files are kept as published.</p><p>Three training sets built from the same 2,090 MedCalc notes, clean and with 15% and 30% of the answers wrong, were used to fine-tune Qwen3.5-9B under two methods. The mean accuracies rank clean above 15% wrong above 30% wrong under both. The predictive signal of four label tables ranks the sets the same way. The prediction was written and time-stamped before the first method trained; the second method's prediction is not part of this record and has no timestamp here. The step from clean to 15% wrong is inside seed noise under both methods, so only the steps to 30% wrong separate the sets by the rule written with the prediction. The record also holds the study's earlier results: fine-tuned models on clean and damaged copies of 29 tables, and the choice of training blocks by the predictive signal. Every figure is generated from our record; no table rows, notes or training data are published. The scoring rules and engines are not published.</p>",
   "creators": [
     {
       "name": "Faulkner-Pearce, Austin",
@@ -16,8 +16,26 @@
   ],
   "license": "cc-by-4.0",
   "access_right": "open",
-  "keywords": ["data quality", "held-out evaluation", "pre-registration", "zero-knowledge proofs", "Groth16", "benchmarks"],
+  "keywords": [
+    "Aseryx",
+    "quality certificate",
+    "readiness",
+    "predictive signal",
+    "data appraisal",
+    "held-out test",
+    "MedCalc"
+  ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24117307",
+      "relation": "isVersionOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25257427",
+      "relation": "isNewVersionOf",
+      "resource_type": "dataset"
+    },
     {
       "identifier": "https://aseryx.xyz/benchmarks",
       "relation": "isDocumentedBy",
