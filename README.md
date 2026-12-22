@@ -12,7 +12,7 @@ Readiness rates one dataset from 0 to 100 on how clean and well-formed it is. It
 
 | Folder | What it holds | Verdict |
 |---|---|---|
-| [training-value/](training-value/README.md) | The training-value study: whether readiness and predictive signal track what a model learns from a training set, and whether choosing training data by them helps; the results and tables, with no table rows or training data | Results record |
+| [training-value/](training-value/README.md) | The training-value study: whether readiness and the predictive signal track what a model learns from a training set, and whether choosing training data by them helps, with the MedCalc prediction and its results; no table rows or training data | Results record |
 | [0-14/](0-14/release.md) | Version 0.14.0, the version live in the product since 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.2, the damaged-copy and paired-table readings, and its known issues | Release record |
 | [v13-2/](v13-2/release.md) | Version 0.13.2, in the product from 2026-12-04 to 2026-12-10: the release, its circuit and enclave, the shared tests against 0.13.1, and its known issues | Release record |
 | [v13-1/](v13-1/README.md) | Version 0.13.1, in the product from 2026-12-02 to 2026-12-04: the test plans it was chosen under, registered before their runs, and the release | Release record |
@@ -66,7 +66,7 @@ ots verify SHA256SUMS.ots
 
 ## How to cite
 
-Faulkner-Pearce, A., & Diallo, T. (2026). *Aseryx research: held-out tests of the Aseryx readiness score* (Version research-2026-12-v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24117307
+Faulkner-Pearce, A., & Diallo, T. (2026). *Aseryx research: MedCalc training value of the predictive signal, layer 2 of the Aseryx quality certificate* (Version research-2026-12-v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24117307
 
 Each release is archived on Zenodo with its own DOI. [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307) always points to the latest. GitHub's "Cite this repository" button gives the same citation from `CITATION.cff`.
 
