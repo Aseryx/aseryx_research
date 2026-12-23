@@ -27,11 +27,11 @@ abstract: >-
 
   What this does not show: under the rule written with the prediction, a step
   counts only when it is larger than the spread over sampling seeds. The step
-  from clean to 15% wrong is not, under either training method, so only the
-  steps to 30% wrong separate the sets. The paired 95% interval of the clean
-  to 15% step is above zero under both methods. The order is not established
-  for single MedCalc calculators. The predictive signal measures how
-  predictable labels are, not whether they are correct.
+  from clean to 15% wrong does not meet that rule under either training
+  method, so only the steps to 30% wrong separate the sets. The paired 95%
+  interval of the clean to 15% step is above zero under both methods. The
+  order is not established for single MedCalc calculators. The predictive
+  signal measures how predictable labels are, not whether they are correct.
 
   Correction: in research-2026-12-v2, the accuracies of the models trained on
   clean and damaged copies of 29 tables did not count a correct answer as
@@ -47,7 +47,7 @@ abstract: >-
   average than models trained on random blocks: with classic models at 30%
   flipped labels by +0.042 AUC (tree) and +0.013 (logistic regression), and in
   a language-model test by 81.5% against 78.1% accuracy. On nine tasks with
-  inconsistent values, missing values or outliers it then did no better than
+  inconsistent values, missing values or outliers it did no better than
   chance. Every figure is generated from our working repository; no table
   rows, notes or training data are published. The scoring rules and engines
   are not published.
