@@ -1,6 +1,6 @@
 # Training value
 
-This folder tests whether the two readings of an Aseryx quality certificate, readiness and the predictive signal, say anything about what a model learns from a training set, and whether choosing training data by them helps. Every file is generated from the record in our private working repository, never written by hand.
+This folder tests whether the two readings of an Aseryx quality certificate, readiness and the predictive signal, say anything about what a model learns from a training set, and whether choosing training data by them helps. Every file is generated from the record in our working repository, never written by hand.
 
 ## Correction
 
@@ -24,7 +24,7 @@ No table row, MedCalc note, damaged copy or training item is published. MedCalc-
 
 ## Checking the folder
 
-Run `shasum -a 256 -c SHA256SUMS` and `ots verify SHA256SUMS.ots` in this folder. A reader who has none of our private files can recompute every rank agreement in `results.md` from `track-l.csv`, and every pool count from `selection-pools.csv`.
+Run `shasum -a 256 -c SHA256SUMS` and `ots verify SHA256SUMS.ots` in this folder. A reader needs only these files to recompute every rank agreement in `results.md` from `track-l.csv`, and every pool count from `selection-pools.csv`.
 
 To verify the timestamp of the MedCalc prediction, run this in this folder, with the CA bundle of your system (on macOS, `/etc/ssl/cert.pem`):
 
