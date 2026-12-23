@@ -68,7 +68,7 @@ ots verify SHA256SUMS.ots
 
 Faulkner-Pearce, A., & Diallo, T. (2026). *Aseryx research: the predictive signal and fine-tuning results on MedCalc* (Version research-2026-12-v3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24117307
 
-Each release is archived on Zenodo with its own DOI. [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307) always points to the latest. GitHub's "Cite this repository" button gives the same citation from `CITATION.cff`.
+Each release is archived on Zenodo with its own DOI. [10.5281/zenodo.24117307](https://doi.org/10.5281/zenodo.24117307) always points to the latest. The latest release, research-2026-12-v3, is [10.5281/zenodo.25572070](https://doi.org/10.5281/zenodo.25572070). GitHub's "Cite this repository" button gives the same citation from `CITATION.cff`.
 
 ## Licence
 
