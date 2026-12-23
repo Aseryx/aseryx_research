@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this record, please cite it as below. The DOI covers every version; each release also has its own DOI on Zenodo."
 type: dataset
-title: "Aseryx research: MedCalc training value of the predictive signal, layer 2 of the Aseryx quality certificate"
+title: "Aseryx research: the predictive signal and fine-tuning results on MedCalc"
 abstract: >-
   This release tests, on MedCalc, whether the predictive signal, layer 2 of the
   Aseryx quality certificate, ranks training sets in the order of what a model
