@@ -1,146 +1,146 @@
 method,training_set,measure,table,training_seed,sampling_seed,corruption_seed,reply_cap_tokens,percent
-method C,clean,accuracy,150 notes,42,1,,2048,55.3
-method C,clean,accuracy,150 notes,42,2,,2048,52.0
-method C,clean,accuracy,150 notes,42,3,,2048,48.7
-method C,clean,accuracy,150 notes,42,1,,4096,58.0
-method C,clean,accuracy,150 notes,42,2,,4096,54.7
-method C,clean,accuracy,150 notes,42,3,,4096,51.3
-method C,wrong15,accuracy,150 notes,42,1,,2048,46.0
-method C,wrong15,accuracy,150 notes,42,2,,2048,47.3
-method C,wrong15,accuracy,150 notes,42,3,,2048,47.3
-method C,wrong15,accuracy,150 notes,42,1,,4096,48.7
-method C,wrong15,accuracy,150 notes,42,2,,4096,49.3
-method C,wrong15,accuracy,150 notes,42,3,,4096,49.3
-method C,wrong30,accuracy,150 notes,42,1,,2048,36.7
-method C,wrong30,accuracy,150 notes,42,2,,2048,40.0
-method C,wrong30,accuracy,150 notes,42,3,,2048,37.3
-method C,wrong30,accuracy,150 notes,42,1,,4096,38.7
-method C,wrong30,accuracy,150 notes,42,2,,4096,42.0
-method C,wrong30,accuracy,150 notes,42,3,,4096,38.0
-method G,clean,accuracy,150 notes,42,1,,2048,56.0
-method G,clean,accuracy,150 notes,42,2,,2048,67.3
-method G,clean,accuracy,150 notes,42,3,,2048,62.0
-method G,clean,accuracy,150 notes,42,1,,4096,56.0
-method G,clean,accuracy,150 notes,42,2,,4096,67.3
-method G,clean,accuracy,150 notes,42,3,,4096,62.0
-method G,wrong15,accuracy,150 notes,42,1,,2048,56.7
-method G,wrong15,accuracy,150 notes,42,2,,2048,55.3
-method G,wrong15,accuracy,150 notes,42,3,,2048,60.0
-method G,wrong15,accuracy,150 notes,42,1,,4096,56.7
-method G,wrong15,accuracy,150 notes,42,2,,4096,55.3
-method G,wrong15,accuracy,150 notes,42,3,,4096,60.7
-method G,wrong30,accuracy,150 notes,42,1,,2048,44.7
-method G,wrong30,accuracy,150 notes,42,2,,2048,40.0
-method G,wrong30,accuracy,150 notes,42,3,,2048,46.0
-method G,wrong30,accuracy,150 notes,42,1,,4096,44.7
-method G,wrong30,accuracy,150 notes,42,2,,4096,40.0
-method G,wrong30,accuracy,150 notes,42,3,,4096,46.0
-method C,clean,accuracy,150 notes,43,1,,2048,48.7
-method C,clean,accuracy,150 notes,43,2,,2048,50.7
-method C,clean,accuracy,150 notes,43,3,,2048,46.0
-method C,clean,accuracy,150 notes,43,1,,4096,54.0
-method C,clean,accuracy,150 notes,43,2,,4096,52.0
-method C,clean,accuracy,150 notes,43,3,,4096,48.0
-method C,clean,predictive signal,APACHE II,,,,,50.5
-method C,wrong15,predictive signal,APACHE II,,,20261205,,50
-method C,wrong15,predictive signal,APACHE II,,,20261206,,46.3
-method C,wrong15,predictive signal,APACHE II,,,20261207,,53.1
-method C,wrong30,predictive signal,APACHE II,,,20261205,,42.9
-method C,wrong30,predictive signal,APACHE II,,,20261206,,48.5
-method C,wrong30,predictive signal,APACHE II,,,20261207,,44
-method C,clean,predictive signal,Caprini,,,,,39.2
-method C,wrong15,predictive signal,Caprini,,,20261205,,44.7
-method C,wrong15,predictive signal,Caprini,,,20261206,,42.3
-method C,wrong15,predictive signal,Caprini,,,20261207,,43.7
-method C,wrong30,predictive signal,Caprini,,,20261205,,40.9
-method C,wrong30,predictive signal,Caprini,,,20261206,,50.4
-method C,wrong30,predictive signal,Caprini,,,20261207,,44.7
-method C,clean,predictive signal,CHA2DS2-VASc,,,,,85.7
-method C,wrong15,predictive signal,CHA2DS2-VASc,,,20261205,,75.6
-method C,wrong15,predictive signal,CHA2DS2-VASc,,,20261206,,71.3
-method C,wrong15,predictive signal,CHA2DS2-VASc,,,20261207,,73.6
-method C,wrong30,predictive signal,CHA2DS2-VASc,,,20261205,,69.7
-method C,wrong30,predictive signal,CHA2DS2-VASc,,,20261206,,67.3
-method C,wrong30,predictive signal,CHA2DS2-VASc,,,20261207,,63.8
-method C,clean,predictive signal,Charlson (CCI),,,,,60.6
-method C,wrong15,predictive signal,Charlson (CCI),,,20261205,,61.4
-method C,wrong15,predictive signal,Charlson (CCI),,,20261206,,56
-method C,wrong15,predictive signal,Charlson (CCI),,,20261207,,56.6
-method C,wrong30,predictive signal,Charlson (CCI),,,20261205,,48.1
-method C,wrong30,predictive signal,Charlson (CCI),,,20261206,,52.3
-method C,wrong30,predictive signal,Charlson (CCI),,,20261207,,54.8
-method C,clean,predictive signal,CURB-65,,,,,74.2
-method C,wrong15,predictive signal,CURB-65,,,20261205,,70.6
-method C,wrong15,predictive signal,CURB-65,,,20261206,,71.1
-method C,wrong15,predictive signal,CURB-65,,,20261207,,62.1
-method C,wrong30,predictive signal,CURB-65,,,20261205,,63.5
-method C,wrong30,predictive signal,CURB-65,,,20261206,,60.3
-method C,wrong30,predictive signal,CURB-65,,,20261207,,58.4
-method C,clean,predictive signal,Glasgow-Blatchford,,,,,65
-method C,wrong15,predictive signal,Glasgow-Blatchford,,,20261205,,64.6
-method C,wrong15,predictive signal,Glasgow-Blatchford,,,20261206,,62.9
-method C,wrong15,predictive signal,Glasgow-Blatchford,,,20261207,,60.4
-method C,wrong30,predictive signal,Glasgow-Blatchford,,,20261205,,53.7
-method C,wrong30,predictive signal,Glasgow-Blatchford,,,20261206,,61.2
-method C,wrong30,predictive signal,Glasgow-Blatchford,,,20261207,,54.1
-method C,clean,predictive signal,HAS-BLED,,,,,46.5
-method C,wrong15,predictive signal,HAS-BLED,,,20261205,,56.8
-method C,wrong15,predictive signal,HAS-BLED,,,20261206,,58
-method C,wrong15,predictive signal,HAS-BLED,,,20261207,,51
-method C,wrong30,predictive signal,HAS-BLED,,,20261205,,58.1
-method C,wrong30,predictive signal,HAS-BLED,,,20261206,,57.5
-method C,wrong30,predictive signal,HAS-BLED,,,20261207,,59.1
-method C,clean,predictive signal,HEART,,,,,85.9
-method C,wrong15,predictive signal,HEART,,,20261205,,78.3
-method C,wrong15,predictive signal,HEART,,,20261206,,76.5
-method C,wrong15,predictive signal,HEART,,,20261207,,76.4
-method C,wrong30,predictive signal,HEART,,,20261205,,67
-method C,wrong30,predictive signal,HEART,,,20261206,,65.5
-method C,wrong30,predictive signal,HEART,,,20261207,,63.6
-method C,clean,predictive signal,PERC,,,,,67.8
-method C,wrong15,predictive signal,PERC,,,20261205,,62.5
-method C,wrong15,predictive signal,PERC,,,20261206,,64
-method C,wrong15,predictive signal,PERC,,,20261207,,57.2
-method C,wrong30,predictive signal,PERC,,,20261205,,51
-method C,wrong30,predictive signal,PERC,,,20261206,,58.5
-method C,wrong30,predictive signal,PERC,,,20261207,,59.8
-method C,clean,predictive signal,Revised Cardiac Risk Index,,,,,57.9
-method C,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261205,,50.2
-method C,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261206,,51.8
-method C,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261207,,59.7
-method C,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261205,,52.4
-method C,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261206,,51.5
-method C,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261207,,49.9
-method C,clean,predictive signal,SOFA,,,,,71.4
-method C,wrong15,predictive signal,SOFA,,,20261205,,57.7
-method C,wrong15,predictive signal,SOFA,,,20261206,,57.2
-method C,wrong15,predictive signal,SOFA,,,20261207,,62.3
-method C,wrong30,predictive signal,SOFA,,,20261205,,56.2
-method C,wrong30,predictive signal,SOFA,,,20261206,,51.1
-method C,wrong30,predictive signal,SOFA,,,20261207,,52.9
-method C,clean,predictive signal,SIRS,,,,,84.5
-method C,wrong15,predictive signal,SIRS,,,20261205,,75
-method C,wrong15,predictive signal,SIRS,,,20261206,,75.7
-method C,wrong15,predictive signal,SIRS,,,20261207,,73.9
-method C,wrong30,predictive signal,SIRS,,,20261205,,67.5
-method C,wrong30,predictive signal,SIRS,,,20261206,,70.2
-method C,wrong30,predictive signal,SIRS,,,20261207,,68.4
-method C,clean,predictive signal,Wells' PE,,,,,79.8
-method C,wrong15,predictive signal,Wells' PE,,,20261205,,75.1
-method C,wrong15,predictive signal,Wells' PE,,,20261206,,69.7
-method C,wrong15,predictive signal,Wells' PE,,,20261207,,70.3
-method C,wrong30,predictive signal,Wells' PE,,,20261205,,66.2
-method C,wrong30,predictive signal,Wells' PE,,,20261206,,68.8
-method C,wrong30,predictive signal,Wells' PE,,,20261207,,62.9
-method G,clean,predictive signal,CHA2DS2-VASc,,,,,85.68
-method G,wrong15,predictive signal,CHA2DS2-VASc,,,20261205,,76.84
-method G,wrong30,predictive signal,CHA2DS2-VASc,,,20261205,,70.2
-method G,clean,predictive signal,HEART,,,,,85.85
-method G,wrong15,predictive signal,HEART,,,20261205,,78.32
-method G,wrong30,predictive signal,HEART,,,20261205,,66.97
-method G,clean,predictive signal,SIRS,,,,,84.48
-method G,wrong15,predictive signal,SIRS,,,20261205,,75.2
-method G,wrong30,predictive signal,SIRS,,,20261205,,69.22
-method G,clean,predictive signal,Wells' PE,,,,,81.98
-method G,wrong15,predictive signal,Wells' PE,,,20261205,,73.5
-method G,wrong30,predictive signal,Wells' PE,,,20261205,,70.95
+explanation training,clean,accuracy,150 notes,42,1,,2048,55.3
+explanation training,clean,accuracy,150 notes,42,2,,2048,52.0
+explanation training,clean,accuracy,150 notes,42,3,,2048,48.7
+explanation training,clean,accuracy,150 notes,42,1,,4096,58.0
+explanation training,clean,accuracy,150 notes,42,2,,4096,54.7
+explanation training,clean,accuracy,150 notes,42,3,,4096,51.3
+explanation training,wrong15,accuracy,150 notes,42,1,,2048,46.0
+explanation training,wrong15,accuracy,150 notes,42,2,,2048,47.3
+explanation training,wrong15,accuracy,150 notes,42,3,,2048,47.3
+explanation training,wrong15,accuracy,150 notes,42,1,,4096,48.7
+explanation training,wrong15,accuracy,150 notes,42,2,,4096,49.3
+explanation training,wrong15,accuracy,150 notes,42,3,,4096,49.3
+explanation training,wrong30,accuracy,150 notes,42,1,,2048,36.7
+explanation training,wrong30,accuracy,150 notes,42,2,,2048,40.0
+explanation training,wrong30,accuracy,150 notes,42,3,,2048,37.3
+explanation training,wrong30,accuracy,150 notes,42,1,,4096,38.7
+explanation training,wrong30,accuracy,150 notes,42,2,,4096,42.0
+explanation training,wrong30,accuracy,150 notes,42,3,,4096,38.0
+expanded training,clean,accuracy,150 notes,42,1,,2048,56.0
+expanded training,clean,accuracy,150 notes,42,2,,2048,67.3
+expanded training,clean,accuracy,150 notes,42,3,,2048,62.0
+expanded training,clean,accuracy,150 notes,42,1,,4096,56.0
+expanded training,clean,accuracy,150 notes,42,2,,4096,67.3
+expanded training,clean,accuracy,150 notes,42,3,,4096,62.0
+expanded training,wrong15,accuracy,150 notes,42,1,,2048,56.7
+expanded training,wrong15,accuracy,150 notes,42,2,,2048,55.3
+expanded training,wrong15,accuracy,150 notes,42,3,,2048,60.0
+expanded training,wrong15,accuracy,150 notes,42,1,,4096,56.7
+expanded training,wrong15,accuracy,150 notes,42,2,,4096,55.3
+expanded training,wrong15,accuracy,150 notes,42,3,,4096,60.7
+expanded training,wrong30,accuracy,150 notes,42,1,,2048,44.7
+expanded training,wrong30,accuracy,150 notes,42,2,,2048,40.0
+expanded training,wrong30,accuracy,150 notes,42,3,,2048,46.0
+expanded training,wrong30,accuracy,150 notes,42,1,,4096,44.7
+expanded training,wrong30,accuracy,150 notes,42,2,,4096,40.0
+expanded training,wrong30,accuracy,150 notes,42,3,,4096,46.0
+explanation training,clean,accuracy,150 notes,43,1,,2048,48.7
+explanation training,clean,accuracy,150 notes,43,2,,2048,50.7
+explanation training,clean,accuracy,150 notes,43,3,,2048,46.0
+explanation training,clean,accuracy,150 notes,43,1,,4096,54.0
+explanation training,clean,accuracy,150 notes,43,2,,4096,52.0
+explanation training,clean,accuracy,150 notes,43,3,,4096,48.0
+explanation training,clean,predictive signal,APACHE II,,,,,50.5
+explanation training,wrong15,predictive signal,APACHE II,,,20261205,,50
+explanation training,wrong15,predictive signal,APACHE II,,,20261206,,46.3
+explanation training,wrong15,predictive signal,APACHE II,,,20261207,,53.1
+explanation training,wrong30,predictive signal,APACHE II,,,20261205,,42.9
+explanation training,wrong30,predictive signal,APACHE II,,,20261206,,48.5
+explanation training,wrong30,predictive signal,APACHE II,,,20261207,,44
+explanation training,clean,predictive signal,Caprini,,,,,39.2
+explanation training,wrong15,predictive signal,Caprini,,,20261205,,44.7
+explanation training,wrong15,predictive signal,Caprini,,,20261206,,42.3
+explanation training,wrong15,predictive signal,Caprini,,,20261207,,43.7
+explanation training,wrong30,predictive signal,Caprini,,,20261205,,40.9
+explanation training,wrong30,predictive signal,Caprini,,,20261206,,50.4
+explanation training,wrong30,predictive signal,Caprini,,,20261207,,44.7
+explanation training,clean,predictive signal,CHA2DS2-VASc,,,,,85.7
+explanation training,wrong15,predictive signal,CHA2DS2-VASc,,,20261205,,75.6
+explanation training,wrong15,predictive signal,CHA2DS2-VASc,,,20261206,,71.3
+explanation training,wrong15,predictive signal,CHA2DS2-VASc,,,20261207,,73.6
+explanation training,wrong30,predictive signal,CHA2DS2-VASc,,,20261205,,69.7
+explanation training,wrong30,predictive signal,CHA2DS2-VASc,,,20261206,,67.3
+explanation training,wrong30,predictive signal,CHA2DS2-VASc,,,20261207,,63.8
+explanation training,clean,predictive signal,Charlson (CCI),,,,,60.6
+explanation training,wrong15,predictive signal,Charlson (CCI),,,20261205,,61.4
+explanation training,wrong15,predictive signal,Charlson (CCI),,,20261206,,56
+explanation training,wrong15,predictive signal,Charlson (CCI),,,20261207,,56.6
+explanation training,wrong30,predictive signal,Charlson (CCI),,,20261205,,48.1
+explanation training,wrong30,predictive signal,Charlson (CCI),,,20261206,,52.3
+explanation training,wrong30,predictive signal,Charlson (CCI),,,20261207,,54.8
+explanation training,clean,predictive signal,CURB-65,,,,,74.2
+explanation training,wrong15,predictive signal,CURB-65,,,20261205,,70.6
+explanation training,wrong15,predictive signal,CURB-65,,,20261206,,71.1
+explanation training,wrong15,predictive signal,CURB-65,,,20261207,,62.1
+explanation training,wrong30,predictive signal,CURB-65,,,20261205,,63.5
+explanation training,wrong30,predictive signal,CURB-65,,,20261206,,60.3
+explanation training,wrong30,predictive signal,CURB-65,,,20261207,,58.4
+explanation training,clean,predictive signal,Glasgow-Blatchford,,,,,65
+explanation training,wrong15,predictive signal,Glasgow-Blatchford,,,20261205,,64.6
+explanation training,wrong15,predictive signal,Glasgow-Blatchford,,,20261206,,62.9
+explanation training,wrong15,predictive signal,Glasgow-Blatchford,,,20261207,,60.4
+explanation training,wrong30,predictive signal,Glasgow-Blatchford,,,20261205,,53.7
+explanation training,wrong30,predictive signal,Glasgow-Blatchford,,,20261206,,61.2
+explanation training,wrong30,predictive signal,Glasgow-Blatchford,,,20261207,,54.1
+explanation training,clean,predictive signal,HAS-BLED,,,,,46.5
+explanation training,wrong15,predictive signal,HAS-BLED,,,20261205,,56.8
+explanation training,wrong15,predictive signal,HAS-BLED,,,20261206,,58
+explanation training,wrong15,predictive signal,HAS-BLED,,,20261207,,51
+explanation training,wrong30,predictive signal,HAS-BLED,,,20261205,,58.1
+explanation training,wrong30,predictive signal,HAS-BLED,,,20261206,,57.5
+explanation training,wrong30,predictive signal,HAS-BLED,,,20261207,,59.1
+explanation training,clean,predictive signal,HEART,,,,,85.9
+explanation training,wrong15,predictive signal,HEART,,,20261205,,78.3
+explanation training,wrong15,predictive signal,HEART,,,20261206,,76.5
+explanation training,wrong15,predictive signal,HEART,,,20261207,,76.4
+explanation training,wrong30,predictive signal,HEART,,,20261205,,67
+explanation training,wrong30,predictive signal,HEART,,,20261206,,65.5
+explanation training,wrong30,predictive signal,HEART,,,20261207,,63.6
+explanation training,clean,predictive signal,PERC,,,,,67.8
+explanation training,wrong15,predictive signal,PERC,,,20261205,,62.5
+explanation training,wrong15,predictive signal,PERC,,,20261206,,64
+explanation training,wrong15,predictive signal,PERC,,,20261207,,57.2
+explanation training,wrong30,predictive signal,PERC,,,20261205,,51
+explanation training,wrong30,predictive signal,PERC,,,20261206,,58.5
+explanation training,wrong30,predictive signal,PERC,,,20261207,,59.8
+explanation training,clean,predictive signal,Revised Cardiac Risk Index,,,,,57.9
+explanation training,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261205,,50.2
+explanation training,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261206,,51.8
+explanation training,wrong15,predictive signal,Revised Cardiac Risk Index,,,20261207,,59.7
+explanation training,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261205,,52.4
+explanation training,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261206,,51.5
+explanation training,wrong30,predictive signal,Revised Cardiac Risk Index,,,20261207,,49.9
+explanation training,clean,predictive signal,SOFA,,,,,71.4
+explanation training,wrong15,predictive signal,SOFA,,,20261205,,57.7
+explanation training,wrong15,predictive signal,SOFA,,,20261206,,57.2
+explanation training,wrong15,predictive signal,SOFA,,,20261207,,62.3
+explanation training,wrong30,predictive signal,SOFA,,,20261205,,56.2
+explanation training,wrong30,predictive signal,SOFA,,,20261206,,51.1
+explanation training,wrong30,predictive signal,SOFA,,,20261207,,52.9
+explanation training,clean,predictive signal,SIRS,,,,,84.5
+explanation training,wrong15,predictive signal,SIRS,,,20261205,,75
+explanation training,wrong15,predictive signal,SIRS,,,20261206,,75.7
+explanation training,wrong15,predictive signal,SIRS,,,20261207,,73.9
+explanation training,wrong30,predictive signal,SIRS,,,20261205,,67.5
+explanation training,wrong30,predictive signal,SIRS,,,20261206,,70.2
+explanation training,wrong30,predictive signal,SIRS,,,20261207,,68.4
+explanation training,clean,predictive signal,Wells' PE,,,,,79.8
+explanation training,wrong15,predictive signal,Wells' PE,,,20261205,,75.1
+explanation training,wrong15,predictive signal,Wells' PE,,,20261206,,69.7
+explanation training,wrong15,predictive signal,Wells' PE,,,20261207,,70.3
+explanation training,wrong30,predictive signal,Wells' PE,,,20261205,,66.2
+explanation training,wrong30,predictive signal,Wells' PE,,,20261206,,68.8
+explanation training,wrong30,predictive signal,Wells' PE,,,20261207,,62.9
+expanded training,clean,predictive signal,CHA2DS2-VASc,,,,,85.68
+expanded training,wrong15,predictive signal,CHA2DS2-VASc,,,20261205,,76.84
+expanded training,wrong30,predictive signal,CHA2DS2-VASc,,,20261205,,70.2
+expanded training,clean,predictive signal,HEART,,,,,85.85
+expanded training,wrong15,predictive signal,HEART,,,20261205,,78.32
+expanded training,wrong30,predictive signal,HEART,,,20261205,,66.97
+expanded training,clean,predictive signal,SIRS,,,,,84.48
+expanded training,wrong15,predictive signal,SIRS,,,20261205,,75.2
+expanded training,wrong30,predictive signal,SIRS,,,20261205,,69.22
+expanded training,clean,predictive signal,Wells' PE,,,,,81.98
+expanded training,wrong15,predictive signal,Wells' PE,,,20261205,,73.5
+expanded training,wrong30,predictive signal,Wells' PE,,,20261205,,70.95

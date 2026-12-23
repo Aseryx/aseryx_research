@@ -9,7 +9,7 @@ Nothing under a test folder is written by hand. The files are generated in the p
 | Files | Made by |
 |---|---|
 | `heldout<N>/README.md`, `registration.md`, `files.csv`, `intervals.csv`, `differences.csv` | `node tools/publish-research.mjs` in `aseryx_benchmarks`. It recomputes every mark from the scores it publishes and stops when one differs from the record, when a proof disagrees, or when a private term reaches an output. |
-| `training-value/README.md`, `results.md`, `track-l.csv`, `selection-pools.csv`, `selection-results.csv`, `tables.csv` | `node tools/publish-research.mjs --training-value` in `aseryx_benchmarks`. It recomputes every figure from the committed records and stops when one differs from the report the figure comes from, when a table holds a column outside its allowed list, or when a private term reaches an output. Its `SHA256SUMS`, `SHA256SUMS.ots` and `rfc3161/` are made as for a test folder. |
+| `training-value/README.md`, `results.md`, `track-l.csv`, `selection-pools.csv`, `selection-results.csv`, `tables.csv`, `medcalc.csv`, `prediction/` | `node tools/publish-research.mjs --training-value` in `aseryx_benchmarks`. It recomputes every figure from the committed records and stops when one differs from the report the figure comes from, when a table holds a column outside its allowed list, or when a private term reaches an output. Its `SHA256SUMS`, `SHA256SUMS.ots` and `rfc3161/` are made as for a test folder. |
 | `heldout<N>/proofs/`, `verification_key.json` | `formula/tabular/harness/proofs.js --artifacts <production circuit> --save` in `aseryx_benchmarks`, with the circuit and key the product uses. |
 | `heldout<N>/SHA256SUMS` and `.ots` files | `shasum -a 256` over the folder, then `ots stamp` (OpenTimestamps). |
 
