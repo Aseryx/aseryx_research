@@ -9,8 +9,8 @@ In research-2026-12-v2, the accuracies of the damaged-copy test (`track-l.csv`) 
 ## Summary
 
 - **Damaged copies.** On models fine-tuned on clean and damaged copies of 29 tables, the rank agreement of the predictive signal with accuracy was 0.9 on Qwen3 1.7B and 0.975 on Qwen3.5 9B; that of readiness was 0.7 and 0.2.
-- **Choosing training data.** The predictive signal's five of ten blocks held no damaged block in 87 of 87 pools with labels flipped at random. Where labels were flipped in one direction, 7 of 15 pools (11 blocks) held one. In the language-model test with repeated training items its pick reached 81.5% against 78.1% for random blocks and was level with all ten.
-- **MedCalc.** Models fine-tuned on a clean set and on sets with 15% and 30% of the answers wrong ranked in that order under both ways of training: at 4,096 tokens 54.7%, 49.1% and 39.6% under explanation training, 61.8%, 57.6% and 43.6% under expanded training. The predictive signal of four label tables ranks the sets the same way. Both were predicted before the first explanation training. The step from clean to 15% wrong (+5.6 points under explanation training) is inside seed noise.
+- **Choosing training data.** The predictive signal's five of ten blocks held no damaged block in 87 of 87 pools with wrong labels flipped at random. Where labels were flipped in one direction, 7 of 15 pools (11 blocks) held one. It finds wrong labels, not other kinds of damage: on 9 CleanML tasks with inconsistent values, missing values or outliers it held a damaged block in 44 of 45 pools, 2.56 damaged blocks per pool on average against 2.56 for random blocks: no better than chance. In the language-model test with repeated training items its pick reached 81.5% against 78.1% for random blocks and was level with all ten.
+- **MedCalc.** Models fine-tuned on a clean set and on sets with 15% and 30% of the answers wrong ranked in that order under both ways of training: at 4,096 tokens 54.7%, 49.1% and 39.6% under explanation training, 61.8%, 57.6% and 43.6% under expanded training. The order under explanation training was predicted before its first training; the prediction for expanded training is not part of this record. The predictive signal of four label tables, read before training, ranks the sets the same way. The step from clean to 15% wrong is inside seed noise under both ways of training (+5.6 and +4.2 points).
 
 One limit holds for all three: **the predictive signal measures how predictable the labels are, not whether they are correct.** A table whose wrong labels follow a pattern is predictable, and can score high.
 
@@ -46,7 +46,7 @@ Each pool is ten blocks of one table's training rows, five of them damaged and f
 
 ### Results
 
-**Damaged blocks picked.** The predictive signal's five blocks held no damaged block in 87 of 87 pools: 75 on selection tables with classic models (a gradient-boosted tree and a logistic regression; the tree alone on 35 of the pools), and 12 with a fine-tuned language model. Random picks held about 2.5 damaged blocks per pool. The pools of the three CleanML wrong-label tasks are not among them: there the predictive signal's five held a damaged block in 7 of 15 pools (11 blocks).
+**Damaged blocks picked.** The predictive signal's five blocks held no damaged block in 87 of 87 pools with wrong labels flipped at random: 75 on selection tables with classic models (a gradient-boosted tree and a logistic regression; the tree alone on 35 of the pools), and 12 with a fine-tuned language model. Random picks held about 2.5 damaged blocks per pool. The CleanML pools are not among them. On the three CleanML wrong-label tasks the predictive signal's five held a damaged block in 7 of 15 pools (11 blocks). On the 9 CleanML tasks with other kinds of damage they held one in 44 of 45 pools, 2.56 damaged blocks per pool on average against 2.56 for random blocks: no better than chance.
 
 **Classic models.** On 4 selection tables with 30% of the training labels flipped in half of the blocks, 5 pools each, the tree trained on the predictive signal's five blocks beat the tree trained on five random blocks by +0.042 AUC (95% interval [+0.024, +0.067]), and the logistic regression by +0.013 [+0.008, +0.015]. Against all ten blocks the difference is +0.019 [+0.012, +0.027] for the tree: five clean blocks beat ten with half of them damaged. At 15% flipped labels, the predictive signal's pick also beat random under both models (+0.022 and +0.006). Intervals are from a bootstrap over the tables.
 
@@ -58,17 +58,29 @@ An earlier test without the repetition gave 76.8% against 70.7% (+6.1 points, [+
 
 ### What this does not show
 
-- **The predictive signal's pick was not clean where the labels were flipped in one direction.** The three CleanML wrong-label tasks flip only majority-class labels to the other class, and there its five held a damaged block in 7 of 15 pools (11 blocks). The table below counts this per task, in the 10,000-row pair files. The other pools flipped labels chosen uniformly at random.
+- **The predictive signal did not find other kinds of damage.** On the 9 CleanML tasks with inconsistent values, missing values or outliers its five held a damaged block in 44 of 45 pools, 2.56 damaged blocks per pool on average against 2.56 for random blocks: no better than chance.
+- **The predictive signal's pick was not clean where the labels were flipped in one direction.** The three CleanML wrong-label tasks flip only majority-class labels to the other class, and there its five held a damaged block in 7 of 15 pools (11 blocks). The pools of the selection tables and the language-model tests flipped labels chosen uniformly at random.
 - **One small language model, one training method and two tables.** The fine-tuned model in the selection test was Qwen3.5-2B on two tables; this record holds no larger model for that test.
 - **Picking did not beat all the data in the language-model test.** The predictive signal's five blocks were level with all ten (+0.7 points, [-0.6, +1.9]). The classic-model tests found them above all ten.
 - **Where the damage was cheap, nothing helped.** On the CleanML tasks the models lost almost nothing to the damage: 23 of 24 task and model pairs had no room for any pick to help, even for picking the clean blocks from the answer key.
 - **Every pool is blocks of one table.** The tests in this record did not ask whether the predictive signal can rank two different clean datasets.
 
-| CleanML task | Majority-class rows flipped | Majority-class rows | Damaged blocks per pool, predictive signal | Damaged blocks per pool, random |
-|---|---|---|---|---|
-| mislabel_Credit_major | 491 | 9,305 | 0.0 | 2.2 |
-| mislabel_EEG_major | 275 | 5,512 | 1.8 | 2.6 |
-| mislabel_USCensus_major | 391 | 7,511 | 0.4 | 2.8 |
+The twelve CleanML tasks, five pools each. The flipped rows of the wrong-label tasks are counted in the 10,000-row pair files.
+
+| CleanML task | Kind of damage | Pools where the predictive signal held damage | Damaged blocks per pool, predictive signal | Damaged blocks per pool, random | Majority-class rows flipped |
+|---|---|---|---|---|---|
+| mislabel_Credit_major | wrong labels | 0 of 5 | 0.0 | 2.2 | 491 of 9,305 |
+| mislabel_EEG_major | wrong labels | 5 of 5 | 1.8 | 2.6 | 275 of 5,512 |
+| mislabel_USCensus_major | wrong labels | 2 of 5 | 0.4 | 2.8 | 391 of 7,511 |
+| mv_Airbnb | missing values | 5 of 5 | 3.0 | 3.0 |  |
+| mv_Credit | missing values | 5 of 5 | 2.2 | 2.4 |  |
+| mv_Marketing | missing values | 5 of 5 | 2.2 | 2.6 |  |
+| mv_USCensus | missing values | 4 of 5 | 2.0 | 2.2 |  |
+| inconsistency_Company | inconsistent values | 5 of 5 | 2.8 | 2.8 |  |
+| inconsistency_Movie | inconsistent values | 5 of 5 | 2.6 | 2.4 |  |
+| inconsistency_Restaurant | inconsistent values | 5 of 5 | 2.6 | 2.4 |  |
+| outlier_Airbnb | outliers | 5 of 5 | 2.8 | 2.8 |  |
+| outlier_Credit | outliers | 5 of 5 | 2.8 | 2.4 |  |
 
 ## Test 3: MedCalc training sets
 
@@ -76,9 +88,11 @@ Was the order of three MedCalc training sets predicted before training?
 
 ### Setup
 
-Three training sets were built from the same 2,090 MedCalc notes: clean, 15% of the answers wrong, and 30% wrong. Qwen3.5-9B was fine-tuned on each and scored on 150 test notes, three sampling seeds each. There are two ways of training. Explanation training trains on the dataset's written explanation of each note. Expanded training trains on a larger set of rows over the same notes, with replay rows and a wider set of adapted layers. Each damaged set was trained once under each.
+Three training sets were built from the same 2,090 MedCalc notes: clean, 15% of the answers wrong, and 30% wrong. Qwen3.5-9B was fine-tuned on each and scored on 150 test notes, three sampling seeds each. There are two ways of training. In explanation training, each training row carries the dataset's written explanation of the note. Expanded training uses a larger set of rows over the same notes, with replay rows, and adapts a wider set of layers. Each damaged set was trained once under each.
 
-The prediction, that the models rank clean above 15% wrong above 30% wrong and that the predictive signal of four label tables ranks the sets the same way, was written before the first explanation training and time-stamped by DigiCert at 02:44:02 UTC on 2026-12-11 (the files are in `prediction/`). It states that a gap smaller than the spread over sampling seeds counts as no separation. The prediction for expanded training was written before its damaged-set models were trained; it is not part of this record and has no timestamp here.
+The prediction that the models rank clean above 15% wrong above 30% wrong was written before the first explanation training and time-stamped by DigiCert at 02:44:02 UTC on 2026-12-11 (the files are in `prediction/`). It states that a gap smaller than the spread over sampling seeds counts as no separation. The prediction for expanded training was written before its damaged-set models were trained; it is not part of this record and has no timestamp here.
+
+The prediction file also names the four label tables that are large enough to rank sets and states that the predictive signal orders the three sets on each. Those readings were made before any training but before the file was written, so for the tables the file records readings, not a prediction. No size rule for ranking, written before the readings, is part of this record.
 
 ### Results
 
@@ -119,11 +133,13 @@ The predictive signal, in percent, of the four tables large enough to rank sets 
 | expanded training | SIRS | 207 | 84.5 | 75.2 | 69.2 |
 | expanded training | Wells' PE | 410 | 82.0 | 73.5 | 71.0 |
 
-The Wells' PE table of expanded training writes some labels as `3` where that of explanation training writes `3.0`, which is why its clean reading differs; read as numbers the two tables are the same. The smaller tables are in `medcalc.csv`; their order is not the same in all of them.
+The Wells' PE table of expanded training writes some labels as `3` where that of explanation training writes `3.0`, which is why its clean reading differs; read as numbers the two tables are the same.
+
+Of the 13 label tables of explanation training, 11 rank the three sets in order by their means. Caprini (39.2, 43.6, 45.3) and HAS-BLED (46.5, 55.3, 58.2) go the other way. All are in `medcalc.csv`.
 
 ### What this does not show
 
 - **The step from clean to 15% wrong is inside seed noise under both ways of training.** At 4,096 tokens it is +5.6 points against a seed spread of 6.7 under explanation training, and +4.2 against 11.3 under expanded training. The paired interval is above zero in both. The second training seed of the clean explanation model scored 51.3%, +2.2 points over the 15% set, with an interval of [-2.4, +6.9].
-- **The order is not established per MedCalc calculator.** Each has 10 test notes; under both ways of training only SIRS shows the full order.
+- **The order is not established per MedCalc calculator.** Each has 10 test notes. Only on SIRS is every step clear under both ways of training. Under explanation training the Wells' PE means are in order too, but the interval of its step from clean to 15% wrong includes zero.
 - **The predictive signal did not rank every table built for these sets.** On the rows of a first plan, replaced before any model trained on its damaged sets, it did not rank the sets on Wells' PE (clean 62.2; 15% wrong 59.0, 61.2 and 65.9).
 - **The gain of expanded training over explanation training cannot be attributed to labels.** Its clean model scored 61.8% against 54.7% at 4,096 tokens, and the two differ in their training rows and in the layers adapted.
