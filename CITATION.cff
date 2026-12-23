@@ -3,43 +3,54 @@ message: "If you use this record, please cite it as below. The DOI covers every 
 type: dataset
 title: "Aseryx research: the predictive signal and fine-tuning results on MedCalc"
 abstract: >-
-  This release tests, on MedCalc, whether the predictive signal, layer 2 of the
-  Aseryx quality certificate, ranks training sets in the order of what a model
-  learns from them.
+  This release tests, on MedCalc, whether the predictive signal, layer 2 of
+  the Aseryx quality certificate, ranks training sets in the order of what a
+  model learns from them.
 
-  Three training sets were built from the same 2,090 MedCalc notes: clean, 15%
-  of the answers wrong, and 30% wrong. Qwen3.5-9B was fine-tuned on each in two
-  ways, explanation training and expanded training, and scored on 150 test
-  notes.
+  Three training sets were built from the same 2,090 clinical calculation
+  notes of MedCalc-Bench Verified, a public benchmark: clean, 15% of the
+  answers wrong, and 30% wrong. Qwen3.5-9B was fine-tuned on each with two
+  training methods and scored on 150 test notes. In explanation training, each
+  training row carries the dataset's written explanation of the note; expanded
+  training uses more rows over the same notes and adapts more layers of the
+  model.
 
-  The mean accuracies rank clean above 15% wrong above 30% wrong under both ways
-  of training: at 4,096 tokens 54.7%, 49.1% and 39.6% under explanation
-  training, and 61.8%, 57.6% and 43.6% under expanded training. The predictive
-  signal of four label tables, read before training, ranks the three sets the
-  same way. The order of accuracy under explanation training was predicted in a
-  file time-stamped before its first training. The prediction for expanded
-  training is not part of this record and has no timestamp here.
+  The mean accuracies rank clean above 15% wrong above 30% wrong under both
+  training methods: at a reply cap of 4,096 tokens 54.7%, 49.1% and 39.6%
+  under explanation training, and 61.8%, 57.6% and 43.6% under expanded
+  training. Each label table holds one calculator, and four of them are large
+  enough to rank sets. The predictive signal of those four, read before
+  training, ranks the three sets the same way. The order of accuracy under
+  explanation training was predicted in a file time-stamped before its first
+  training. The prediction for expanded training is not part of this record
+  and has no timestamp here.
 
-  What this does not show: the step from clean to 15% wrong is inside seed noise
-  under both ways of training, so only the steps to 30% wrong separate the sets
-  by the rule written with the prediction. The order is not established for
-  single MedCalc calculators. The predictive signal measures how predictable
-  labels are, not whether they are correct.
+  What this does not show: under the rule written with the prediction, a step
+  counts only when it is larger than the spread over sampling seeds. The step
+  from clean to 15% wrong is not, under either training method, so only the
+  steps to 30% wrong separate the sets. The paired 95% interval of the clean
+  to 15% step is above zero under both methods. The order is not established
+  for single MedCalc calculators. The predictive signal measures how
+  predictable labels are, not whether they are correct.
 
   Correction: in research-2026-12-v2, the accuracies of the models trained on
-  clean and damaged copies of 29 tables did not count a correct answer as right
-  when the table wrote it in quotes. Corrected, each of those accuracies is 0.3
-  to 1.1 points higher. The order of the training sets on each model and the
-  rank agreements are unchanged.
+  clean and damaged copies of 29 tables did not count a correct answer as
+  right when the table wrote it in quotes. Corrected, each of those accuracies
+  is about 0.3 to 1 point higher. The order of the training sets on each model
+  and the rank agreements are unchanged.
 
   The files hold the MedCalc accuracies, the predictive signal of each label
   table and the time-stamped prediction, and the two earlier tests: the models
   trained on the damaged copies, and the choice of training blocks by the
   predictive signal. That choice left out blocks with wrong labels flipped at
-  random, but on nine tasks with inconsistent values, missing values or outliers
-  it did no better than chance. Every figure is generated from our record; no
-  table rows, notes or training data are published. The scoring rules and
-  engines are not published.
+  random, and in those tests models trained on its pick scored higher on
+  average than models trained on random blocks: with classic models at 30%
+  flipped labels by +0.042 AUC (tree) and +0.013 (logistic regression), and in
+  a language-model test by 81.5% against 78.1% accuracy. On nine tasks with
+  inconsistent values, missing values or outliers it then did no better than
+  chance. Every figure is generated from our working repository; no table
+  rows, notes or training data are published. The scoring rules and engines
+  are not published.
 
   This record is one version of the Aseryx research series. The concept DOI
   10.5281/zenodo.24117307 always resolves to the latest version. Earlier
@@ -47,9 +58,9 @@ abstract: >-
   (10.5281/zenodo.24120831), heldout10-v1 (10.5281/zenodo.24517971),
   research-2026-12-v1 (10.5281/zenodo.25254526) and research-2026-12-v2
   (10.5281/zenodo.25257427). Earlier releases called readiness, layer 1 of the
-  Aseryx quality certificate, the "readiness score" or the "quality score", and
-  called the predictive signal, layer 2, the "label signal". Their titles and
-  files are kept as published.
+  Aseryx quality certificate, the "readiness score" or the "quality score",
+  and called the predictive signal, layer 2, the "label signal". Their titles
+  and files are kept as published.
 authors:
   - family-names: Faulkner-Pearce
     given-names: Austin
