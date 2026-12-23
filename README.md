@@ -50,7 +50,7 @@ For v11, every score published in sets 9 and 10 also comes with a zero-knowledge
 
 ## How the files are made
 
-Every table and registration under a test folder is generated from our working record by a script, and the proofs are written by the same harness that tests the product's circuit. The script recomputes each mark from the scores it is about to publish and stops if one differs from the recorded mark. Nothing is copied by hand.
+Every table and registration under a test folder is generated from our working repository by a script, and the proofs are written by the same harness that tests the product's circuit. The script recomputes each mark from the scores it is about to publish and stops if one differs from the recorded mark. Nothing is copied by hand.
 
 A published registration is never edited. A correction is a new dated change.
 
