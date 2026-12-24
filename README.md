@@ -4,7 +4,7 @@
 
 The test record behind Aseryx readiness: how each test was set up, what was scored, and what came out, including the results that went against us.
 
-Readiness rates one dataset from 0 to 100 on how clean and well-formed it is. It is the first layer of an Aseryx quality certificate; the second layer is the predictive signal. Releases heldout9-v1.1 to heldout10-v1, and the test folders stamped before this release, call readiness the quality score and keep that wording, because their files are stamped. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
+Readiness rates one dataset from 0 to 100 on how clean and well-formed it is. It is the first layer of an Aseryx Dataset Assessment; the second layer is the predictive signal. Releases heldout9-v1.1 to heldout10-v1, and the test folders stamped before this release, call readiness the quality score and keep that wording, because their files are stamped. A summary with charts is at [aseryx.xyz/benchmarks](https://aseryx.xyz/benchmarks). This repository holds the files behind it.
 
 ## What is here
 
