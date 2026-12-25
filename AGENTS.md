@@ -27,7 +27,3 @@ To change a number or a sentence in a test folder, change the record or the gene
 - `CITATION.cff` must match the Zenodo record of the latest release, so its `title` and `abstract` change only with a release. `.zenodo.json` holds the title and description of the release being prepared: they go into `CITATION.cff` in the release commit. New files call it readiness; a stamped folder keeps the wording it was published with.
 - Merge pull requests with `gh pr merge <n> --rebase --delete-branch`.
 - Here, unlike on aseryx.xyz, technical terms stay (zero-knowledge, Groth16, Avalanche Fuji): researchers need them to check the proofs. The website follows the copy rules' word list and links here (Austin, 2026-11-10).
-
-## Memory
-
-This repository has no MentisDB chain of its own. Decisions about how the record is made go on `aseryx-benchmarks`; milestones such as a release or a new DOI go on `aseryx-brain` as one or two lines.
